@@ -1,5 +1,5 @@
 {
- "data_version": "81a17c7f5f546e90",
+ "data_version": "31089ef2ba5ad9d1",
  "format": 1,
  "faction": "renegades_and_heretics",
  "codex": {
@@ -593,15 +593,15 @@
     {
      "id": "fiend_pack_elites",
      "printed": "You may include Fiend Packs from Codex – Chaos Space Marines as Elites choices in your primary detachment.",
-     "role": {
-      "conditions": [
-       {
-        "datasheet": "codex/chaos_space_marines/roster/fiend_pack"
-       }
-      ],
-      "role": "Elites",
-      "instead": false
-     }
+     "opens": [
+      {
+       "faction": "chaos_space_marines",
+       "datasheets": [
+        "codex/chaos_space_marines/roster/fiend_pack"
+       ],
+       "role": "Elites"
+      }
+     ]
     },
     {
      "id": "soul_grinder_troops",
