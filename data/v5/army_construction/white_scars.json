@@ -1,5 +1,5 @@
 {
- "data_version": "f383923d8e56428e",
+ "data_version": "13439c78f15de744",
  "format": 1,
  "faction": "white_scars",
  "codex": {
@@ -671,10 +671,21 @@
      "warlord": {
       "conditions": [
        {
-        "datasheet": "codex/space_marines/roster/space_marine_captain"
+        "any_of": [
+         {
+          "datasheet": "codex/space_marines/roster/space_marine_captain"
+         },
+         {
+          "datasheet": "codex/white_scars/roster/kor_sarro_khan_master_of_the_hunt"
+         },
+         {
+          "datasheet": "codex/white_scars/roster/suboden_khan"
+         }
+        ]
        }
       ]
-     }
+     },
+     "print_defect": "The book names only the Space Marine Captain. This data reads Kor'sarro Khan and Suboden Khan as Space Marine Captains for this rule."
     },
     {
      "id": "no_firestrike_turret",
