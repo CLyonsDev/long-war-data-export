@@ -1,5 +1,5 @@
 {
- "data_version": "09d2f693c54e4741",
+ "data_version": "1c3aa924f7d04edc",
  "format": 1,
  "faction": "imperial_guard",
  "groups": [
@@ -63,7 +63,7 @@
      "id": "the_blade_of_conquest",
      "name": "The Blade of Conquest",
      "points": 10,
-     "printed": "One unit in your army with the Character special rule and Infantry type that does not have the Unique keyword and no other Relic Wargear may exchange its Power Sword for this relic for 10pts.",
+     "printed": "One unit in your army with the Character special rule and Infantry or Cavalry type that does not have the Unique keyword and no other Relic Wargear may exchange its Power Sword for this relic for 10pts.",
      "exchanges": [
       {
        "remove": [
@@ -85,7 +85,14 @@
      "pricing": "flat",
      "requires": [
       {
-       "unit_type": "Infantry"
+       "any_of": [
+        {
+         "unit_type": "Infantry"
+        },
+        {
+         "unit_type": "Cavalry"
+        }
+       ]
       }
      ]
     }

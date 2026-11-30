@@ -1,5 +1,5 @@
 {
- "data_version": "2cc672bfb930157e",
+ "data_version": "22d310856d995ae8",
  "format": 1,
  "faction": "imperial_guard",
  "units": [
@@ -3161,6 +3161,56 @@
        "name": "One Catachan Devil unit in your army may exchange their Devil Sergeant for Sergeant Harker",
        "points": 20,
        "pricing": "flat",
+       "exchanges": [
+        {
+         "remove": [
+          {
+           "kind": "weapon",
+           "id": "shotgun"
+          },
+          {
+           "kind": "weapon",
+           "id": "chainsword"
+          }
+         ],
+         "add": [
+          {
+           "kind": "weapon",
+           "id": "heavy_bolter"
+          },
+          {
+           "kind": "weapon",
+           "id": "close_combat_weapons"
+          },
+          {
+           "kind": "wargear",
+           "id": "bionics"
+          }
+         ]
+        }
+       ],
+       "stat_mods": [
+        {
+         "characteristic": "WS",
+         "delta": 1
+        },
+        {
+         "characteristic": "BS",
+         "delta": 1
+        },
+        {
+         "characteristic": "S",
+         "delta": 1
+        },
+        {
+         "characteristic": "W",
+         "delta": 1
+        },
+        {
+         "characteristic": "Ld",
+         "delta": 1
+        }
+       ],
        "rules": [
         {
          "rule": "codex/imperial_guard/special_rules/sergeant_harker",
@@ -22266,11 +22316,29 @@
        "name": "Salamander Command",
        "points": 0,
        "pricing": "flat",
+       "exchanges": [
+        {
+         "remove": [
+          {
+           "kind": "weapon",
+           "id": "autocannon",
+           "mount": "primary"
+          }
+         ],
+         "add": []
+        }
+       ],
        "rules": [
         {
          "rule": "codex/imperial_guard/special_rules/salamander_command",
          "name": "Salamander Command",
          "url": "https://longwarindex.app/special_rules/salamander_command/"
+        },
+        {
+         "rule": "codex/imperial_guard/special_rules/officer",
+         "name": "Officer",
+         "param": "1",
+         "url": "https://longwarindex.app/special_rules/officer/"
         }
        ]
       }

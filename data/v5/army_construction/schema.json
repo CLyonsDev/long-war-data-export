@@ -587,6 +587,10 @@
       "army"
      ]
     },
+    "unless_rite": {
+     "const": true,
+     "description": "The restriction does not apply while the army uses a Rite of War (any Rite). Absent: the restriction applies with or without a Rite. This key is not the not_rite key of an unslotted grant, which names one Rite."
+    },
     "units": {
      "type": "object",
      "additionalProperties": false,

@@ -1,5 +1,5 @@
 {
- "data_version": "cceddcd77ea25304",
+ "data_version": "1d2cd2d50f9149fe",
  "format": 1,
  "faction": "space_marines",
  "units": [
@@ -4702,9 +4702,7 @@
       },
       {
        "kind": "weapon",
-       "id": "linked_heavy_bolter",
-       "note": "The book prints 1 in the kit. This data reads this as 2.",
-       "count": 2
+       "id": "linked_heavy_bolter"
       },
       {
        "kind": "wargear",
@@ -4778,8 +4776,8 @@
    "options": [
     {
      "id": "linked_heavy_flamer",
-     "label": "A Deredeo Dreadnought may exchange its 2 Linked Heavy Bolters for a Linked Heavy Flamer",
-     "printed": "A Deredeo Dreadnought may exchange its 2 Linked Heavy Bolters for a Linked Heavy Flamer.",
+     "label": "A Deredeo Dreadnought may exchange its Linked Heavy Bolters for a Linked Heavy Flamer",
+     "printed": "A Deredeo Dreadnought may exchange its Linked Heavy Bolters for a Linked Heavy Flamer.",
      "takers": {
       "scope": "model"
      },
@@ -4797,8 +4795,7 @@
          "remove": [
           {
            "kind": "weapon",
-           "id": "linked_heavy_bolter",
-           "count": 2
+           "id": "linked_heavy_bolter"
           }
          ],
          "add": [
@@ -4810,7 +4807,8 @@
         }
        ]
       }
-     ]
+     ],
+     "print_defect": "The book prints \"its Linked Heavy Bolters\". The kit holds one Linked Heavy Bolter. This data reads this as an exchange of that Linked Heavy Bolter."
     },
     {
      "id": "missiles",

@@ -1275,6 +1275,27 @@
        }
       }
      }
+    },
+    "invulnerable_save_improve": {
+     "type": "object",
+     "required": [
+      "by"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "by": {
+       "type": "integer"
+      },
+      "max": {
+       "type": "string",
+       "pattern": "^[2-6]\\+$"
+      },
+      "otherwise": {
+       "type": "string",
+       "pattern": "^[2-6]\\+$"
+      }
+     },
+     "description": "The unit improves its Invulnerable save by this number. max: the best save. otherwise: the save of a unit with none. The same form as the item effect."
     }
    }
   },

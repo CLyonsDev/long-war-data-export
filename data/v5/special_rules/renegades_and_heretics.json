@@ -1,5 +1,5 @@
 {
- "data_version": "3e4bbe2080cec1d4",
+ "data_version": "e083b1cf31622ff0",
  "format": 1,
  "faction": "renegades_and_heretics",
  "special_rules": [
@@ -20,7 +20,20 @@
    "references": [
     "universal_special_rules/priest"
    ],
-   "text": "If your unit has this upgrade, the Champion model is considered to have the Priest (1) special rule while the Champion is alive."
+   "text": "If your unit has this upgrade, the Champion model is considered to have the Priest (1) special rule while the Champion is alive.",
+   "effects": {
+    "rules": [
+     {
+      "rule": "universal_special_rules/priest",
+      "name": "Priest",
+      "param": "1",
+      "url": "https://longwarindex.app/universal_special_rules/priest/"
+     }
+    ],
+    "profiles": [
+     "Champion"
+    ]
+   }
   },
   {
    "id": "codex/renegades_and_heretics/special_rules/breach_the_veil",
@@ -91,7 +104,12 @@
    "kind": "datasheet",
    "page": 52,
    "url": "https://longwarindex.app/special_rules/cyber_familiar/",
-   "text": "A unit with this upgrade gains +1 to its Invulnerable Save. In addition, they can re-roll 1 Dice when performing the Leadership Test to perform a Machine Rite."
+   "text": "A unit with this upgrade gains +1 to its Invulnerable Save. In addition, they can re-roll 1 Dice when performing the Leadership Test to perform a Machine Rite.",
+   "effects": {
+    "invulnerable_save_improve": {
+     "by": 1
+    }
+   }
   },
   {
    "id": "codex/renegades_and_heretics/special_rules/daemon",
@@ -882,7 +900,29 @@
    "references": [
     "codex/renegades_and_heretics/special_rules/daemon"
    ],
-   "text": "If your unit has this upgrade, the Champion model gains +1 to its Strength (S) and Wounds (W) characteristic. In addition, the Champion model benefits from the Daemon special rule."
+   "text": "If your unit has this upgrade, the Champion model gains +1 to its Strength (S) and Wounds (W) characteristic. In addition, the Champion model benefits from the Daemon special rule.",
+   "effects": {
+    "rules": [
+     {
+      "rule": "codex/renegades_and_heretics/special_rules/daemon",
+      "name": "Daemon",
+      "url": "https://longwarindex.app/special_rules/daemon_renegades_and_heretics/"
+     }
+    ],
+    "stat_mods": [
+     {
+      "characteristic": "S",
+      "delta": 1
+     },
+     {
+      "characteristic": "W",
+      "delta": 1
+     }
+    ],
+    "profiles": [
+     "Champion"
+    ]
+   }
   },
   {
    "id": "codex/renegades_and_heretics/special_rules/putrid_explosion",
@@ -960,7 +1000,20 @@
    "references": [
     "universal_special_rules/battle_smith"
    ],
-   "text": "If your unit has this upgrade, the Champion model is considered to have the Battle Smith (1) special rule while the Champion is alive."
+   "text": "If your unit has this upgrade, the Champion model is considered to have the Battle Smith (1) special rule while the Champion is alive.",
+   "effects": {
+    "rules": [
+     {
+      "rule": "universal_special_rules/battle_smith",
+      "name": "Battle Smith",
+      "param": "1",
+      "url": "https://longwarindex.app/universal_special_rules/battle_smith/"
+     }
+    ],
+    "profiles": [
+     "Champion"
+    ]
+   }
   },
   {
    "id": "codex/renegades_and_heretics/special_rules/transport_centaur_light_carrier",
@@ -1073,7 +1126,23 @@
    "references": [
     "universal_special_rules/psyker"
    ],
-   "text": "If your unit has this upgrade, the Champion model is considered to have the Psyker (1) special rule and the unit gains the Psyker keyword while the Champion is alive."
+   "text": "If your unit has this upgrade, the Champion model is considered to have the Psyker (1) special rule and the unit gains the Psyker keyword while the Champion is alive.",
+   "effects": {
+    "keywords": [
+     "Psyker"
+    ],
+    "rules": [
+     {
+      "rule": "universal_special_rules/psyker",
+      "name": "Psyker",
+      "param": "1",
+      "url": "https://longwarindex.app/universal_special_rules/psyker/"
+     }
+    ],
+    "profiles": [
+     "Champion"
+    ]
+   }
   }
  ]
 }

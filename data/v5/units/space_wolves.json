@@ -1,5 +1,5 @@
 {
- "data_version": "62fec9d7d40b160d",
+ "data_version": "fe1b2a51c02cceeb",
  "format": 1,
  "faction": "space_wolves",
  "units": [
@@ -6229,8 +6229,8 @@
     },
     {
      "id": "terminator_exchange",
-     "label": "A Theiygn Battle Leader may exchange his Bolt Pistol, Bolt Gun, Frag Grenades, Krak Grenades, Chainsword and Power Armour for one of the following:",
-     "printed": "May exchange his Bolt Pistol, Bolt Gun, Frag Grenades, Krak Grenades, Chainsword and Power Armour for one of the following:",
+     "label": "A Theiygn Battle Leader may exchange his Bolt Pistol, Bolt Gun, Frag Grenades, Krak Grenades, Chainsword and Power Armour/or Runic Armor for one of the following:",
+     "printed": "May exchange his Bolt Pistol, Bolt Gun, Frag Grenades, Krak Grenades, Chainsword and Power Armour/or Runic Armor for one of the following:",
      "takers": {
       "scope": "models",
       "max": 1,
@@ -6274,19 +6274,9 @@
            "kind": "weapon",
            "id": "chainsword",
            "faction": "space_marines"
-          },
-          {
-           "kind": "wargear",
-           "id": "power_armour",
-           "faction": "space_marines"
           }
          ],
          "add": [
-          {
-           "kind": "wargear",
-           "id": "indomitus_terminator_armour",
-           "faction": "space_marines"
-          },
           {
            "kind": "weapon",
            "id": "storm_bolter",
@@ -6295,6 +6285,26 @@
           {
            "kind": "weapon",
            "id": "frost_sword"
+          }
+         ]
+        },
+        {
+         "remove_one_of": [
+          {
+           "kind": "wargear",
+           "id": "power_armour",
+           "faction": "space_marines"
+          },
+          {
+           "kind": "wargear",
+           "id": "runic_armour"
+          }
+         ],
+         "add": [
+          {
+           "kind": "wargear",
+           "id": "indomitus_terminator_armour",
+           "faction": "space_marines"
           }
          ]
         }
@@ -6332,19 +6342,9 @@
            "kind": "weapon",
            "id": "chainsword",
            "faction": "space_marines"
-          },
-          {
-           "kind": "wargear",
-           "id": "power_armour",
-           "faction": "space_marines"
           }
          ],
          "add": [
-          {
-           "kind": "wargear",
-           "id": "cataphractii_terminator_armour",
-           "faction": "space_marines"
-          },
           {
            "kind": "weapon",
            "id": "storm_bolter",
@@ -6353,6 +6353,26 @@
           {
            "kind": "weapon",
            "id": "frost_sword"
+          }
+         ]
+        },
+        {
+         "remove_one_of": [
+          {
+           "kind": "wargear",
+           "id": "power_armour",
+           "faction": "space_marines"
+          },
+          {
+           "kind": "wargear",
+           "id": "runic_armour"
+          }
+         ],
+         "add": [
+          {
+           "kind": "wargear",
+           "id": "cataphractii_terminator_armour",
+           "faction": "space_marines"
           }
          ]
         }
@@ -6390,19 +6410,9 @@
            "kind": "weapon",
            "id": "chainsword",
            "faction": "space_marines"
-          },
-          {
-           "kind": "wargear",
-           "id": "power_armour",
-           "faction": "space_marines"
           }
          ],
          "add": [
-          {
-           "kind": "wargear",
-           "id": "tartaros_terminator_armour",
-           "faction": "space_marines"
-          },
           {
            "kind": "weapon",
            "id": "storm_bolter",
@@ -6411,6 +6421,26 @@
           {
            "kind": "weapon",
            "id": "frost_sword"
+          }
+         ]
+        },
+        {
+         "remove_one_of": [
+          {
+           "kind": "wargear",
+           "id": "power_armour",
+           "faction": "space_marines"
+          },
+          {
+           "kind": "wargear",
+           "id": "runic_armour"
+          }
+         ],
+         "add": [
+          {
+           "kind": "wargear",
+           "id": "tartaros_terminator_armour",
+           "faction": "space_marines"
           }
          ]
         }
@@ -6448,19 +6478,9 @@
            "kind": "weapon",
            "id": "chainsword",
            "faction": "space_marines"
-          },
-          {
-           "kind": "wargear",
-           "id": "power_armour",
-           "faction": "space_marines"
           }
          ],
          "add": [
-          {
-           "kind": "wargear",
-           "id": "gravis_armour",
-           "faction": "space_marines"
-          },
           {
            "kind": "weapon",
            "id": "heavy_boltgun",
@@ -6479,6 +6499,26 @@
           {
            "kind": "weapon",
            "id": "chainsword",
+           "faction": "space_marines"
+          }
+         ]
+        },
+        {
+         "remove_one_of": [
+          {
+           "kind": "wargear",
+           "id": "power_armour",
+           "faction": "space_marines"
+          },
+          {
+           "kind": "wargear",
+           "id": "runic_armour"
+          }
+         ],
+         "add": [
+          {
+           "kind": "wargear",
+           "id": "gravis_armour",
            "faction": "space_marines"
           }
          ]

@@ -1,5 +1,5 @@
 {
- "data_version": "94388a038e4b8e53",
+ "data_version": "21f8a42babbb5da8",
  "format": 1,
  "faction": "space_wolves",
  "special_rules": [
@@ -233,7 +233,7 @@
    "references": [
     "universal_special_rules/adamantium_will"
    ],
-   "text": "A model upgraded to be a Rune Priest gains the Psyker (1) and Adamantium Will special rules. In addition, the model exchanges its Chainsword for a Force Stave.\n\n- The Rune Priest may exchange its Force Stave for one of the following:\n    - Runic Sword for 5pts.\n    - Runic Axe for 10pts.\n- The Rune Priest may take a Psychic Hood for 10pts.",
+   "text": "A model upgraded to be a Rune Priest gains the Psyker (1) and Adamantium Will special rules. In addition, the model exchanges its Chainsword for a Force Stave.\n\n- The Rune Priest may exchange its Force Stave for one of the following:\n    - Runic Sword for 5pts.\n    - Runic Axe for 10pts.\n- The Rune Priest may take a Psychic Hood for 10pts.\n- A Rune Priest may take Indomitus Terminator Armor for 10pts.",
    "effects": {
     "rules": [
      {
@@ -352,6 +352,44 @@
        ]
       }
      ]
+    },
+    {
+     "id": "indomitus_terminator_armour",
+     "label": "A Rune Priest may take Indomitus Terminator Armor.",
+     "printed": "A Rune Priest may take Indomitus Terminator Armor.",
+     "takers": {
+      "scope": "model"
+     },
+     "pick": {
+      "max": 1
+     },
+     "choices": [
+      {
+       "id": "indomitus_terminator_armour",
+       "name": "Indomitus Terminator Armour",
+       "points": 10,
+       "pricing": "flat",
+       "exchanges": [
+        {
+         "remove": [
+          {
+           "kind": "wargear",
+           "id": "power_armour",
+           "faction": "space_marines"
+          }
+         ],
+         "add": [
+          {
+           "kind": "wargear",
+           "id": "indomitus_terminator_armour",
+           "faction": "space_marines"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "print_defect": "The book prints \"may take\". This data reads this as an exchange of the Power Armour for the Indomitus Terminator Armour."
     }
    ]
   },
