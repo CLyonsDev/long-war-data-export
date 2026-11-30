@@ -1,5 +1,5 @@
 {
- "data_version": "1c3aa924f7d04edc",
+ "data_version": "ee2758dfaac5ed9a",
  "format": 1,
  "faction": "imperial_guard",
  "groups": [
@@ -24,7 +24,14 @@
       }
      },
      {
-      "unit_type": "Infantry"
+      "any_of": [
+       {
+        "unit_type": "Infantry"
+       },
+       {
+        "unit_type": "Cavalry"
+       }
+      ]
      },
      {
       "not_keyword": "Unique"
