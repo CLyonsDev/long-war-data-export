@@ -1,5 +1,5 @@
 {
- "data_version": "8f37248852c39965",
+ "data_version": "396b47a3ddd61818",
  "format": 1,
  "faction": "leagues_of_votann",
  "groups": [
@@ -160,7 +160,8 @@
      "url": "https://longwarindex.app/wargear/thyrikite_plate/",
      "pricing": "flat"
     }
-   ]
+   ],
+   "printed_markup": "One unit in your army with the Character special rule that does not have the <rb>Unique</rb> keyword and no other Relic Wargear may purchase this wargear."
   },
   {
    "id": "warlord_traits",
@@ -263,6 +264,7 @@
      "page": 11,
      "url": "https://longwarindex.app/powers/fortify/",
      "text": "When this power is cast, the Psyker and any attached unit gain +1 to their Toughness (T) characteristic until the start of your next Shooting Phase.",
+     "text_markup": "When this power is cast, the <rb>Psyker</rb> and any attached unit gain +1 to their Toughness (T) characteristic until the start of your next Shooting Phase.",
      "points": 0,
      "pricing": "flat"
     },
@@ -272,6 +274,7 @@
      "page": 11,
      "url": "https://longwarindex.app/powers/grudgepyre/",
      "text": "When this power is cast, target 1 enemy unit within 18\" of the Psyker. That target unit takes D6, Strength 3, AP- Automatic Hits. If the target has a Grudge Token on it, it instead takes 2D6, Strength 5, AP4 Automatic Hits.",
+     "text_markup": "When this power is cast, target 1 enemy unit within 18\" of the <rb>Psyker</rb>. That target unit takes D6, Strength 3, AP- Automatic Hits. If the target has a Grudge Token on it, it instead takes 2D6, Strength 5, AP4 Automatic Hits.",
      "points": 10,
      "pricing": "flat"
     },
@@ -281,6 +284,7 @@
      "page": 11,
      "url": "https://longwarindex.app/powers/crushing_contempt/",
      "text": "When this power is cast, target 1 enemy unit within 24\" of the Psyker. That target unit may not make any Movement actions in its next Movement Phase and may not declare Charges in its next Charge Phase.",
+     "text_markup": "When this power is cast, target 1 enemy unit within 24\" of the <rb>Psyker</rb>. That target unit may not make any Movement actions in its next Movement Phase and may not declare Charges in its next Charge Phase.",
      "points": 15,
      "pricing": "flat"
     },
@@ -290,6 +294,7 @@
      "page": 11,
      "url": "https://longwarindex.app/powers/null_vortex/",
      "text": "When this power is cast, select a single enemy unit within 12\" of the Psyker. That unit may not make Invulnerable saves until the start of your next Shooting Phase.",
+     "text_markup": "When this power is cast, select a single enemy unit within 12\" of the <rb>Psyker</rb>. That unit may not make Invulnerable saves until the start of your next Shooting Phase.",
      "points": 20,
      "pricing": "flat"
     },
@@ -299,6 +304,7 @@
      "page": 11,
      "url": "https://longwarindex.app/powers/ancestral_wrath/",
      "text": "The Psyker gains access to the following Psychic weapon:\n\n- Ancestral Wrath",
+     "text_markup": "The <rb>Psyker</rb> gains access to the following Psychic weapon:\n\n- Ancestral Wrath",
      "points": 15,
      "pricing": "flat",
      "weapons": [
@@ -308,7 +314,8 @@
       }
      ]
     }
-   ]
+   ],
+   "printed_markup": "A <rb>Leagues of Votann</rb> unit with the Psyker (1) special rule may purchase the following Psychic Powers:"
   },
   {
    "id": "machine_rites",
@@ -352,6 +359,7 @@
      "page": 12,
      "url": "https://longwarindex.app/powers/self_destruct/",
      "text": "When this Rite is performed successfully, select a Vehicle, Automata, Walker or Aircraft unit within 3\" of the unit performing this Rite or a unit they embarked upon. The target unit immediately Explodes per the Vehicle Damage Chart.",
+     "text_markup": "When this Rite is performed successfully, select a <bb>Vehicle</bb>, <bb>Automata</bb>, <bb>Walker</bb> or <bb>Aircraft</bb> unit within 3\" of the unit performing this Rite or a unit they embarked upon. The target unit immediately Explodes per the Vehicle Damage Chart.",
      "points": 0,
      "pricing": "flat"
     },
@@ -361,6 +369,7 @@
      "page": 12,
      "url": "https://longwarindex.app/powers/target_lock/",
      "text": "When this Rite is performed successfully, select a Vehicle, Automata, Walker or Aircraft unit within 3\" of the unit performing this Rite or a unit they embarked upon. The unit gains +1 Attack with 1 Shooting weapon it is equipped with until the start of your next Shooting Phase.",
+     "text_markup": "When this Rite is performed successfully, select a <bb>Vehicle</bb>, <bb>Automata</bb>, <bb>Walker</bb> or <bb>Aircraft</bb> unit within 3\" of the unit performing this Rite or a unit they embarked upon. The unit gains +1 Attack with 1 Shooting weapon it is equipped with until the start of your next Shooting Phase.",
      "points": 5,
      "pricing": "flat"
     },
@@ -370,6 +379,7 @@
      "page": 12,
      "url": "https://longwarindex.app/powers/galvanic_overcharge/",
      "text": "When this Rite is performed successfully, select a Vehicle, Automata, Walker or Aircraft unit within 3\" of the unit performing this Rite or a unit they embarked upon may immediately make a Normal Move. However, the selected unit may not Shoot in the Shooting Phase or Charge in the Charge Phase.",
+     "text_markup": "When this Rite is performed successfully, select a <bb>Vehicle</bb>, <bb>Automata</bb>, <bb>Walker</bb> or <bb>Aircraft</bb> unit within 3\" of the unit performing this Rite or a unit they embarked upon may immediately make a Normal Move. However, the selected unit may not Shoot in the Shooting Phase or Charge in the Charge Phase.",
      "points": 10,
      "pricing": "flat"
     },
@@ -379,10 +389,12 @@
      "page": 12,
      "url": "https://longwarindex.app/powers/repair_procedures/",
      "text": "When this Rite is performed successfully, select one of the following effects:\n\n- Select 1 Walker or Automata unit either within 3\" or attached to the unit that is performing this rite. The target unit Heals 1 wound.\n- Select 1 Vehicle, Aircraft, Knight or Fortification either within 3\", attached to the unit performing this Rite or that this unit is embarked upon. Select 1 weapon that target unit is equipped with that has been destroyed. The chosen weapon is no longer destroyed.\n- Select 1 Vehicle or Knight either within 3\", attached to the unit performing this Rite or that this unit is embarked upon that is immobilized. That unit is no longer immobilized. If the unit has the Super Heavy (x) special rule and was Limping, it is no longer considered to be Limping.",
+     "text_markup": "When this Rite is performed successfully, select one of the following effects:\n\n- Select 1 <bb>Walker</bb> or <bb>Automata</bb> unit either within 3\" or attached to the unit that is performing this rite. The target unit Heals 1 wound.\n- Select 1 <bb>Vehicle</bb>, <bb>Aircraft</bb>, <bb>Knight</bb> or <bb>Fortification</bb> either within 3\", attached to the unit performing this Rite or that this unit is embarked upon. Select 1 weapon that target unit is equipped with that has been destroyed. The chosen weapon is no longer destroyed.\n- Select 1 <bb>Vehicle</bb> or <bb>Knight</bb> either within 3\", attached to the unit performing this Rite or that this unit is embarked upon that is immobilized. That unit is no longer immobilized. If the unit has the Super Heavy (x) special rule and was Limping, it is no longer considered to be Limping.",
      "points": 10,
      "pricing": "flat"
     }
-   ]
+   ],
+   "printed_markup": "A <rb>Leagues of Votann</rb> unit with the Battle-Smith (1) special rule may purchase the following Rites:"
   }
  ],
  "army_settings": []

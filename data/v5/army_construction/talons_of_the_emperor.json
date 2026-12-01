@@ -1,5 +1,5 @@
 {
- "data_version": "80cf81d763bae34f",
+ "data_version": "cf4a4527c53b412f",
  "format": 1,
  "faction": "talons_of_the_emperor",
  "codex": {
@@ -226,10 +226,12 @@
     "codex": "talons_of_the_emperor"
    },
    "text": "Restrictions\n\n- Your Army must include 2 units of Custodian Guard.\n- Your Warlord must be a Shield Captain.\n- Your Shield Captain may not be equipped with a Dawn Eagle Jetbike or Allarus Terminator Armour.\n- For every Custodes unit in your army, you must include 1 Sisters of Silence unit.\n\nBenefits\n\n- You may select a second unit in your Army to be a Warlord that does not have the Custodes Keyword. Both units are considered to be your Warlord. The chosen second unit may generate a Warlord trait.\n- One unit of Custodian Guard in your army may be upgraded to be Heteron Guard for 10pts per model (see below).\n- Custodian Guard & Shield Captain units in your army may exchange their Guardian Spears for:\n    - An Adrasite Spear for 10pts (see below).\n    - A Pyrithite Spear for 15pts (see below).\n\nHeteron Guard: +10pts per model\n\nOne unit of Custodian Guard in your army may be upgraded to be Heteron Guard for 10pts per model in the unit. A unit of Heteron Guard increases their Weapon Skill (WS), Ballistic Skill (BS) and Initiative (I) characteristics by 1.",
+   "text_markup": "Restrictions\n\n- Your Army must include 2 units of <bb>Custodian Guard</bb>.\n- Your Warlord must be a <bb>Shield Captain</bb>.\n- Your Shield Captain may not be equipped with a Dawn Eagle Jetbike or Allarus Terminator Armour.\n- For every <rb>Custodes</rb> unit in your army, you must include 1 <rb>Sisters of Silence</rb> unit.\n\nBenefits\n\n- You may select a second unit in your Army to be a Warlord that does not have the <rb>Custodes</rb> Keyword. Both units are considered to be your Warlord. The chosen second unit may generate a Warlord trait.\n- One unit of <bb>Custodian Guard</bb> in your army may be upgraded to be Heteron Guard for 10pts per model (see below).\n- <bb>Custodian Guard</bb> & <bb>Shield Captain</bb> units in your army may exchange their Guardian Spears for:\n    - An Adrasite Spear for 10pts (see below).\n    - A Pyrithite Spear for 15pts (see below).\n\nHeteron Guard: +10pts per model\n\nOne unit of <bb>Custodian Guard</bb> in your army may be upgraded to be Heteron Guard for 10pts per model in the unit. A unit of Heteron Guard increases their Weapon Skill (WS), Ballistic Skill (BS) and Initiative (I) characteristics by 1.",
    "restrictions": [
     {
      "id": "the_hykanatoi_custodian_guard",
      "printed": "Your Army must include 2 units of Custodian Guard.",
+     "printed_markup": "Your Army must include 2 units of <bb>Custodian Guard</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -243,6 +245,7 @@
     {
      "id": "the_hykanatoi_warlord_shield_captain",
      "printed": "Your Warlord must be a Shield Captain.",
+     "printed_markup": "Your Warlord must be a <bb>Shield Captain</bb>.",
      "scope": "detachment",
      "warlord": {
       "conditions": [
@@ -277,6 +280,7 @@
     {
      "id": "the_hykanatoi_sisters_of_silence_ratio",
      "printed": "For every Custodes unit in your army, you must include 1 Sisters of Silence unit.",
+     "printed_markup": "For every <rb>Custodes</rb> unit in your army, you must include 1 <rb>Sisters of Silence</rb> unit.",
      "scope": "detachment",
      "ratio": {
       "limited": [
@@ -298,6 +302,7 @@
     {
      "id": "the_hykanatoi_second_warlord",
      "printed": "You may select a second unit in your Army to be a Warlord that does not have the Custodes Keyword.",
+     "printed_markup": "You may select a second unit in your Army to be a Warlord that does not have the <rb>Custodes</rb> Keyword.",
      "additional_warlords": {
       "conditions": [
        {
@@ -319,6 +324,7 @@
     {
      "id": "the_hykanatoi_heteron_guard",
      "printed": "One unit of Custodian Guard in your army may be upgraded to be Heteron Guard for 10pts per model (see below).",
+     "printed_markup": "One unit of <bb>Custodian Guard</bb> in your army may be upgraded to be Heteron Guard for 10pts per model (see below).",
      "options": [
       {
        "book_options": "talons_of_the_emperor",
@@ -329,6 +335,7 @@
     {
      "id": "the_hykanatoi_spear_exchange",
      "printed": "Custodian Guard & Shield Captain units in your army may exchange their Guardian Spears for:",
+     "printed_markup": "<bb>Custodian Guard</bb> & <bb>Shield Captain</bb> units in your army may exchange their Guardian Spears for:",
      "options": [
       {
        "book_options": "talons_of_the_emperor",
@@ -351,10 +358,12 @@
     "codex": "talons_of_the_emperor"
    },
    "text": "Restrictions\n\n- All units in your army must have the Custodes Keyword.\n- All Infantry units in your army must have the Terminator Keyword or be Sagittarum Guard.\n- You may not include any Jetbike type units or units with the Fly special rule.\n\nBenefits\n\n- You may field Sagittarum Guard units (see below).\n- You may ignore the Limited: 1 Per Detachment special rule on Allarus Terminator Custodes units in your army.\n- You may field Land Raiders as Dedicated Transports.",
+   "text_markup": "Restrictions\n\n- All units in your army must have the <rb>Custodes</rb> Keyword.\n- All <bb>Infantry</bb> units in your army must have the <rb>Terminator</rb> Keyword or be <bb>Sagittarum Guard</bb>.\n- You may not include any <bb>Jetbike</bb> type units or units with the Fly special rule.\n\nBenefits\n\n- You may field <bb>Sagittarum Guard</bb> units (see below).\n- You may ignore the Limited: 1 Per Detachment special rule on <bb>Allarus Terminator Custodes</bb> units in your army.\n- You may field <bb>Land Raiders</bb> as Dedicated Transports.",
    "restrictions": [
     {
      "id": "the_tharantoi_custodes_keyword",
      "printed": "All units in your army must have the Custodes Keyword.",
+     "printed_markup": "All units in your army must have the <rb>Custodes</rb> Keyword.",
      "scope": "detachment",
      "every_unit": {
       "must": [
@@ -367,6 +376,7 @@
     {
      "id": "the_tharantoi_infantry_terminator_or_sagittarum",
      "printed": "All Infantry units in your army must have the Terminator Keyword or be Sagittarum Guard.",
+     "printed_markup": "All <bb>Infantry</bb> units in your army must have the <rb>Terminator</rb> Keyword or be <bb>Sagittarum Guard</bb>.",
      "scope": "detachment",
      "every_unit": {
       "of": [
@@ -391,6 +401,7 @@
     {
      "id": "the_tharantoi_no_jetbike_or_fly",
      "printed": "You may not include any Jetbike type units or units with the Fly special rule.",
+     "printed_markup": "You may not include any <bb>Jetbike</bb> type units or units with the Fly special rule.",
      "scope": "detachment",
      "forbidden_units": {
       "conditions": [
@@ -416,6 +427,7 @@
     {
      "id": "the_tharantoi_sagittarum_guard_access",
      "printed": "You may field Sagittarum Guard units (see below).",
+     "printed_markup": "You may field <bb>Sagittarum Guard</bb> units (see below).",
      "unlocks": [
       "codex/talons_of_the_emperor/roster/sagittarum_guard"
      ]
@@ -423,6 +435,7 @@
     {
      "id": "the_tharantoi_allarus_terminator_custodes_ignore_limited",
      "printed": "You may ignore the Limited: 1 Per Detachment special rule on Allarus Terminator Custodes units in your army.",
+     "printed_markup": "You may ignore the Limited: 1 Per Detachment special rule on <bb>Allarus Terminator Custodes</bb> units in your army.",
      "limit": {
       "conditions": [
        {
@@ -435,6 +448,7 @@
     {
      "id": "the_tharantoi_land_raiders_dedicated_transport",
      "printed": "You may field Land Raiders as Dedicated Transports.",
+     "printed_markup": "You may field <bb>Land Raiders</bb> as Dedicated Transports.",
      "role": {
       "conditions": [
        {
@@ -458,10 +472,12 @@
     "codex": "talons_of_the_emperor"
    },
    "text": "Restrictions\n\n- Your army must have the Custodes Keyword.\n- Your army must include a Shield Captain equipped with a Dawn Eagle Jetbike.\n- Your army must include at least 2 units of Venatari Custodians.\n- All units in your army that do not have the Fly special rule must begin the game in Deep Strike or Embarked in a Transport with the Fly special rule.\n\nBenefits\n\n- You may field Venatari Custodians as Troops choices.\n- You may ignore the Limited: 1 Per Detachment special rule on Vertus Praetor units in your army.\n- You may field Ares Gunships as Heavy Support Choices.\n- You may field Orion Assault Dropships as Dedicated Transports.",
+   "text_markup": "Restrictions\n\n- Your army must have the <rb>Custodes</rb> Keyword.\n- Your army must include a <bb>Shield Captain</bb> equipped with a Dawn Eagle Jetbike.\n- Your army must include at least 2 units of <bb>Venatari Custodians</bb>.\n- All units in your army that do not have the Fly special rule must begin the game in Deep Strike or Embarked in a Transport with the Fly special rule.\n\nBenefits\n\n- You may field <bb>Venatari Custodians</bb> as Troops choices.\n- You may ignore the Limited: 1 Per Detachment special rule on <bb>Vertus Praetor</bb> units in your army.\n- You may field <bb>Ares Gunships</bb> as Heavy Support Choices.\n- You may field <bb>Orion Assault Dropships</bb> as Dedicated Transports.",
    "restrictions": [
     {
      "id": "the_kataphraktoi_custodes_keyword",
      "printed": "Your army must have the Custodes Keyword.",
+     "printed_markup": "Your army must have the <rb>Custodes</rb> Keyword.",
      "scope": "detachment",
      "every_unit": {
       "must": [
@@ -474,6 +490,7 @@
     {
      "id": "the_kataphraktoi_shield_captain_dawn_eagle_jetbike",
      "printed": "Your army must include a Shield Captain equipped with a Dawn Eagle Jetbike.",
+     "printed_markup": "Your army must include a <bb>Shield Captain</bb> equipped with a Dawn Eagle Jetbike.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -495,6 +512,7 @@
     {
      "id": "the_kataphraktoi_venatari_custodians",
      "printed": "Your army must include at least 2 units of Venatari Custodians.",
+     "printed_markup": "Your army must include at least 2 units of <bb>Venatari Custodians</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -510,6 +528,7 @@
     {
      "id": "the_kataphraktoi_venatari_custodians_troops",
      "printed": "You may field Venatari Custodians as Troops choices.",
+     "printed_markup": "You may field <bb>Venatari Custodians</bb> as Troops choices.",
      "role": {
       "conditions": [
        {
@@ -523,6 +542,7 @@
     {
      "id": "the_kataphraktoi_vertus_praetors_ignore_limited",
      "printed": "You may ignore the Limited: 1 Per Detachment special rule on Vertus Praetor units in your army.",
+     "printed_markup": "You may ignore the Limited: 1 Per Detachment special rule on <bb>Vertus Praetor</bb> units in your army.",
      "limit": {
       "conditions": [
        {
@@ -535,6 +555,7 @@
     {
      "id": "the_kataphraktoi_ares_gunships_heavy_support",
      "printed": "You may field Ares Gunships as Heavy Support Choices.",
+     "printed_markup": "You may field <bb>Ares Gunships</bb> as Heavy Support Choices.",
      "role": {
       "conditions": [
        {
@@ -548,6 +569,7 @@
     {
      "id": "the_kataphraktoi_orion_assault_dropships_dedicated_transport",
      "printed": "You may field Orion Assault Dropships as Dedicated Transports.",
+     "printed_markup": "You may field <bb>Orion Assault Dropships</bb> as Dedicated Transports.",
      "role": {
       "conditions": [
        {
@@ -573,10 +595,12 @@
     "codex": "talons_of_the_emperor"
    },
    "text": "Restrictions\n\n- Your Warlord must be a Knight Centura.\n- Your army must include at least 1 Oblivion Knight unit.\n- Your army may only include units with the Sisters of Silence Keyword.\n- You must include more Infantry than Jetbike units in your army.\n\nBenefits\n\n- For each Oblivion Knight unit in your army, you may field 1 Knight Centura unit in your army without taking up a Force Organization Slot.\n- You may ignore the Limited: 1 Per Detachment special rule on Oblivion Knight units in your army.\n- You may field Oblivion Knights as Troops choices.",
+   "text_markup": "Restrictions\n\n- Your Warlord must be a <bb>Knight Centura</bb>.\n- Your army must include at least 1 <bb>Oblivion Knight</bb> unit.\n- Your army may only include units with the <rb>Sisters of Silence</rb> Keyword.\n- You must include more <bb>Infantry</bb> than <bb>Jetbike</bb> units in your army.\n\nBenefits\n\n- For each <bb>Oblivion Knight</bb> unit in your army, you may field 1 <bb>Knight Centura</bb> unit in your army without taking up a Force Organization Slot.\n- You may ignore the Limited: 1 Per Detachment special rule on <bb>Oblivion Knight</bb> units in your army.\n- You may field <bb>Oblivion Knights</bb> as Troops choices.",
    "restrictions": [
     {
      "id": "chamber_of_oblivion_warlord_knight_centura",
      "printed": "Your Warlord must be a Knight Centura.",
+     "printed_markup": "Your Warlord must be a <bb>Knight Centura</bb>.",
      "scope": "detachment",
      "warlord": {
       "conditions": [
@@ -589,6 +613,7 @@
     {
      "id": "chamber_of_oblivion_oblivion_knight",
      "printed": "Your army must include at least 1 Oblivion Knight unit.",
+     "printed_markup": "Your army must include at least 1 <bb>Oblivion Knight</bb> unit.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -602,6 +627,7 @@
     {
      "id": "chamber_of_oblivion_sisters_of_silence_only",
      "printed": "Your army may only include units with the Sisters of Silence Keyword.",
+     "printed_markup": "Your army may only include units with the <rb>Sisters of Silence</rb> Keyword.",
      "scope": "detachment",
      "every_unit": {
       "must": [
@@ -614,6 +640,7 @@
     {
      "id": "chamber_of_oblivion_more_infantry_than_jetbike",
      "printed": "You must include more Infantry than Jetbike units in your army.",
+     "printed_markup": "You must include more <bb>Infantry</bb> than <bb>Jetbike</bb> units in your army.",
      "scope": "detachment",
      "compare": {
       "more": [
@@ -635,6 +662,7 @@
     {
      "id": "chamber_of_oblivion_knight_centura_unslotted",
      "printed": "For each Oblivion Knight unit in your army, you may field 1 Knight Centura unit in your army without taking up a Force Organization Slot.",
+     "printed_markup": "For each <bb>Oblivion Knight</bb> unit in your army, you may field 1 <bb>Knight Centura</bb> unit in your army without taking up a Force Organization Slot.",
      "unslotted": {
       "conditions": [
        {
@@ -652,6 +680,7 @@
     {
      "id": "chamber_of_oblivion_oblivion_knight_ignore_limited",
      "printed": "You may ignore the Limited: 1 Per Detachment special rule on Oblivion Knight units in your army.",
+     "printed_markup": "You may ignore the Limited: 1 Per Detachment special rule on <bb>Oblivion Knight</bb> units in your army.",
      "limit": {
       "conditions": [
        {
@@ -664,6 +693,7 @@
     {
      "id": "chamber_of_oblivion_oblivion_knights_troops",
      "printed": "You may field Oblivion Knights as Troops choices.",
+     "printed_markup": "You may field <bb>Oblivion Knights</bb> as Troops choices.",
      "role": {
       "conditions": [
        {
@@ -687,10 +717,12 @@
     "codex": "talons_of_the_emperor"
    },
    "text": "Restrictions\n\n- Your army must include at least 1 unit of Eradicators.\n- Your army must include at least 1 unit of Sanctioners.\n- You may not include Silent Furies in your army.\n- All units in your army must have the Sisters of Silence Keyword.\n\nBenefits\n\n- You may field Eradicators as Troops choices.\n- Kharon Pattern Acquisitors in your army gain the Outflank special rule.\n- Sanctioner units in your army may select 2 enemy units for the Marked for Death special rule.",
+   "text_markup": "Restrictions\n\n- Your army must include at least 1 unit of <bb>Eradicators</bb>.\n- Your army must include at least 1 unit of <bb>Sanctioners</bb>.\n- You may not include <bb>Silent Furies</bb> in your army.\n- All units in your army must have the <rb>Sisters of Silence</rb> Keyword.\n\nBenefits\n\n- You may field <bb>Eradicators</bb> as Troops choices.\n- <bb>Kharon Pattern Acquisitors</bb> in your army gain the Outflank special rule.\n- <bb>Sanctioner</bb> units in your army may select 2 enemy units for the Marked for Death special rule.",
    "restrictions": [
     {
      "id": "chamber_of_vigilance_eradicators",
      "printed": "Your army must include at least 1 unit of Eradicators.",
+     "printed_markup": "Your army must include at least 1 unit of <bb>Eradicators</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -704,6 +736,7 @@
     {
      "id": "chamber_of_vigilance_sanctioners",
      "printed": "Your army must include at least 1 unit of Sanctioners.",
+     "printed_markup": "Your army must include at least 1 unit of <bb>Sanctioners</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -717,6 +750,7 @@
     {
      "id": "chamber_of_vigilance_no_silent_furies",
      "printed": "You may not include Silent Furies in your army.",
+     "printed_markup": "You may not include <bb>Silent Furies</bb> in your army.",
      "scope": "detachment",
      "forbidden_units": {
       "conditions": [
@@ -729,6 +763,7 @@
     {
      "id": "chamber_of_vigilance_sisters_of_silence_only",
      "printed": "All units in your army must have the Sisters of Silence Keyword.",
+     "printed_markup": "All units in your army must have the <rb>Sisters of Silence</rb> Keyword.",
      "scope": "detachment",
      "every_unit": {
       "must": [
@@ -743,6 +778,7 @@
     {
      "id": "chamber_of_vigilance_eradicators_troops",
      "printed": "You may field Eradicators as Troops choices.",
+     "printed_markup": "You may field <bb>Eradicators</bb> as Troops choices.",
      "role": {
       "conditions": [
        {
@@ -756,6 +792,7 @@
     {
      "id": "chamber_of_vigilance_kharon_pattern_acquisitor_outflank",
      "printed": "Kharon Pattern Acquisitors in your army gain the Outflank special rule.",
+     "printed_markup": "<bb>Kharon Pattern Acquisitors</bb> in your army gain the Outflank special rule.",
      "rules": {
       "conditions": [
        {
@@ -775,6 +812,9 @@
    "game_time": [
     "Sanctioner units in your army may select 2 enemy units for the Marked for Death special rule."
    ],
+   "game_time_markup": [
+    "<bb>Sanctioner</bb> units in your army may select 2 enemy units for the Marked for Death special rule."
+   ],
    "unencoded": []
   },
   {
@@ -786,10 +826,12 @@
     "codex": "talons_of_the_emperor"
    },
    "text": "Restrictions\n\n- Your army must include at least 1 Silent Judge.\n- Your army must include at least 1 Silent Fury.\n- Your army must include at least 2 units of Subjugators.\n- All units in your army must have the Sisters of Silence Keyword.\n\nBenefits\n\n- You may field Subjugators as Troops choices.\n- You may include 1 Silent Judge unit in your army for each Null Maiden unit in your army without taking up a Force Organization Slot.\n- You may select up to 2 different Sisters of Silence Characters in your army to be Warlords. Both units may generate a Free Warlord trait and purchase a Second Warlord trait for 15pts.",
+   "text_markup": "Restrictions\n\n- Your army must include at least 1 <bb>Silent Judge</bb>.\n- Your army must include at least 1 <bb>Silent Fury</bb>.\n- Your army must include at least 2 units of <bb>Subjugators</bb>.\n- All units in your army must have the <rb>Sisters of Silence</rb> Keyword.\n\nBenefits\n\n- You may field <bb>Subjugators</bb> as Troops choices.\n- You may include 1 <bb>Silent Judge</bb> unit in your army for each <bb>Null Maiden</bb> unit in your army without taking up a Force Organization Slot.\n- You may select up to 2 different <rb>Sisters of Silence</rb> Characters in your army to be Warlords. Both units may generate a Free Warlord trait and purchase a Second Warlord trait for 15pts.",
    "restrictions": [
     {
      "id": "chamber_of_judgement_silent_judge",
      "printed": "Your army must include at least 1 Silent Judge.",
+     "printed_markup": "Your army must include at least 1 <bb>Silent Judge</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -803,6 +845,7 @@
     {
      "id": "chamber_of_judgement_silent_fury",
      "printed": "Your army must include at least 1 Silent Fury.",
+     "printed_markup": "Your army must include at least 1 <bb>Silent Fury</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -816,6 +859,7 @@
     {
      "id": "chamber_of_judgement_subjugators",
      "printed": "Your army must include at least 2 units of Subjugators.",
+     "printed_markup": "Your army must include at least 2 units of <bb>Subjugators</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -829,6 +873,7 @@
     {
      "id": "chamber_of_judgement_sisters_of_silence_only",
      "printed": "All units in your army must have the Sisters of Silence Keyword.",
+     "printed_markup": "All units in your army must have the <rb>Sisters of Silence</rb> Keyword.",
      "scope": "detachment",
      "every_unit": {
       "must": [
@@ -843,6 +888,7 @@
     {
      "id": "chamber_of_judgement_subjugators_troops",
      "printed": "You may field Subjugators as Troops choices.",
+     "printed_markup": "You may field <bb>Subjugators</bb> as Troops choices.",
      "role": {
       "conditions": [
        {
@@ -856,6 +902,7 @@
     {
      "id": "chamber_of_judgement_silent_judge_unslotted",
      "printed": "You may include 1 Silent Judge unit in your army for each Null Maiden unit in your army without taking up a Force Organization Slot.",
+     "printed_markup": "You may include 1 <bb>Silent Judge</bb> unit in your army for each <bb>Null Maiden</bb> unit in your army without taking up a Force Organization Slot.",
      "unslotted": {
       "conditions": [
        {
@@ -873,6 +920,7 @@
     {
      "id": "chamber_of_judgement_second_warlord",
      "printed": "You may select up to 2 different Sisters of Silence Characters in your army to be Warlords.",
+     "printed_markup": "You may select up to 2 different <rb>Sisters of Silence</rb> Characters in your army to be Warlords.",
      "additional_warlords": {
       "conditions": [
        {

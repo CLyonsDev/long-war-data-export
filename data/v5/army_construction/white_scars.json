@@ -1,5 +1,5 @@
 {
- "data_version": "13439c78f15de744",
+ "data_version": "c4e6f8bb69e8f799",
  "format": 1,
  "faction": "white_scars",
  "codex": {
@@ -598,6 +598,7 @@
     {
      "id": "dreadnought_centurion_limited",
      "printed": "All Dreadnought Keyword units and Centurion units gain the Limited: 1 Per Detachment special rule.",
+     "printed_markup": "All <rb>Dreadnought</rb> Keyword units and <bb>Centurion</bb> units gain the Limited: 1 Per Detachment special rule.",
      "rules": {
       "conditions": [
        {
@@ -637,10 +638,12 @@
     "allegiance": "codex/white_scars/allegiances/allegiance_white_scars"
    },
    "text": "Restrictions\n\n- Your army must include at least 2 units of Bike Squads.\n- Your Warlord must be a Space Marine Captain.\n- Devastator Squads, Weapon Support Squads and Gravis Support Squads become Limited: 1 Per Detachment.\n- You may not field Fire Strike Servo Turrets and Tech-Marines may not purchase Thunderfire Cannons.\n\nBenefits\n\n- You may field Bike Squads as Troops choices.\n- You may field 1 Attack Bike or Invader ATV unit per Bike Squad in your army without taking up a Force Organization Slot.\n- Veteran Squad units in your army instead of purchasing Jump Packs may purchase Bikes for 5pts per model.",
+   "text_markup": "Restrictions\n\n- Your army must include at least 2 units of <bb>Bike Squads</bb>.\n- Your Warlord must be a <rb>Space Marine Captain</rb>.\n- <bb>Devastator Squads</bb>, <bb>Weapon Support Squads</bb> and <bb>Gravis Support Squads</bb> become Limited: 1 Per Detachment.\n- You may not field <bb>Fire Strike Servo Turrets</bb> and <bb>Tech-Marines</bb> may not purchase <bb>Thunderfire Cannons</bb>.\n\nBenefits\n\n- You may field <bb>Bike Squads</bb> as Troops choices.\n- You may field 1 <bb>Attack Bike</bb> or <bb>Invader ATV</bb> unit per Bike Squad in your army without taking up a Force Organization Slot.\n- <bb>Veteran Squad</bb> units in your army instead of purchasing Jump Packs may purchase Bikes for 5pts per model.",
    "restrictions": [
     {
      "id": "no_tech_marine_thunderfire_cannon",
      "printed": "Tech-Marines may not purchase Thunderfire Cannons.",
+     "printed_markup": "<bb>Tech-Marines</bb> may not purchase <bb>Thunderfire Cannons</bb>.",
      "scope": "detachment",
      "forbidden_options": {
       "choices": [
@@ -654,6 +657,7 @@
     {
      "id": "bike_squads_min",
      "printed": "Your army must include at least 2 units of Bike Squads.",
+     "printed_markup": "Your army must include at least 2 units of <bb>Bike Squads</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -667,29 +671,20 @@
     {
      "id": "warlord_space_marine_captain",
      "printed": "Your Warlord must be a Space Marine Captain.",
+     "printed_markup": "Your Warlord must be a <rb>Space Marine Captain</rb>.",
      "scope": "detachment",
      "warlord": {
       "conditions": [
        {
-        "any_of": [
-         {
-          "datasheet": "codex/space_marines/roster/space_marine_captain"
-         },
-         {
-          "datasheet": "codex/white_scars/roster/kor_sarro_khan_master_of_the_hunt"
-         },
-         {
-          "datasheet": "codex/white_scars/roster/suboden_khan"
-         }
-        ]
+        "keyword": "Captain"
        }
       ]
-     },
-     "print_defect": "The book names only the Space Marine Captain. This data reads Kor'sarro Khan and Suboden Khan as Space Marine Captains for this rule."
+     }
     },
     {
      "id": "no_firestrike_turret",
      "printed": "You may not field Fire Strike Servo Turrets",
+     "printed_markup": "You may not field <bb>Fire Strike Servo Turrets</bb>",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -705,6 +700,7 @@
     {
      "id": "devastator_weapon_gravis_limited",
      "printed": "Devastator Squads, Weapon Support Squads and Gravis Support Squads become Limited: 1 Per Detachment.",
+     "printed_markup": "<bb>Devastator Squads</bb>, <bb>Weapon Support Squads</bb> and <bb>Gravis Support Squads</bb> become Limited: 1 Per Detachment.",
      "rules": {
       "conditions": [
        {
@@ -735,6 +731,7 @@
     {
      "id": "bike_squads_troops",
      "printed": "You may field Bike Squads as Troops choices.",
+     "printed_markup": "You may field <bb>Bike Squads</bb> as Troops choices.",
      "role": {
       "conditions": [
        {
@@ -748,6 +745,7 @@
     {
      "id": "attack_bike_invader_atv_per_bike_squad",
      "printed": "You may field 1 Attack Bike or Invader ATV unit per Bike Squad in your army without taking up a Force Organization Slot.",
+     "printed_markup": "You may field 1 <bb>Attack Bike</bb> or <bb>Invader ATV</bb> unit per Bike Squad in your army without taking up a Force Organization Slot.",
      "unslotted": {
       "conditions": [
        {
@@ -772,6 +770,7 @@
     {
      "id": "veteran_squad_bikes",
      "printed": "Veteran Squad units in your army instead of purchasing Jump Packs may purchase Bikes for 5pts per model.",
+     "printed_markup": "<bb>Veteran Squad</bb> units in your army instead of purchasing Jump Packs may purchase Bikes for 5pts per model.",
      "options": [
       {
        "book_options": "white_scars",
@@ -792,6 +791,7 @@
     "allegiance": "codex/white_scars/allegiances/allegiance_white_scars"
    },
    "text": "Restrictions\n\n- All units in your army must have the Kharash special rule.\n- Your army may not include a unit with the Captain Keyword.\n- No units in your army may be placed in Outflank or Deep Strike.\n\nBenefits\n\n- You may field Ebon Keshig Cohorts as Troops choices.\n- Any Infantry, Bike, Jetbike or Cavalry unit in your army may purchase the Kharash special rule for 10pts per unit.\n- Centurion units ignore the Limited: 1 Per Detachment special rule (see Core Traits).",
+   "text_markup": "Restrictions\n\n- All units in your army must have the Kharash special rule.\n- Your army may not include a unit with the <bb>Captain</bb> Keyword.\n- No units in your army may be placed in Outflank or Deep Strike.\n\nBenefits\n\n- You may field <bb>Ebon Keshig Cohorts</bb> as Troops choices.\n- Any <bb>Infantry</bb>, <bb>Bike</bb>, <bb>Jetbike</bb> or <bb>Cavalry</bb> unit in your army may purchase the Kharash special rule for 10pts per unit.\n- <bb>Centurion</bb> units ignore the Limited: 1 Per Detachment special rule (see Core Traits).",
    "restrictions": [
     {
      "id": "all_units_kharash",
@@ -812,6 +812,7 @@
     {
      "id": "no_captain_keyword",
      "printed": "Your army may not include a unit with the Captain Keyword.",
+     "printed_markup": "Your army may not include a unit with the <bb>Captain</bb> Keyword.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -827,6 +828,7 @@
     {
      "id": "ebon_keshig_cohorts_troops",
      "printed": "You may field Ebon Keshig Cohorts as Troops choices.",
+     "printed_markup": "You may field <bb>Ebon Keshig Cohorts</bb> as Troops choices.",
      "role": {
       "conditions": [
        {
@@ -840,6 +842,7 @@
     {
      "id": "kharash_purchase",
      "printed": "Any Infantry, Bike, Jetbike or Cavalry unit in your army may purchase the Kharash special rule for 10pts per unit.",
+     "printed_markup": "Any <bb>Infantry</bb>, <bb>Bike</bb>, <bb>Jetbike</bb> or <bb>Cavalry</bb> unit in your army may purchase the Kharash special rule for 10pts per unit.",
      "options": [
       {
        "book_options": "white_scars",
@@ -850,6 +853,7 @@
     {
      "id": "centurions_ignore_limited",
      "printed": "Centurion units ignore the Limited: 1 Per Detachment special rule (see Core Traits).",
+     "printed_markup": "<bb>Centurion</bb> units ignore the Limited: 1 Per Detachment special rule (see Core Traits).",
      "suppress_rules": {
       "conditions": [
        {

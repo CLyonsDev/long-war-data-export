@@ -1,5 +1,5 @@
 {
- "data_version": "a57d0f4a401ecd5b",
+ "data_version": "f546f45dac1561a2",
  "format": 1,
  "faction": "thousand_sons",
  "codex": {
@@ -374,6 +374,7 @@
     {
      "id": "mark_of_tzeentch_or_keyword",
      "printed": "All of your units must have the Mark of Tzeentch or Tzeentch Keyword.",
+     "printed_markup": "All of your units must have the Mark of Tzeentch or <rb>Tzeentch</rb> Keyword.",
      "scope": "detachment",
      "every_unit": {
       "must": [
@@ -399,6 +400,7 @@
     {
      "id": "allies_tzeentch_keyword",
      "printed": "You may only include allied units that have the Tzeentch Keyword.",
+     "printed_markup": "You may only include allied units that have the <rb>Tzeentch</rb> Keyword.",
      "scope": "detachment",
      "allies": {
       "factions": [
@@ -458,6 +460,7 @@
     {
      "id": "chaos_lord_excluded_upgrades",
      "printed": "Chaos Lords in your army may not purchase the Master of Possessions or Lord Discordant upgrades.",
+     "printed_markup": "<bb>Chaos Lords</bb> in your army may not purchase the Master of Possessions or Lord Discordant upgrades.",
      "scope": "detachment",
      "excluded_choices": {
       "conditions": [
@@ -480,6 +483,7 @@
     {
      "id": "chaos_champion_excluded_upgrades",
      "printed": "Chaos Champions in your army may not purchase the Dark Apostle, Master of Executions or Warp Smith upgrades.",
+     "printed_markup": "<bb>Chaos Champions</bb> in your army may not purchase the Dark Apostle, Master of Executions or Warp Smith upgrades.",
      "scope": "detachment",
      "excluded_choices": {
       "conditions": [
@@ -508,6 +512,7 @@
     {
      "id": "brotherhood_of_sorcerers_range",
      "printed": "Thousand Sons units gain +6\" to the range of all Psychic Powers they know.",
+     "printed_markup": "<rb>Thousand Sons</rb> units gain +6\" to the range of all Psychic Powers they know.",
      "weapon_stat_mods": {
       "conditions": [
        {
@@ -561,10 +566,12 @@
     "allegiance": "codex/thousand_sons/allegiances/allegiance_thousand_sons"
    },
    "text": "Requirements\n\n- Your army must include at least 2 Rubric Marine units.\n- Your army must include at least 1 Chaos Lord.\n- Your army must include at least 1 Sorcerer Disciples unit.\n\nBenefits\n\n- You may field Chaos Champions as Elite choices.\n- You may field Sorcerer Disciples as Troops choices, but they gain the Support Squad special rule.\n- After deployment, when determining who will take the First Turn, you may force both players to re-roll the roll-off.",
+   "text_markup": "Requirements\n\n- Your army must include at least 2 <bb>Rubric Marine</bb> units.\n- Your army must include at least 1 <bb>Chaos Lord</bb>.\n- Your army must include at least 1 <bb>Sorcerer Disciples</bb> unit.\n\nBenefits\n\n- You may field <bb>Chaos Champions</bb> as Elite choices.\n- You may field <bb>Sorcerer Disciples</bb> as Troops choices, but they gain the Support Squad special rule.\n- After deployment, when determining who will take the First Turn, you may force both players to re-roll the roll-off.",
    "restrictions": [
     {
      "id": "rubric_marine_units",
      "printed": "Your army must include at least 2 Rubric Marine units.",
+     "printed_markup": "Your army must include at least 2 <bb>Rubric Marine</bb> units.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -578,6 +585,7 @@
     {
      "id": "chaos_lord",
      "printed": "Your army must include at least 1 Chaos Lord.",
+     "printed_markup": "Your army must include at least 1 <bb>Chaos Lord</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -591,6 +599,7 @@
     {
      "id": "sorcerer_disciples_unit",
      "printed": "Your army must include at least 1 Sorcerer Disciples unit.",
+     "printed_markup": "Your army must include at least 1 <bb>Sorcerer Disciples</bb> unit.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -606,6 +615,7 @@
     {
      "id": "chaos_champions_elites",
      "printed": "You may field Chaos Champions as Elite choices.",
+     "printed_markup": "You may field <bb>Chaos Champions</bb> as Elite choices.",
      "role": {
       "conditions": [
        {
@@ -619,6 +629,7 @@
     {
      "id": "sorcerer_disciples_troops",
      "printed": "You may field Sorcerer Disciples as Troops choices, but they gain the Support Squad special rule.",
+     "printed_markup": "You may field <bb>Sorcerer Disciples</bb> as Troops choices, but they gain the Support Squad special rule.",
      "role": {
       "conditions": [
        {
@@ -632,6 +643,7 @@
     {
      "id": "sorcerer_disciples_troops_support_squad",
      "printed": "You may field Sorcerer Disciples as Troops choices, but they gain the Support Squad special rule.",
+     "printed_markup": "You may field <bb>Sorcerer Disciples</bb> as Troops choices, but they gain the Support Squad special rule.",
      "rules": {
       "conditions": [
        {
@@ -665,10 +677,12 @@
     "allegiance": "codex/thousand_sons/allegiances/allegiance_thousand_sons"
    },
    "text": "Requirements\n\n- Your army must include at least 2 Scarab Occult units.\n- Your army may not include Ahriman.\n- If your army includes Magnus the Red, Daemon Primarch of the Thousand Sons, he must be your Warlord.\n\nBenefits\n\n- You may field Scarab Occult units as Troops choices.\n- You may select 1 Scarab Occult unit in your army to become Sekhmet Terminators. The chosen unit gains +1 to their Weapon Skill (WS) characteristic.\n- Magnus the Red, Daemon Primarch of the Thousand Sons in your army increases the range of the Firestorm of Tzeentch special rule to 18\".",
+   "text_markup": "Requirements\n\n- Your army must include at least 2 <bb>Scarab Occult</bb> units.\n- Your army may not include <bb>Ahriman</bb>.\n- If your army includes <bb>Magnus the Red, Daemon Primarch of the Thousand Sons</bb>, he must be your Warlord.\n\nBenefits\n\n- You may field <bb>Scarab Occult</bb> units as Troops choices.\n- You may select 1 <bb>Scarab Occult</bb> unit in your army to become Sekhmet Terminators. The chosen unit gains +1 to their Weapon Skill (WS) characteristic.\n- <bb>Magnus the Red, Daemon Primarch of the Thousand Sons</bb> in your army increases the range of the Firestorm of Tzeentch special rule to 18\".",
    "restrictions": [
     {
      "id": "scarab_occult_units",
      "printed": "Your army must include at least 2 Scarab Occult units.",
+     "printed_markup": "Your army must include at least 2 <bb>Scarab Occult</bb> units.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -682,6 +696,7 @@
     {
      "id": "no_ahriman",
      "printed": "Your army may not include Ahriman.",
+     "printed_markup": "Your army may not include <bb>Ahriman</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -695,6 +710,7 @@
     {
      "id": "magnus_warlord_if_present",
      "printed": "If your army includes Magnus the Red, Daemon Primarch of the Thousand Sons, he must be your Warlord.",
+     "printed_markup": "If your army includes <bb>Magnus the Red, Daemon Primarch of the Thousand Sons</bb>, he must be your Warlord.",
      "scope": "detachment",
      "warlord": {
       "conditions": [
@@ -710,6 +726,7 @@
     {
      "id": "scarab_occult_troops",
      "printed": "You may field Scarab Occult units as Troops choices.",
+     "printed_markup": "You may field <bb>Scarab Occult</bb> units as Troops choices.",
      "role": {
       "conditions": [
        {
@@ -723,6 +740,7 @@
     {
      "id": "sekhmet_terminators",
      "printed": "You may select 1 Scarab Occult unit in your army to become Sekhmet Terminators. The chosen unit gains +1 to their Weapon Skill (WS) characteristic.",
+     "printed_markup": "You may select 1 <bb>Scarab Occult</bb> unit in your army to become Sekhmet Terminators. The chosen unit gains +1 to their Weapon Skill (WS) characteristic.",
      "options": [
       {
        "book_options": "thousand_sons",
@@ -733,6 +751,9 @@
    ],
    "game_time": [
     "Magnus the Red, Daemon Primarch of the Thousand Sons in your army increases the range of the Firestorm of Tzeentch special rule to 18\"."
+   ],
+   "game_time_markup": [
+    "<bb>Magnus the Red, Daemon Primarch of the Thousand Sons</bb> in your army increases the range of the Firestorm of Tzeentch special rule to 18\"."
    ],
    "unencoded": []
   },
@@ -745,6 +766,7 @@
     "allegiance": "codex/thousand_sons/allegiances/allegiance_thousand_sons"
    },
    "text": "Requirements\n\n- Your army must include at least 1 unit with the Daemon special rule.\n- Your army must include a Daemon Prince or Lord of Change.\n- Your army must include at least 1 Cultist Mob or Tzaangor unit.\n\nBenefits\n\n- You may field the following units from Codex – Renegades & Heretics with the Mark of Tzeentch as part of your Primary Detachment.\n- You may field the following units from Codex – Chaos Daemons with the Mark of Tzeentch as part of your Primary Detachment.\n- Once per Battle Round, you can change the dice result of any single roll made by you to either a 1 or a 6.",
+   "text_markup": "Requirements\n\n- Your army must include at least 1 unit with the Daemon special rule.\n- Your army must include a <rb>Daemon Prince</rb> or <bb>Lord of Change</bb>.\n- Your army must include at least 1 <bb>Cultist Mob</bb> or <bb>Tzaangor</bb> unit.\n\nBenefits\n\n- You may field the following units from Codex – Renegades & Heretics with the Mark of Tzeentch as part of your Primary Detachment.\n- You may field the following units from Codex – Chaos Daemons with the Mark of Tzeentch as part of your Primary Detachment.\n- Once per Battle Round, you can change the dice result of any single roll made by you to either a 1 or a 6.",
    "restrictions": [
     {
      "id": "daemon_unit",
@@ -777,16 +799,14 @@
     {
      "id": "daemon_prince_or_lord_of_change",
      "printed": "Your army must include a Daemon Prince or Lord of Change.",
+     "printed_markup": "Your army must include a <rb>Daemon Prince</rb> or <bb>Lord of Change</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
        {
         "any_of": [
          {
-          "datasheet": "codex/chaos_space_marines/roster/daemon_prince"
-         },
-         {
-          "datasheet": "codex/chaos_daemons/roster/daemon_prince"
+          "keyword": "Daemon Prince"
          },
          {
           "datasheet": "codex/chaos_daemons/roster/lord_of_change"
@@ -800,6 +820,7 @@
     {
      "id": "cultist_mob_or_tzaangor",
      "printed": "Your army must include at least 1 Cultist Mob or Tzaangor unit.",
+     "printed_markup": "Your army must include at least 1 <bb>Cultist Mob</bb> or <bb>Tzaangor</bb> unit.",
      "scope": "detachment",
      "units": {
       "conditions": [

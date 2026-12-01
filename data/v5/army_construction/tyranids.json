@@ -1,5 +1,5 @@
 {
- "data_version": "fba54fc2239e5c88",
+ "data_version": "3601e6801196a978",
  "format": 1,
  "faction": "tyranids",
  "codex": {
@@ -345,6 +345,7 @@
     {
      "id": "heavy_support_per_1000",
      "printed": "A Behemoth Army must have at least 1 Heavy Support choice for every 1000pts.",
+     "printed_markup": "A <rb>Behemoth</rb> Army must have at least 1 Heavy Support choice for every 1000pts.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -389,6 +390,10 @@
     "Once per game, at the start of the Battle Round, you may change which Adaptive Physiology your army benefits from (see army special rules).",
     "If a Gorgon army does not slay more units than the opponent by the end of the game, you lose 1VP."
    ],
+   "game_time_markup": [
+    "Once per game, at the start of the Battle Round, you may change which Adaptive Physiology your army benefits from (see army special rules).",
+    "If a <rb>Gorgon</rb> army does not slay more units than the opponent by the end of the game, you lose 1VP."
+   ],
    "unencoded": []
   },
   {
@@ -414,6 +419,7 @@
     {
      "id": "troops_per_1000",
      "printed": "A Hydra army must have 3 Troops choices for every 1000pts.",
+     "printed_markup": "A <rb>Hydra</rb> army must have 3 Troops choices for every 1000pts.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -432,6 +438,9 @@
    "benefits": [],
    "game_time": [
     "At the start of combat, at initiative step 10, if a Hydra Hormagaunt Brood, Ripper Swarm, or Termagant Brood unit has more models in its unit than enemy models in all engaged units, they gain +1 to their Weapon Skill (WS) characteristic. Ripper Swarms models count as 4 models for this special rule."
+   ],
+   "game_time_markup": [
+    "At the start of combat, at initiative step 10, if a <rb>Hydra</rb> <bb>Hormagaunt Brood</bb>, <bb>Ripper Swarm</bb>, or <bb>Termagant Brood</bb> unit has more models in its unit than enemy models in all engaged units, they gain +1 to their Weapon Skill (WS) characteristic. Ripper Swarms models count as 4 models for this special rule."
    ],
    "unencoded": []
   },
@@ -458,6 +467,7 @@
     {
      "id": "more_elite_than_heavy_support",
      "printed": "A Jourmangandr army must have more Elite choices than Heavy Support choices.",
+     "printed_markup": "A <rb>Jourmangandr</rb> army must have more Elite choices than Heavy Support choices.",
      "scope": "detachment",
      "compare": {
       "more": [
@@ -479,6 +489,7 @@
     {
      "id": "burrow_ambush_deep_strike",
      "printed": "Jourmangandr Monster & Infantry units that are not equipped with Wings gain the Deep Strike special rule.",
+     "printed_markup": "<rb>Jourmangandr</rb> <bb>Monster</bb> & <bb>Infantry</bb> units that are not equipped with Wings gain the Deep Strike special rule.",
      "rules": {
       "conditions": [
        {
@@ -516,6 +527,9 @@
    "game_time": [
     "The turn a Jourmangandr unit without Wings arrives from Deep Strike, it gains the Sudden Strike special rule."
    ],
+   "game_time_markup": [
+    "The turn a <rb>Jourmangandr</rb> unit without Wings arrives from Deep Strike, it gains the Sudden Strike special rule."
+   ],
    "unencoded": []
   },
   {
@@ -541,6 +555,7 @@
     {
      "id": "more_fast_attack_than_heavy_support",
      "printed": "A Kraken army must include more Fast Attack Choices than Heavy Support choices.",
+     "printed_markup": "A <rb>Kraken</rb> army must include more Fast Attack Choices than Heavy Support choices.",
      "scope": "detachment",
      "compare": {
       "more": [
@@ -586,6 +601,9 @@
    "game_time": [
     "Kronos units must attempt to charge any units with the Psyker (x) rule or units with models with the Psyker (x) rule in them if they are eligible to charge in the charge Phase unless another unit is closer."
    ],
+   "game_time_markup": [
+    "<rb>Kronos</rb> units must attempt to charge any units with the Psyker (x) rule or units with models with the Psyker (x) rule in them if they are eligible to charge in the charge Phase unless another unit is closer."
+   ],
    "unencoded": []
   },
   {
@@ -613,6 +631,10 @@
     "Leviathan units in Synapse gain the Preferred Enemy special rule.",
     "If a Leviathan unit with the Synapse special rule is slain, and removed from play, any Leviathan unit within 6\" of the slain unit not currently effected by Synapse must immediately make a Pinning test."
    ],
+   "game_time_markup": [
+    "<rb>Leviathan</rb> units in Synapse gain the Preferred Enemy special rule.",
+    "If a <rb>Leviathan</rb> unit with the Synapse special rule is slain, and removed from play, any <rb>Leviathan</rb> unit within 6\" of the slain unit not currently effected by Synapse must immediately make a Pinning test."
+   ],
    "unencoded": []
   }
  ],
@@ -626,10 +648,12 @@
     "codex": "tyranids"
    },
    "text": "Restrictions\n\n- Your army must include more Assault keyword units than it does Feeder keyword units.\n- Your army must include at least 1 Command keyword units.\n- Your army must include 3 Assault keyword unit for every 1000pts.\n\nBenefits\n\n- At the start of each of your Movement Phases, Hormagaunt units in your army regain D3 lost models.\n- Tyranid Monster type units in your army gain the Outflank Special rule.\n- Once per game, you can summon 1 Spore Mine or Mucolid Spore unit. That unit arrives via the Deep Strike special rule automatically with no deviation.",
+   "text_markup": "Restrictions\n\n- Your army must include more <rb>Assault</rb> keyword units than it does <rb>Feeder</rb> keyword units.\n- Your army must include at least 1 <rb>Command</rb> keyword units.\n- Your army must include 3 <rb>Assault</rb> keyword unit for every 1000pts.\n\nBenefits\n\n- At the start of each of your Movement Phases, <bb>Hormagaunt</bb> units in your army regain D3 lost models.\n- <rb>Tyranid</rb> <bb>Monster</bb> type units in your army gain the Outflank Special rule.\n- Once per game, you can summon 1 <bb>Spore Mine</bb> or <bb>Mucolid Spore</bb> unit. That unit arrives via the Deep Strike special rule automatically with no deviation.",
    "restrictions": [
     {
      "id": "more_assault_than_feeder",
      "printed": "Your army must include more Assault keyword units than it does Feeder keyword units.",
+     "printed_markup": "Your army must include more <rb>Assault</rb> keyword units than it does <rb>Feeder</rb> keyword units.",
      "scope": "detachment",
      "compare": {
       "more": [
@@ -649,6 +673,7 @@
     {
      "id": "command_unit",
      "printed": "Your army must include at least 1 Command keyword units.",
+     "printed_markup": "Your army must include at least 1 <rb>Command</rb> keyword units.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -662,6 +687,7 @@
     {
      "id": "assault_per_1000",
      "printed": "Your army must include 3 Assault keyword unit for every 1000pts.",
+     "printed_markup": "Your army must include 3 <rb>Assault</rb> keyword unit for every 1000pts.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -681,6 +707,7 @@
     {
      "id": "monster_outflank",
      "printed": "Tyranid Monster type units in your army gain the Outflank Special rule.",
+     "printed_markup": "<rb>Tyranid</rb> <bb>Monster</bb> type units in your army gain the Outflank Special rule.",
      "rules": {
       "conditions": [
        {
@@ -704,6 +731,10 @@
     "At the start of each of your Movement Phases, Hormagaunt units in your army regain D3 lost models.",
     "Once per game, you can summon 1 Spore Mine or Mucolid Spore unit. That unit arrives via the Deep Strike special rule automatically with no deviation."
    ],
+   "game_time_markup": [
+    "At the start of each of your Movement Phases, <bb>Hormagaunt</bb> units in your army regain D3 lost models.",
+    "Once per game, you can summon 1 <bb>Spore Mine</bb> or <bb>Mucolid Spore</bb> unit. That unit arrives via the Deep Strike special rule automatically with no deviation."
+   ],
    "unencoded": []
   },
   {
@@ -715,10 +746,12 @@
     "codex": "tyranids"
    },
    "text": "Restrictions\n\n- Your army must include 2 Monster type units with the Assault Keyword for every 1000pts.\n- Your army must include at least 1 Carnifex Brood.\n- Your warlord must be a Hive Tyrant.\n\nBenefits\n\n- Your army may include Carnifex Broods as Troops choices.\n- You may field Maleceptors as Elites choices.\n- You may field Toxicrene as Elites choices.\n- You may field Haruspex as Elites choices.",
+   "text_markup": "Restrictions\n\n- Your army must include 2 <bb>Monster</bb> type units with the <rb>Assault</rb> Keyword for every 1000pts.\n- Your army must include at least 1 <bb>Carnifex Brood</bb>.\n- Your warlord must be a <bb>Hive Tyrant</bb>.\n\nBenefits\n\n- Your army may include <bb>Carnifex Broods</bb> as Troops choices.\n- You may field <bb>Maleceptors</bb> as Elites choices.\n- You may field <bb>Toxicrene</bb> as Elites choices.\n- You may field <bb>Haruspex</bb> as Elites choices.",
    "restrictions": [
     {
      "id": "monster_assault_per_1000",
      "printed": "Your army must include 2 Monster type units with the Assault Keyword for every 1000pts.",
+     "printed_markup": "Your army must include 2 <bb>Monster</bb> type units with the <rb>Assault</rb> Keyword for every 1000pts.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -739,6 +772,7 @@
     {
      "id": "carnifex_brood_unit",
      "printed": "Your army must include at least 1 Carnifex Brood.",
+     "printed_markup": "Your army must include at least 1 <bb>Carnifex Brood</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -752,6 +786,7 @@
     {
      "id": "warlord_hive_tyrant",
      "printed": "Your warlord must be a Hive Tyrant.",
+     "printed_markup": "Your warlord must be a <bb>Hive Tyrant</bb>.",
      "scope": "detachment",
      "warlord": {
       "conditions": [
@@ -766,6 +801,7 @@
     {
      "id": "carnifex_brood_troops",
      "printed": "Your army may include Carnifex Broods as Troops choices.",
+     "printed_markup": "Your army may include <bb>Carnifex Broods</bb> as Troops choices.",
      "role": {
       "conditions": [
        {
@@ -779,6 +815,7 @@
     {
      "id": "maleceptor_elites",
      "printed": "You may field Maleceptors as Elites choices.",
+     "printed_markup": "You may field <bb>Maleceptors</bb> as Elites choices.",
      "role": {
       "conditions": [
        {
@@ -792,6 +829,7 @@
     {
      "id": "toxicrene_elites",
      "printed": "You may field Toxicrene as Elites choices.",
+     "printed_markup": "You may field <bb>Toxicrene</bb> as Elites choices.",
      "role": {
       "conditions": [
        {
@@ -805,6 +843,7 @@
     {
      "id": "haruspex_elites",
      "printed": "You may field Haruspex as Elites choices.",
+     "printed_markup": "You may field <bb>Haruspex</bb> as Elites choices.",
      "role": {
       "conditions": [
        {
@@ -828,10 +867,12 @@
     "codex": "tyranids"
    },
    "text": "Restrictions\n\n- You cannot include Vanguard keywords in your army.\n- Your army must include more Feeder Keyword units than Assault Keyword units.\n- One Zoanthrope unit in your army must be upgraded with the Neurothrope upgrade.\n\nBenefits\n\n- You may include an additional Fortification Slot for every 1000pts.\n- You may include Malanthropes as HQ choices.\n- You may include Hive Guard as Troops choices in your army.\n- Sporocysts in your army may be deployed outside of your deployment zone.",
+   "text_markup": "Restrictions\n\n- You cannot include <rb>Vanguard</rb> keywords in your army.\n- Your army must include more <rb>Feeder</rb> Keyword units than <rb>Assault</rb> Keyword units.\n- One <bb>Zoanthrope</bb> unit in your army must be upgraded with the <bb>Neurothrope</bb> upgrade.\n\nBenefits\n\n- You may include an additional Fortification Slot for every 1000pts.\n- You may include <bb>Malanthropes</bb> as HQ choices.\n- You may include <bb>Hive Guard</bb> as Troops choices in your army.\n- <bb>Sporocysts</bb> in your army may be deployed outside of your deployment zone.",
    "restrictions": [
     {
      "id": "no_vanguard",
      "printed": "You cannot include Vanguard keywords in your army.",
+     "printed_markup": "You cannot include <rb>Vanguard</rb> keywords in your army.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -845,6 +886,7 @@
     {
      "id": "more_feeder_than_assault",
      "printed": "Your army must include more Feeder Keyword units than Assault Keyword units.",
+     "printed_markup": "Your army must include more <rb>Feeder</rb> Keyword units than <rb>Assault</rb> Keyword units.",
      "scope": "detachment",
      "compare": {
       "more": [
@@ -864,6 +906,7 @@
     {
      "id": "zoanthrope_neurothrope",
      "printed": "One Zoanthrope unit in your army must be upgraded with the Neurothrope upgrade.",
+     "printed_markup": "One <bb>Zoanthrope</bb> unit in your army must be upgraded with the <bb>Neurothrope</bb> upgrade.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -894,6 +937,7 @@
     {
      "id": "malanthrope_hq",
      "printed": "You may include Malanthropes as HQ choices.",
+     "printed_markup": "You may include <bb>Malanthropes</bb> as HQ choices.",
      "role": {
       "conditions": [
        {
@@ -907,6 +951,7 @@
     {
      "id": "hive_guard_troops",
      "printed": "You may include Hive Guard as Troops choices in your army.",
+     "printed_markup": "You may include <bb>Hive Guard</bb> as Troops choices in your army.",
      "role": {
       "conditions": [
        {
@@ -921,6 +966,9 @@
    "game_time": [
     "Sporocysts in your army may be deployed outside of your deployment zone."
    ],
+   "game_time_markup": [
+    "<bb>Sporocysts</bb> in your army may be deployed outside of your deployment zone."
+   ],
    "unencoded": []
   },
   {
@@ -932,10 +980,12 @@
     "codex": "tyranids"
    },
    "text": "Restrictions\n\n- Your Army must include at least 1 Hive Tyrant with Wings.\n- Your army must include 1 Tyranid Warrior unit with Wings.\n- Your army must include 2 units of Gargoyles.\n- Your army must include more units with the Fly keyword than units without.\n\nBenefits\n\n- If the Battle Plan you are using has the Night Fighting rules, those rules are automatically in effect. You may select if the Night Fighting will be Dawn or Dusk.\n- You may field Harpy Broods as Heavy Support Choices.\n- You may field Gargoyles Broods as Troops Choices.",
+   "text_markup": "Restrictions\n\n- Your Army must include at least 1 <bb>Hive Tyrant</bb> with Wings.\n- Your army must include 1 <bb>Tyranid Warrior</bb> unit with Wings.\n- Your army must include 2 units of <bb>Gargoyles</bb>.\n- Your army must include more units with the <rb>Fly</rb> keyword than units without.\n\nBenefits\n\n- If the Battle Plan you are using has the Night Fighting rules, those rules are automatically in effect. You may select if the Night Fighting will be Dawn or Dusk.\n- You may field <bb>Harpy Broods</bb> as Heavy Support Choices.\n- You may field <bb>Gargoyles Broods</bb> as Troops Choices.",
    "restrictions": [
     {
      "id": "hive_tyrant_with_wings",
      "printed": "Your Army must include at least 1 Hive Tyrant with Wings.",
+     "printed_markup": "Your Army must include at least 1 <bb>Hive Tyrant</bb> with Wings.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -957,6 +1007,7 @@
     {
      "id": "tyranid_warrior_with_wings",
      "printed": "Your army must include 1 Tyranid Warrior unit with Wings.",
+     "printed_markup": "Your army must include 1 <bb>Tyranid Warrior</bb> unit with Wings.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -978,6 +1029,7 @@
     {
      "id": "gargoyle_units",
      "printed": "Your army must include 2 units of Gargoyles.",
+     "printed_markup": "Your army must include 2 units of <bb>Gargoyles</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -991,6 +1043,7 @@
     {
      "id": "more_fly_than_not",
      "printed": "Your army must include more units with the Fly keyword than units without.",
+     "printed_markup": "Your army must include more units with the <rb>Fly</rb> keyword than units without.",
      "scope": "detachment",
      "compare": {
       "more": [
@@ -1023,6 +1076,7 @@
     {
      "id": "harpy_heavy_support",
      "printed": "You may field Harpy Broods as Heavy Support Choices.",
+     "printed_markup": "You may field <bb>Harpy Broods</bb> as Heavy Support Choices.",
      "role": {
       "conditions": [
        {
@@ -1036,6 +1090,7 @@
     {
      "id": "gargoyle_troops",
      "printed": "You may field Gargoyles Broods as Troops Choices.",
+     "printed_markup": "You may field <bb>Gargoyles Broods</bb> as Troops Choices.",
      "role": {
       "conditions": [
        {
@@ -1061,10 +1116,12 @@
     "codex": "tyranids"
    },
    "text": "Restrictions\n\n- Your army must include at least 2 units of Raveners.\n- Your army must include at least 1 Trygon with the Trygon Prime upgrade.\n- Your army must include at least 1 Mawloc.\n\nBenefits\n\n- Trygon units in your army with the Trygon Prime upgrade are HQ choices instead of Fast Attack choices.\n- You may take Trygons as Elite choices instead of Fast Attack Choices.\n- The turn in which a Trygon, Mawloc or Raveners unit arrives from Deep Strike, it gains the benefit of a 4+ Cover Save until the start of the next turn.",
+   "text_markup": "Restrictions\n\n- Your army must include at least 2 units of <bb>Raveners</bb>.\n- Your army must include at least 1 <bb>Trygon</bb> with the <bb>Trygon Prime</bb> upgrade.\n- Your army must include at least 1 <bb>Mawloc</bb>.\n\nBenefits\n\n- <bb>Trygon</bb> units in your army with the Trygon Prime upgrade are HQ choices instead of Fast Attack choices.\n- You may take <bb>Trygons</bb> as Elite choices instead of Fast Attack Choices.\n- The turn in which a <bb>Trygon</bb>, <bb>Mawloc</bb> or <bb>Raveners</bb> unit arrives from Deep Strike, it gains the benefit of a 4+ Cover Save until the start of the next turn.",
    "restrictions": [
     {
      "id": "raveners_units",
      "printed": "Your army must include at least 2 units of Raveners.",
+     "printed_markup": "Your army must include at least 2 units of <bb>Raveners</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -1078,6 +1135,7 @@
     {
      "id": "trygon_prime",
      "printed": "Your army must include at least 1 Trygon with the Trygon Prime upgrade.",
+     "printed_markup": "Your army must include at least 1 <bb>Trygon</bb> with the <bb>Trygon Prime</bb> upgrade.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -1097,6 +1155,7 @@
     {
      "id": "mawloc_unit",
      "printed": "Your army must include at least 1 Mawloc.",
+     "printed_markup": "Your army must include at least 1 <bb>Mawloc</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -1112,6 +1171,7 @@
     {
      "id": "trygon_prime_hq",
      "printed": "Trygon units in your army with the Trygon Prime upgrade are HQ choices instead of Fast Attack choices.",
+     "printed_markup": "<bb>Trygon</bb> units in your army with the Trygon Prime upgrade are HQ choices instead of Fast Attack choices.",
      "role": {
       "conditions": [
        {
@@ -1134,6 +1194,7 @@
     {
      "id": "trygon_elites",
      "printed": "You may take Trygons as Elite choices instead of Fast Attack Choices.",
+     "printed_markup": "You may take <bb>Trygons</bb> as Elite choices instead of Fast Attack Choices.",
      "role": {
       "conditions": [
        {
@@ -1148,6 +1209,9 @@
    "game_time": [
     "The turn in which a Trygon, Mawloc or Raveners unit arrives from Deep Strike, it gains the benefit of a 4+ Cover Save until the start of the next turn."
    ],
+   "game_time_markup": [
+    "The turn in which a <bb>Trygon</bb>, <bb>Mawloc</bb> or <bb>Raveners</bb> unit arrives from Deep Strike, it gains the benefit of a 4+ Cover Save until the start of the next turn."
+   ],
    "unencoded": []
   },
   {
@@ -1159,10 +1223,12 @@
     "codex": "tyranids"
    },
    "text": "Restrictions\n\n- You must include 2 Hormagaunt units with the Neurogaunt upgrade.\n- You must include 1 Neurotyrant which must be your Warlord.\n- You must include more units with the Synapse special rule than without.\n\nBenefits\n\n- You may field Zoanthropes as Troops choices.\n- You may field Maleceptor as Elites choices.\n- Neurotyrants in your army gain the Warp Blast (see Zoanthropes pg37).",
+   "text_markup": "Restrictions\n\n- You must include 2 <bb>Hormagaunt</bb> units with the Neurogaunt upgrade.\n- You must include 1 <bb>Neurotyrant</bb> which must be your Warlord.\n- You must include more units with the Synapse special rule than without.\n\nBenefits\n\n- You may field <bb>Zoanthropes</bb> as Troops choices.\n- You may field <bb>Maleceptor</bb> as Elites choices.\n- <bb>Neurotyrants</bb> in your army gain the Warp Blast (see Zoanthropes pg37).",
    "restrictions": [
     {
      "id": "hormagaunt_neurogaunts",
      "printed": "You must include 2 Hormagaunt units with the Neurogaunt upgrade.",
+     "printed_markup": "You must include 2 <bb>Hormagaunt</bb> units with the Neurogaunt upgrade.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -1182,6 +1248,7 @@
     {
      "id": "neurotyrant_unit",
      "printed": "You must include 1 Neurotyrant which must be your Warlord.",
+     "printed_markup": "You must include 1 <bb>Neurotyrant</bb> which must be your Warlord.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -1233,6 +1300,7 @@
     {
      "id": "zoanthropes_troops",
      "printed": "You may field Zoanthropes as Troops choices.",
+     "printed_markup": "You may field <bb>Zoanthropes</bb> as Troops choices.",
      "role": {
       "conditions": [
        {
@@ -1246,6 +1314,7 @@
     {
      "id": "maleceptor_elites",
      "printed": "You may field Maleceptor as Elites choices.",
+     "printed_markup": "You may field <bb>Maleceptor</bb> as Elites choices.",
      "role": {
       "conditions": [
        {
@@ -1259,6 +1328,7 @@
     {
      "id": "neurotyrant_warp_blast",
      "printed": "Neurotyrants in your army gain the Warp Blast (see Zoanthropes pg37).",
+     "printed_markup": "<bb>Neurotyrants</bb> in your army gain the Warp Blast (see Zoanthropes pg37).",
      "weapons": {
       "conditions": [
        {
@@ -1286,10 +1356,12 @@
     "codex": "tyranids"
    },
    "text": "Restrictions\n\n- Your army must include at least 2 Genestealer Brood units.\n- Your army warlord must be a Broodlord.\n- Your army must include more Vanguard Keyword units than Assault or Feeder Keyword units.\n\nBenefits\n\n- You may take Von Ryans Leapers as Troops choices.\n- Genestealer Brood units gain the Deep Strike special rule.\n- You may include 1 Lictor in your army without taking up a Force Organization Slot for each Troops choice in your army.",
+   "text_markup": "Restrictions\n\n- Your army must include at least 2 <bb>Genestealer Brood</bb> units.\n- Your army warlord must be a <bb>Broodlord</bb>.\n- Your army must include more <rb>Vanguard</rb> Keyword units than <rb>Assault</rb> or <rb>Feeder</rb> Keyword units.\n\nBenefits\n\n- You may take <bb>Von Ryans Leapers</bb> as Troops choices.\n- <bb>Genestealer Brood</bb> units gain the Deep Strike special rule.\n- You may include 1 <bb>Lictor</bb> in your army without taking up a Force Organization Slot for each Troops choice in your army.",
    "restrictions": [
     {
      "id": "genestealer_brood_units",
      "printed": "Your army must include at least 2 Genestealer Brood units.",
+     "printed_markup": "Your army must include at least 2 <bb>Genestealer Brood</bb> units.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -1303,6 +1375,7 @@
     {
      "id": "warlord_broodlord",
      "printed": "Your army warlord must be a Broodlord.",
+     "printed_markup": "Your army warlord must be a <bb>Broodlord</bb>.",
      "scope": "detachment",
      "warlord": {
       "conditions": [
@@ -1315,6 +1388,7 @@
     {
      "id": "more_vanguard_than_assault_or_feeder",
      "printed": "Your army must include more Vanguard Keyword units than Assault or Feeder Keyword units.",
+     "printed_markup": "Your army must include more <rb>Vanguard</rb> Keyword units than <rb>Assault</rb> or <rb>Feeder</rb> Keyword units.",
      "scope": "detachment",
      "compare": {
       "more": [
@@ -1343,6 +1417,7 @@
     {
      "id": "von_ryans_leapers_troops",
      "printed": "You may take Von Ryans Leapers as Troops choices.",
+     "printed_markup": "You may take <bb>Von Ryans Leapers</bb> as Troops choices.",
      "role": {
       "conditions": [
        {
@@ -1356,6 +1431,7 @@
     {
      "id": "genestealer_brood_deep_strike",
      "printed": "Genestealer Brood units gain the Deep Strike special rule.",
+     "printed_markup": "<bb>Genestealer Brood</bb> units gain the Deep Strike special rule.",
      "rules": {
       "conditions": [
        {
@@ -1374,6 +1450,7 @@
     {
      "id": "lictor_per_troops",
      "printed": "You may include 1 Lictor in your army without taking up a Force Organization Slot for each Troops choice in your army.",
+     "printed_markup": "You may include 1 <bb>Lictor</bb> in your army without taking up a Force Organization Slot for each Troops choice in your army.",
      "unslotted": {
       "conditions": [
        {

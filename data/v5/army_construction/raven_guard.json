@@ -1,5 +1,5 @@
 {
- "data_version": "2b8bf2f431b0139d",
+ "data_version": "b1313e996704c0e2",
  "format": 1,
  "faction": "raven_guard",
  "codex": {
@@ -504,6 +504,7 @@
     {
      "id": "more_infantry_than_vehicles",
      "printed": "A Raven Guard army must include more units with the Infantry type than the Vehicle or Walker type.",
+     "printed_markup": "A <rb>Raven Guard</rb> army must include more units with the <bb>Infantry</bb> type than the <bb>Vehicle</bb> or <bb>Walker</bb> type.",
      "scope": "army",
      "compare": {
       "more": [
@@ -545,6 +546,7 @@
     {
      "id": "no_chapter_master",
      "printed": "Raven Guard Space Marine Captains may not purchase the Chapter Master upgrade.",
+     "printed_markup": "<rb>Raven Guard</rb> <bb>Space Marine Captains</bb> may not purchase the Chapter Master upgrade.",
      "scope": "detachment",
      "forbidden_options": {
       "choices": [
@@ -560,6 +562,7 @@
     {
      "id": "bulky_no_skirmisher",
      "printed": "Raven Guard units with the Bulky (X) special rule gain the Hammer of Wrath (x) special rule instead of the Skirmisher special rule. If they already have Hammer of Wrath (x), increase the value of X by 1 (this is included in Raven Guard specific units).",
+     "printed_markup": "<rb>Raven Guard</rb> units with the Bulky (X) special rule gain the Hammer of Wrath (x) special rule instead of the Skirmisher special rule. If they already have Hammer of Wrath (x), increase the value of X by 1 (this is included in Raven Guard specific units).",
      "suppress_rules": {
       "conditions": [
        {
@@ -586,6 +589,7 @@
     {
      "id": "bulky_hammer_of_wrath_grant",
      "printed": "Raven Guard units with the Bulky (X) special rule gain the Hammer of Wrath (x) special rule instead of the Skirmisher special rule. If they already have Hammer of Wrath (x), increase the value of X by 1 (this is included in Raven Guard specific units).",
+     "printed_markup": "<rb>Raven Guard</rb> units with the Bulky (X) special rule gain the Hammer of Wrath (x) special rule instead of the Skirmisher special rule. If they already have Hammer of Wrath (x), increase the value of X by 1 (this is included in Raven Guard specific units).",
      "rules": {
       "conditions": [
        {
@@ -628,6 +632,7 @@
     {
      "id": "bulky_hammer_of_wrath_raise",
      "printed": "Raven Guard units with the Bulky (X) special rule gain the Hammer of Wrath (x) special rule instead of the Skirmisher special rule. If they already have Hammer of Wrath (x), increase the value of X by 1 (this is included in Raven Guard specific units).",
+     "printed_markup": "<rb>Raven Guard</rb> units with the Bulky (X) special rule gain the Hammer of Wrath (x) special rule instead of the Skirmisher special rule. If they already have Hammer of Wrath (x), increase the value of X by 1 (this is included in Raven Guard specific units).",
      "rules": {
       "conditions": [
        {
@@ -669,6 +674,7 @@
     {
      "id": "skirmisher_grant",
      "printed": "Raven Guard units gain the Skirmisher special rule.",
+     "printed_markup": "<rb>Raven Guard</rb> units gain the Skirmisher special rule.",
      "rules": {
       "conditions": [
        {
@@ -687,6 +693,7 @@
     {
      "id": "incursors_troops",
      "printed": "A Raven Guard army may field Incursors at Troops choices with the Support Squad special rule.",
+     "printed_markup": "A <rb>Raven Guard</rb> army may field <rb>Incursors</rb> at Troops choices with the Support Squad special rule.",
      "role": {
       "conditions": [
        {
@@ -700,6 +707,7 @@
     {
      "id": "incursors_support_squad",
      "printed": "A Raven Guard army may field Incursors at Troops choices with the Support Squad special rule.",
+     "printed_markup": "A <rb>Raven Guard</rb> army may field <rb>Incursors</rb> at Troops choices with the Support Squad special rule.",
      "rules": {
       "conditions": [
        {
@@ -722,6 +730,9 @@
    "game_time": [
     "Raven Guard Aircraft type units gain the benefit of Light Cover. If it is already benefiting from Light Cover, it gains the benefit of Heavy Cover instead."
    ],
+   "game_time_markup": [
+    "<rb>Raven Guard</rb> <bb>Aircraft</bb> type units gain the benefit of Light Cover. If it is already benefiting from Light Cover, it gains the benefit of Heavy Cover instead."
+   ],
    "unencoded": []
   }
  ],
@@ -735,10 +746,12 @@
     "allegiance": "codex/raven_guard/allegiances/allegiance_raven_guard"
    },
    "text": "Restrictions\n\n- Your army must include at least 1 Assault Marine Squad or Dark Fury Squad.\n- Your army may not include any Vehicles, Fortifications or Walker type units.\n- If the enemy Warlord is alive at the end of the Battle, your opponent scores 1 additional VP.\n\nBenefits\n\n- You may field Reiver Squads as Troops choices.\n- You may field Stormtalon Gunships as Heavy Support choices.\n- Night Fighting is automatically in effect for this battle. You may select if it is Dusk or Dawn. This does not require your battle pack to have the Night Fighting special rule.",
+   "text_markup": "Restrictions\n\n- Your army must include at least 1 <bb>Assault Marine Squad</bb> or <bb>Dark Fury</bb> Squad.\n- Your army may not include any <bb>Vehicles</bb>, <bb>Fortifications</bb> or <bb>Walker</bb> type units.\n- If the enemy Warlord is alive at the end of the Battle, your opponent scores 1 additional VP.\n\nBenefits\n\n- You may field <bb>Reiver Squads</bb> as Troops choices.\n- You may field <bb>Stormtalon Gunships</bb> as Heavy Support choices.\n- Night Fighting is automatically in effect for this battle. You may select if it is Dusk or Dawn. This does not require your battle pack to have the Night Fighting special rule.",
    "restrictions": [
     {
      "id": "assault_squad_or_dark_furies",
      "printed": "Your army must include at least 1 Assault Marine Squad or Dark Fury Squad.",
+     "printed_markup": "Your army must include at least 1 <bb>Assault Marine Squad</bb> or <bb>Dark Fury</bb> Squad.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -759,6 +772,7 @@
     {
      "id": "no_vehicles_fortifications_walkers",
      "printed": "Your army may not include any Vehicles, Fortifications or Walker type units.",
+     "printed_markup": "Your army may not include any <bb>Vehicles</bb>, <bb>Fortifications</bb> or <bb>Walker</bb> type units.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -784,6 +798,7 @@
     {
      "id": "reiver_squads_troops",
      "printed": "You may field Reiver Squads as Troops choices.",
+     "printed_markup": "You may field <bb>Reiver Squads</bb> as Troops choices.",
      "role": {
       "conditions": [
        {
@@ -797,6 +812,7 @@
     {
      "id": "stormtalon_heavy_support",
      "printed": "You may field Stormtalon Gunships as Heavy Support choices.",
+     "printed_markup": "You may field <bb>Stormtalon Gunships</bb> as Heavy Support choices.",
      "role": {
       "conditions": [
        {
@@ -823,10 +839,12 @@
     "allegiance": "codex/raven_guard/allegiances/allegiance_raven_guard"
    },
    "text": "Restrictions\n\n- Your army must include at least 1 Captain.\n- Your army must include at least 1 Mor Daythean Shadow Master unit or Veteran unit.\n- Your army must include at least 2 units from Codex - Imperial Guard for every 1000pts.\n\nBenefits\n\n- 1 in every 2 units in your army may be from Codex - Imperial Guard as part of your primary detachment.\n- Allied Imperial Guard units' in your Primary Detachment gain the Skirmisher special rule.\n- You may select a second friendly Imperial Character in your army to be your Warlord. They generate a Warlord trait from a relevant codex. Both Warlords must be slain for your opponent to score Slay the Warlord.",
+   "text_markup": "Restrictions\n\n- Your army must include at least 1 <rb>Captain</rb>.\n- Your army must include at least 1 <bb>Mor Daythean Shadow Master</bb> unit or <rb>Veteran</rb> unit.\n- Your army must include at least 2 units from Codex - Imperial Guard for every 1000pts.\n\nBenefits\n\n- 1 in every 2 units in your army may be from Codex - Imperial Guard as part of your primary detachment.\n- Allied <rb>Imperial Guard</rb> units' in your Primary Detachment gain the Skirmisher special rule.\n- You may select a second friendly <rb>Imperial</rb> Character in your army to be your Warlord. They generate a Warlord trait from a relevant codex. Both Warlords must be slain for your opponent to score Slay the Warlord.",
    "restrictions": [
     {
      "id": "captain_unit",
      "printed": "Your army must include at least 1 Captain.",
+     "printed_markup": "Your army must include at least 1 <rb>Captain</rb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -840,6 +858,7 @@
     {
      "id": "shadow_master_or_veteran",
      "printed": "Your army must include at least 1 Mor Daythean Shadow Master unit or Veteran unit.",
+     "printed_markup": "Your army must include at least 1 <bb>Mor Daythean Shadow Master</bb> unit or <rb>Veteran</rb> unit.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -899,6 +918,7 @@
     {
      "id": "second_imperial_warlord",
      "printed": "You may select a second friendly Imperial Character in your army to be your Warlord. They generate a Warlord trait from a relevant codex.",
+     "printed_markup": "You may select a second friendly <rb>Imperial</rb> Character in your army to be your Warlord. They generate a Warlord trait from a relevant codex.",
      "additional_warlords": {
       "conditions": [
        {
@@ -927,6 +947,7 @@
     {
      "id": "imperial_guard_skirmisher",
      "printed": "Allied Imperial Guard units' in your Primary Detachment gain the Skirmisher special rule.",
+     "printed_markup": "Allied <rb>Imperial Guard</rb> units' in your Primary Detachment gain the Skirmisher special rule.",
      "rules": {
       "conditions": [
        {

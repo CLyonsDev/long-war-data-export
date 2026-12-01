@@ -124,6 +124,10 @@
      "type": "string",
      "description": "The rules text as plain text: no Markdown, no HTML, no links. Paragraphs are separated by one blank line. Each item of a list is a line that starts with \"- \". The flavour text is not included."
     },
+    "text_markup": {
+     "type": "string",
+     "description": "The rules text with the colour tags of the page: <rb>...</rb> marks a red keyword and <bb>...</bb> a blue unit name. Without these tags it is equal to text, character for character. No tag contains another tag, and no tag continues past a line break. Absent if the page marks no word of the text."
+    },
     "print_defect": {
      "type": "string",
      "description": "A defect of the book that the data keeps as printed. An item without text has one."

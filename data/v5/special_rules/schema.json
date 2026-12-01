@@ -126,6 +126,10 @@
      "type": "string",
      "description": "The rules text as plain text: no Markdown, no HTML and no wiki links. One blank line separates two paragraphs. Each list item is on its own line and starts with \"- \". A heading of the text is one line. Each row of a table is one line, with a tab character between two cells. A table has a heading row only if the book prints one."
     },
+    "text_markup": {
+     "type": "string",
+     "description": "The rules text with the colour tags of the page: <rb>...</rb> marks a red keyword and <bb>...</bb> a blue unit name. Without these tags it is equal to text, character for character. No tag contains another tag, and no tag continues past a line break. Absent if the page marks no word of the text."
+    },
     "effects": {
      "$ref": "#/$defs/effects"
     },
@@ -135,6 +139,13 @@
       "type": "string"
      },
      "description": "Sentences of text that state a fact for the list or the statline that effects cannot hold."
+    },
+    "unencoded_markup": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "description": "Each sentence of unencoded, at the same position, with the colour tags of the page: <rb>...</rb> marks a red keyword and <bb>...</bb> a blue unit name. A sentence with no mark is as in unencoded. Without the tags each item is equal to the item of unencoded, character for character. No tag contains another tag, and no tag continues past a line break. Absent if the page marks no word of the sentences."
     },
     "print_defect": {
      "type": "string",
@@ -1630,6 +1641,10 @@
     "printed": {
      "type": "string",
      "description": "The book's sentence, with its subject, without its price. The points of each choice give the price."
+    },
+    "printed_markup": {
+     "type": "string",
+     "description": "printed with the colour tags of the page: <rb>...</rb> marks a red keyword and <bb>...</bb> a blue unit name. Without these tags it is equal to printed, character for character. No tag contains another tag, and no tag continues past a line break. Absent if the page marks no word of the sentence."
     },
     "takers": {
      "$ref": "#/$defs/takers"

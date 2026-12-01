@@ -1,5 +1,5 @@
 {
- "data_version": "2a7af6f3c3133e29",
+ "data_version": "68368c0ce03caff9",
  "format": 1,
  "faction": "iron_warriors",
  "codex": {
@@ -425,6 +425,7 @@
     {
      "id": "no_marks_unless_psyker",
      "printed": "Iron Warriors units may not purchase any Marks of Chaos unless they have the Psyker (x) special rule.",
+     "printed_markup": "<rb>Iron Warriors</rb> units may not purchase any Marks of Chaos unless they have the Psyker (x) special rule.",
      "scope": "detachment",
      "forbidden_options": {
       "items": [
@@ -473,6 +474,7 @@
     {
      "id": "fortification_invulnerable_save",
      "printed": "All Fortification type units in your army gain a 5+ Invulnerable save.",
+     "printed_markup": "All <bb>Fortification</bb> type units in your army gain a 5+ Invulnerable save.",
      "invulnerable_save": {
       "conditions": [
        {
@@ -487,6 +489,10 @@
     "Iron Warriors may never select a unit to receive a Chaos Boon.",
     "When engaging Imperial Fists, you must play 1 additional Battle Round of the Game, regardless of the Battlepack rules."
    ],
+   "game_time_markup": [
+    "<rb>Iron Warriors</rb> may never select a unit to receive a Chaos Boon.",
+    "When engaging <rb>Imperial Fists</rb>, you must play 1 additional Battle Round of the Game, regardless of the Battlepack rules."
+   ],
    "unencoded": []
   }
  ],
@@ -500,10 +506,12 @@
     "allegiance": "codex/iron_warriors/allegiances/allegiance_iron_warriors"
    },
    "text": "Requirements\n\n- Your army must include at least 2 units of Inductii.\n- Your army must include at least 1 Chaos Lord.\n- All Legionnaire Squads in your army gain the Support Squad special rule.\n\nBenefits\n\n- Iron Havoc units may be fielded as Elites choices.\n- Inductii units in your army may re-roll 1 dice when making a Pinning test.\n- Rhino APC units in your army may be upgraded to Castellen Rhino APC's for 30pts. A unit with this upgrade gains +1 to its Armour values for its Front Armour (FA) and Side Armour (SA). In addition, the unit increases its Firing Ports (1) special rule to Firing Ports (2).",
+   "text_markup": "Requirements\n\n- Your army must include at least 2 units of <bb>Inductii</bb>.\n- Your army must include at least 1 <bb>Chaos Lord</bb>.\n- All <bb>Legionnaire Squads</bb> in your army gain the Support Squad special rule.\n\nBenefits\n\n- <bb>Iron Havoc</bb> units may be fielded as Elites choices.\n- <bb>Inductii</bb> units in your army may re-roll 1 dice when making a Pinning test.\n- <bb>Rhino APC</bb> units in your army may be upgraded to Castellen Rhino APC's for 30pts. A unit with this upgrade gains +1 to its Armour values for its Front Armour (FA) and Side Armour (SA). In addition, the unit increases its Firing Ports (1) special rule to Firing Ports (2).",
    "restrictions": [
     {
      "id": "inductii_units",
      "printed": "Your army must include at least 2 units of Inductii.",
+     "printed_markup": "Your army must include at least 2 units of <bb>Inductii</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -517,6 +525,7 @@
     {
      "id": "chaos_lord_required",
      "printed": "Your army must include at least 1 Chaos Lord.",
+     "printed_markup": "Your army must include at least 1 <bb>Chaos Lord</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -532,6 +541,7 @@
     {
      "id": "iron_havocs_elites",
      "printed": "Iron Havoc units may be fielded as Elites choices.",
+     "printed_markup": "<bb>Iron Havoc</bb> units may be fielded as Elites choices.",
      "role": {
       "conditions": [
        {
@@ -545,6 +555,7 @@
     {
      "id": "legionnaire_squads_support_squad",
      "printed": "All Legionnaire Squads in your army gain the Support Squad special rule.",
+     "printed_markup": "All <bb>Legionnaire Squads</bb> in your army gain the Support Squad special rule.",
      "rules": {
       "conditions": [
        {
@@ -563,6 +574,7 @@
     {
      "id": "castellan_rhino_apc_upgrade",
      "printed": "Rhino APC units in your army may be upgraded to Castellen Rhino APC's for 30pts. A unit with this upgrade gains +1 to its Armour values for its Front Armour (FA) and Side Armour (SA). In addition, the unit increases its Firing Ports (1) special rule to Firing Ports (2).",
+     "printed_markup": "<bb>Rhino APC</bb> units in your army may be upgraded to Castellen Rhino APC's for 30pts. A unit with this upgrade gains +1 to its Armour values for its Front Armour (FA) and Side Armour (SA). In addition, the unit increases its Firing Ports (1) special rule to Firing Ports (2).",
      "options": [
       {
        "book_options": "iron_warriors",
@@ -573,6 +585,9 @@
    ],
    "game_time": [
     "Inductii units in your army may re-roll 1 dice when making a Pinning test."
+   ],
+   "game_time_markup": [
+    "<bb>Inductii</bb> units in your army may re-roll 1 dice when making a Pinning test."
    ],
    "unencoded": []
   },
@@ -585,10 +600,12 @@
     "allegiance": "codex/iron_warriors/allegiances/allegiance_iron_warriors"
    },
    "text": "Requirements\n\n- Your army must include at least 2 units of Obliterator.\n- Your army must include at least 1 Chaos Champion with no upgrades.\n- You must include 1 Chaos Champion upgraded to be a Warpsmith.\n\nBenefits\n\n- You may field Obliterator as Troops choices instead of Heavy Support choices, but they gain the Support Squad special rule.\n- You may field Mutilators as Troops choices instead of Elites choices, but they gain the Support Squad special rule.\n- All Heavy Bolters that an Obliterator unit is equipped with are exchanged for Shrapnel Cannons for 0pts.",
+   "text_markup": "Requirements\n\n- Your army must include at least 2 units of <bb>Obliterator</bb>.\n- Your army must include at least 1 <bb>Chaos Champion</bb> with no upgrades.\n- You must include 1 <bb>Chaos Champion</bb> upgraded to be a Warpsmith.\n\nBenefits\n\n- You may field <bb>Obliterator</bb> as Troops choices instead of Heavy Support choices, but they gain the Support Squad special rule.\n- You may field <bb>Mutilators</bb> as Troops choices instead of Elites choices, but they gain the Support Squad special rule.\n- All Heavy Bolters that an <bb>Obliterator</bb> unit is equipped with are exchanged for Shrapnel Cannons for 0pts.",
    "restrictions": [
     {
      "id": "obliterator_units",
      "printed": "Your army must include at least 2 units of Obliterator.",
+     "printed_markup": "Your army must include at least 2 units of <bb>Obliterator</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -602,6 +619,7 @@
     {
      "id": "chaos_champion_no_upgrades",
      "printed": "Your army must include at least 1 Chaos Champion with no upgrades.",
+     "printed_markup": "Your army must include at least 1 <bb>Chaos Champion</bb> with no upgrades.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -635,6 +653,7 @@
     {
      "id": "warpsmith_chaos_champion_required",
      "printed": "You must include 1 Chaos Champion upgraded to be a Warpsmith.",
+     "printed_markup": "You must include 1 <bb>Chaos Champion</bb> upgraded to be a Warpsmith.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -657,6 +676,7 @@
     {
      "id": "obliterators_troops",
      "printed": "You may field Obliterator as Troops choices instead of Heavy Support choices, but they gain the Support Squad special rule.",
+     "printed_markup": "You may field <bb>Obliterator</bb> as Troops choices instead of Heavy Support choices, but they gain the Support Squad special rule.",
      "role": {
       "conditions": [
        {
@@ -670,6 +690,7 @@
     {
      "id": "obliterators_support_squad",
      "printed": "You may field Obliterator as Troops choices instead of Heavy Support choices, but they gain the Support Squad special rule.",
+     "printed_markup": "You may field <bb>Obliterator</bb> as Troops choices instead of Heavy Support choices, but they gain the Support Squad special rule.",
      "rules": {
       "conditions": [
        {
@@ -691,6 +712,7 @@
     {
      "id": "mutilators_troops",
      "printed": "You may field Mutilators as Troops choices instead of Elites choices, but they gain the Support Squad special rule.",
+     "printed_markup": "You may field <bb>Mutilators</bb> as Troops choices instead of Elites choices, but they gain the Support Squad special rule.",
      "role": {
       "conditions": [
        {
@@ -704,6 +726,7 @@
     {
      "id": "mutilators_support_squad",
      "printed": "You may field Mutilators as Troops choices instead of Elites choices, but they gain the Support Squad special rule.",
+     "printed_markup": "You may field <bb>Mutilators</bb> as Troops choices instead of Elites choices, but they gain the Support Squad special rule.",
      "rules": {
       "conditions": [
        {
@@ -725,6 +748,7 @@
     {
      "id": "obliterator_shrapnel_cannon",
      "printed": "All Heavy Bolters that an Obliterator unit is equipped with are exchanged for Shrapnel Cannons for 0pts.",
+     "printed_markup": "All Heavy Bolters that an <bb>Obliterator</bb> unit is equipped with are exchanged for Shrapnel Cannons for 0pts.",
      "exchanges": {
       "conditions": [
        {
@@ -763,6 +787,7 @@
     "allegiance": "codex/iron_warriors/allegiances/allegiance_iron_warriors"
    },
    "text": "Requirements\n\n- Your army must include at least 2 units Bastions.\n- Your army must include a Firestorm Redoubt.\n- Your army must include a Chaos Lord with the Warsmith upgrade.\n\nBenefits\n\n- You gain 1 additional Fortification Slot per 1,000pts.\n- You may field Bastions as Dedicated Transports.\n- You may field Aegis Defence Lines without taking up a Force Organization Slot.\n- All terrain, including open terrain within 6\" of a Bastion or Firestorm Redoubt in your army is treated as Dangerous Terrain.",
+   "text_markup": "Requirements\n\n- Your army must include at least 2 units Bastions.\n- Your army must include a Firestorm Redoubt.\n- Your army must include a Chaos Lord with the Warsmith upgrade.\n\nBenefits\n\n- You gain 1 additional Fortification Slot per 1,000pts.\n- You may field <bb>Bastions</bb> as Dedicated Transports.\n- You may field <bb>Aegis Defence Lines</bb> without taking up a Force Organization Slot.\n- All terrain, including open terrain within 6\" of a <bb>Bastion</bb> or <bb>Firestorm Redoubt</bb> in your army is treated as Dangerous Terrain.",
    "restrictions": [
     {
      "id": "bastion_units",
@@ -827,6 +852,7 @@
     {
      "id": "bastions_dedicated_transports",
      "printed": "You may field Bastions as Dedicated Transports.",
+     "printed_markup": "You may field <bb>Bastions</bb> as Dedicated Transports.",
      "role": {
       "conditions": [
        {
@@ -840,6 +866,7 @@
     {
      "id": "aegis_defence_lines_unslotted",
      "printed": "You may field Aegis Defence Lines without taking up a Force Organization Slot.",
+     "printed_markup": "You may field <bb>Aegis Defence Lines</bb> without taking up a Force Organization Slot.",
      "unslotted": {
       "conditions": [
        {
@@ -851,6 +878,9 @@
    ],
    "game_time": [
     "All terrain, including open terrain within 6\" of a Bastion or Firestorm Redoubt in your army is treated as Dangerous Terrain."
+   ],
+   "game_time_markup": [
+    "All terrain, including open terrain within 6\" of a <bb>Bastion</bb> or <bb>Firestorm Redoubt</bb> in your army is treated as Dangerous Terrain."
    ],
    "unencoded": []
   }

@@ -1,5 +1,5 @@
 {
- "data_version": "a995ea5fcb8fcd53",
+ "data_version": "9cd66751dd269f28",
  "format": 1,
  "faction": "imperial_agents",
  "special_rules": [
@@ -36,7 +36,8 @@
    "kind": "army",
    "page": 6,
    "url": "https://longwarindex.app/special_rules/and_they_shall_know_no_fear_imperial_agents/",
-   "text": "Space Marine units with this rule gain the following benefits:\n\n- Space Marine units automatically Rally at the start of your movement phase.\n- Space Marine units do not take any wounds when retreating from a model that performed a sweeping advance ending their sweeping advance within 3\" of the Space Marine model.\n- If a Space Marine would undertake a Fall Back Move after failing a Panic test which would cause it to move off the board, it stops 1\" away from the board edge and instead automatically rallies."
+   "text": "Space Marine units with this rule gain the following benefits:\n\n- Space Marine units automatically Rally at the start of your movement phase.\n- Space Marine units do not take any wounds when retreating from a model that performed a sweeping advance ending their sweeping advance within 3\" of the Space Marine model.\n- If a Space Marine would undertake a Fall Back Move after failing a Panic test which would cause it to move off the board, it stops 1\" away from the board edge and instead automatically rallies.",
+   "text_markup": "<rb>Space Marine</rb> units with this rule gain the following benefits:\n\n- <rb>Space Marine</rb> units automatically Rally at the start of your movement phase.\n- <rb>Space Marine</rb> units do not take any wounds when retreating from a model that performed a sweeping advance ending their sweeping advance within 3\" of the Space Marine model.\n- If a <rb>Space Marine</rb> would undertake a Fall Back Move after failing a Panic test which would cause it to move off the board, it stops 1\" away from the board edge and instead automatically rallies."
   },
   {
    "id": "codex/imperial_agents/special_rules/apothecary",
@@ -65,6 +66,7 @@
     "universal_special_rules/preferred_enemy"
    ],
    "text": "Kaldor Draigo has the Hatred (Daemons) and Preferred Enemy (Daemons) special rules.",
+   "text_markup": "Kaldor Draigo has the Hatred (<rb>Daemons</rb>) and Preferred Enemy (<rb>Daemons</rb>) special rules.",
    "effects": {
     "rules": [
      {
@@ -172,6 +174,7 @@
     "universal_special_rules/bulky"
    ],
    "text": "This unit can be Transported by a Valkyrie Dropship. For the purposes of being transported and embarked, it has the Bulky (2) special rule.",
+   "text_markup": "This unit can be Transported by a <bb>Valkyrie Dropship</bb>. For the purposes of being transported and embarked, it has the Bulky (2) special rule.",
    "effects": {
     "rules": [
      {
@@ -201,6 +204,7 @@
     "universal_special_rules/fear"
    ],
    "text": "A unit with this rule gains the Daemon Keyword. The Daemon unit has a 5+ Invulnerable save and the Fear (1) special rule. Daemon units have +1\" to their Movement (M) characteristic. (this is included in the above profile)",
+   "text_markup": "A unit with this rule gains the <rb>Daemon</rb> Keyword. The <rb>Daemon</rb> unit has a 5+ Invulnerable save and the Fear (1) special rule. Daemon units have +1\" to their Movement (M) characteristic. (this is included in the above profile)",
    "effects": {
     "keywords": [
      "Daemon"
@@ -724,6 +728,7 @@
     "universal_special_rules/priest"
    ],
    "text": "While a Hexorcist model part of this unit is alive and, on the battlefield, this unit gains the Priest (1) special rule and Priest Keyword.",
+   "text_markup": "While a Hexorcist model part of this unit is alive and, on the battlefield, this unit gains the Priest (1) special rule and <rb>Priest</rb> Keyword.",
    "effects": {
     "keywords": [
      "Priest"
@@ -790,7 +795,8 @@
    "kind": "warlord_trait",
    "page": 61,
    "url": "https://longwarindex.app/special_rules/hunter_of_all_things_exotic/",
-   "text": "A model with this Warlord Trait can re-roll all hit rolls against Monster type units. In addition, this unit and any attached unit automatically pass Leadership Tests while within 12\" of an enemy Monster type unit."
+   "text": "A model with this Warlord Trait can re-roll all hit rolls against Monster type units. In addition, this unit and any attached unit automatically pass Leadership Tests while within 12\" of an enemy Monster type unit.",
+   "text_markup": "A model with this Warlord Trait can re-roll all hit rolls against <bb>Monster</bb> type units. In addition, this unit and any attached unit automatically pass Leadership Tests while within 12\" of an enemy <bb>Monster</bb> type unit."
   },
   {
    "id": "codex/imperial_agents/special_rules/ion_deflector",
@@ -1027,6 +1033,7 @@
     "description": "the unmodified wound roll that always wounds a Psyker unit"
    },
    "text": "A weapon with this special rule always Wounds on a roll of a 2+ against a Psyker unit.",
+   "text_markup": "A weapon with this special rule always Wounds on a roll of a 2+ against a <rb>Psyker</rb> unit.",
    "print_defect": "The heading prints \"Nullification (X)\" but the text gives a fixed wound roll of 2+, not a per-weapon value."
   },
   {
@@ -1097,7 +1104,8 @@
    "kind": "weapon",
    "page": 75,
    "url": "https://longwarindex.app/special_rules/psyk_out_imperial_agents/",
-   "text": "Any time a Psyker unit suffers a hit from a weapon with this special rule, they automatically suffers a Perils of the Warp after the hit is resolved."
+   "text": "Any time a Psyker unit suffers a hit from a weapon with this special rule, they automatically suffers a Perils of the Warp after the hit is resolved.",
+   "text_markup": "Any time a <rb>Psyker</rb> unit suffers a hit from a weapon with this special rule, they automatically suffers a Perils of the Warp after the hit is resolved."
   },
   {
    "id": "codex/imperial_agents/special_rules/purifiers",
@@ -1167,6 +1175,7 @@
     "universal_special_rules/hatred"
    ],
    "text": "If this unit is your Warlord, all Deathwatch units gain Hatred (Tyranid, Eldar, T'au, Necron, Votann, Orks)",
+   "text_markup": "If this unit is your Warlord, all Deathwatch units gain Hatred (<rb>Tyranid, Eldar, T'au, Necron, Votann, Orks</rb>)",
    "effects": {
     "while_warlord": {
      "rule_grants": [
@@ -1236,6 +1245,7 @@
     "universal_special_rules/adamantium_will"
    ],
    "text": "All Adeptus Sororitas units have a 6+ invulnerable save and the Adamantium Will special rule.",
+   "text_markup": "All <rb>Adeptus Sororitas</rb> units have a 6+ invulnerable save and the Adamantium Will special rule.",
    "effects": {
     "invulnerable_save": "6+",
     "rules": [
@@ -1320,7 +1330,8 @@
    "kind": "datasheet",
    "page": 61,
    "url": "https://longwarindex.app/special_rules/student_of_orkicide/",
-   "text": "If this unit is included in your army, you may select 1 friendly Imperial unit within 12\" of this unit. It gains the Precision Strikes special rules so long as they are targeting an Ork unit."
+   "text": "If this unit is included in your army, you may select 1 friendly Imperial unit within 12\" of this unit. It gains the Precision Strikes special rules so long as they are targeting an Ork unit.",
+   "text_markup": "If this unit is included in your army, you may select 1 friendly Imperial unit within 12\" of this unit. It gains the Precision Strikes special rules so long as they are targeting an <rb>Ork</rb> unit."
   },
   {
    "id": "codex/imperial_agents/special_rules/suicide_unit",
@@ -1426,6 +1437,7 @@
     "universal_special_rules/bulky"
    ],
    "text": "This model can transport 12 Infantry models within it. It may not transport models with the Bulky (x) special rule.",
+   "text_markup": "This model can transport 12 <bb>Infantry</bb> models within it. It may not transport models with the Bulky (x) special rule.",
    "effects": {
     "transport_capacity": {
      "type": "shared",
@@ -1452,6 +1464,7 @@
    "page": 80,
    "url": "https://longwarindex.app/special_rules/transport_chimera_apc_imperial_agents/",
    "text": "This model can transport 12 Infantry models within it. It may not transport Space Marine units.",
+   "text_markup": "This model can transport 12 <bb>Infantry</bb> models within it. It may not transport <rb>Space Marine</rb> units.",
    "effects": {
     "transport_capacity": {
      "type": "shared",
@@ -1479,6 +1492,7 @@
    "page": 87,
    "url": "https://longwarindex.app/special_rules/transport_corvus_blackstar/",
    "text": "This model can transport 12 Infantry models within it.",
+   "text_markup": "This model can transport 12 <bb>Infantry</bb> models within it.",
    "effects": {
     "transport_capacity": {
      "type": "shared",
@@ -1497,6 +1511,7 @@
    "page": 94,
    "url": "https://longwarindex.app/special_rules/transport_land_raider_imperial_agents/",
    "text": "This model can transport 10 Infantry models.",
+   "text_markup": "This model can transport 10 <bb>Infantry</bb> models.",
    "effects": {
     "transport_capacity": {
      "type": "shared",
@@ -1515,6 +1530,7 @@
    "page": 96,
    "url": "https://longwarindex.app/special_rules/transport_land_raider_crusader_imperial_agents/",
    "text": "This model can transport 16 Infantry models.",
+   "text_markup": "This model can transport 16 <bb>Infantry</bb> models.",
    "effects": {
     "transport_capacity": {
      "type": "shared",
@@ -1533,6 +1549,7 @@
    "page": 95,
    "url": "https://longwarindex.app/special_rules/transport_land_raider_redeemer_imperial_agents/",
    "text": "This model can transport 12 Infantry models.",
+   "text_markup": "This model can transport 12 <bb>Infantry</bb> models.",
    "effects": {
     "transport_capacity": {
      "type": "shared",
@@ -1554,6 +1571,7 @@
     "universal_special_rules/bulky"
    ],
    "text": "This unit can transport 6 Infantry models. It may not transport models with the Bulky (x) special rule.",
+   "text_markup": "This unit can transport 6 <bb>Infantry</bb> models. It may not transport models with the Bulky (x) special rule.",
    "effects": {
     "transport_capacity": {
      "type": "shared",
@@ -1583,6 +1601,7 @@
     "universal_special_rules/bulky"
    ],
    "text": "This unit can transport 6 Infantry models. It may not transport models with the Bulky (x) special rule.",
+   "text_markup": "This unit can transport 6 <bb>Infantry</bb> models. It may not transport models with the Bulky (x) special rule.",
    "effects": {
     "transport_capacity": {
      "type": "shared",
@@ -1612,6 +1631,7 @@
     "universal_special_rules/bulky"
    ],
    "text": "This unit can transport 11 Infantry models. It may not transport models with the Bulky (x) special rule.",
+   "text_markup": "This unit can transport 11 <bb>Infantry</bb> models. It may not transport models with the Bulky (x) special rule.",
    "effects": {
     "transport_capacity": {
      "type": "shared",
@@ -1638,6 +1658,7 @@
    "page": 86,
    "url": "https://longwarindex.app/special_rules/transport_stormraven_gunship_imperial_agents/",
    "text": "This model can transport 10 Infantry models. It may also Transport 1 Dreadnought model.",
+   "text_markup": "This model can transport 10 <bb>Infantry</bb> models. It may also Transport 1 Dreadnought model.",
    "effects": {
     "transport_capacity": {
      "type": "per_unit_type",
@@ -1670,6 +1691,7 @@
    "page": 81,
    "url": "https://longwarindex.app/special_rules/transport_taurox/",
    "text": "This model can transport 10 Infantry models within it. It may not transport Space Marine units.",
+   "text_markup": "This model can transport 10 <bb>Infantry</bb> models within it. It may not transport <rb>Space Marine</rb> units.",
    "effects": {
     "transport_capacity": {
      "type": "shared",
@@ -1697,6 +1719,7 @@
    "page": 88,
    "url": "https://longwarindex.app/special_rules/transport_taurox_prime_armoured_car_imperial_agents/",
    "text": "This model can transport 6 Infantry models within it.",
+   "text_markup": "This model can transport 6 <bb>Infantry</bb> models within it.",
    "effects": {
     "transport_capacity": {
      "type": "shared",
@@ -1715,6 +1738,7 @@
    "page": 85,
    "url": "https://longwarindex.app/special_rules/transport_valkyrie_dropship_imperial_agents/",
    "text": "This model can transport 12 Infantry models within it.",
+   "text_markup": "This model can transport 12 <bb>Infantry</bb> models within it.",
    "effects": {
     "transport_capacity": {
      "type": "shared",
@@ -1735,6 +1759,7 @@
     "universal_special_rules/stubborn"
    ],
    "text": "If this unit is your warlord, all Grey Knight units in your army gain the Stubborn special rule.",
+   "text_markup": "If this unit is your warlord, all <rb>Grey Knight</rb> units in your army gain the Stubborn special rule.",
    "effects": {
     "while_warlord": {
      "rule_grants": [
@@ -1774,7 +1799,8 @@
    "references": [
     "universal_special_rules/zealot"
    ],
-   "text": "All Imperial Agent units in your army replace the [Ordo] keyword with the Ordo Hereticus keyword. Units with the Ordo Hereticus keyword in your army gain the following special rules:\n\n- The Enemy Within: All Ordo Hereticus units in your army gain the Zealot special rule.\n- Faith weeds doubt: Your army must include at least 1 unit with the Cult Ministorum Keyword."
+   "text": "All Imperial Agent units in your army replace the [Ordo] keyword with the Ordo Hereticus keyword. Units with the Ordo Hereticus keyword in your army gain the following special rules:\n\n- The Enemy Within: All Ordo Hereticus units in your army gain the Zealot special rule.\n- Faith weeds doubt: Your army must include at least 1 unit with the Cult Ministorum Keyword.",
+   "text_markup": "All <rb>Imperial Agent</rb> units in your army replace the <rb>[Ordo]</rb> keyword with the <rb>Ordo Hereticus</rb> keyword. Units with the <rb>Ordo Hereticus</rb> keyword in your army gain the following special rules:\n\n- The Enemy Within: All <rb>Ordo Hereticus</rb> units in your army gain the Zealot special rule.\n- Faith weeds doubt: Your army must include at least 1 unit with the <rb>Cult Ministorum</rb> Keyword."
   },
   {
    "id": "codex/imperial_agents/allegiances/ordo_malleus",
@@ -1785,7 +1811,8 @@
    "references": [
     "universal_special_rules/preferred_enemy"
    ],
-   "text": "All Imperial Agents units in your army replace the [Ordo] keyword with the Ordo Malleus keyword. Units with the Ordo Malleus keyword in your army gain the following special rules:\n\n- The Enemy Beyond: All Ordo Malleus units gain the Preferred Enemy (Chaos) special rule.\n- Knowledge is the seed of corruption: If your army is Ordo Malleus you may not take any Allied Detachments or allied units in your army."
+   "text": "All Imperial Agents units in your army replace the [Ordo] keyword with the Ordo Malleus keyword. Units with the Ordo Malleus keyword in your army gain the following special rules:\n\n- The Enemy Beyond: All Ordo Malleus units gain the Preferred Enemy (Chaos) special rule.\n- Knowledge is the seed of corruption: If your army is Ordo Malleus you may not take any Allied Detachments or allied units in your army.",
+   "text_markup": "All <rb>Imperial Agents</rb> units in your army replace the <rb>[Ordo]</rb> keyword with the <rb>Ordo Malleus</rb> keyword. Units with the <rb>Ordo Malleus</rb> keyword in your army gain the following special rules:\n\n- The Enemy Beyond: All <rb>Ordo Malleus</rb> units gain the Preferred Enemy (Chaos) special rule.\n- Knowledge is the seed of corruption: If your army is <rb>Ordo Malleus</rb> you may not take any Allied Detachments or allied units in your army."
   },
   {
    "id": "codex/imperial_agents/allegiances/ordo_of_xenos",
@@ -1796,7 +1823,8 @@
    "references": [
     "universal_special_rules/preferred_enemy"
    ],
-   "text": "All Imperial Agent units in your army replace the [Ordo] keyword with the Ordo Xenos keyword. Units with the Ordo Xenos keyword in your army gain the following special rules:\n\n- The Enemy Without: All Ordo Xenos units in your army gain the Preferred Enemy (Tyranid, Eldar, T'au, Necron, Votann, Orks) special rule.\n- Vigilance Eternal: Your army must include at least 1 Infantry unit with the Deathwatch Keyword."
+   "text": "All Imperial Agent units in your army replace the [Ordo] keyword with the Ordo Xenos keyword. Units with the Ordo Xenos keyword in your army gain the following special rules:\n\n- The Enemy Without: All Ordo Xenos units in your army gain the Preferred Enemy (Tyranid, Eldar, T'au, Necron, Votann, Orks) special rule.\n- Vigilance Eternal: Your army must include at least 1 Infantry unit with the Deathwatch Keyword.",
+   "text_markup": "All <rb>Imperial Agent</rb> units in your army replace the <rb>[Ordo]</rb> keyword with the <rb>Ordo Xenos</rb> keyword. Units with the <rb>Ordo Xenos</rb> keyword in your army gain the following special rules:\n\n- The Enemy Without: All <rb>Ordo Xenos</rb> units in your army gain the Preferred Enemy (Tyranid, Eldar, T'au, Necron, Votann, Orks) special rule.\n- Vigilance Eternal: Your army must include at least 1 <bb>Infantry</bb> unit with the <rb>Deathwatch</rb> Keyword."
   }
  ]
 }

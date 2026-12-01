@@ -1,5 +1,5 @@
 {
- "data_version": "ec03cbc41bf28257",
+ "data_version": "90fb8001fc7e1ed7",
  "format": 1,
  "faction": "craftworld_eldar",
  "special_rules": [
@@ -45,6 +45,7 @@
     "universal_special_rules/hatred"
    ],
    "text": "Eldar units with this special rule have the Hatred (Slaanesh) special rule.",
+   "text_markup": "<rb>Eldar</rb> units with this special rule have the Hatred (Slaanesh) special rule.",
    "effects": {
     "rules": [
      {
@@ -63,7 +64,8 @@
    "kind": "weapon",
    "page": 21,
    "url": "https://longwarindex.app/special_rules/monofilament_craftworld_eldar/",
-   "text": "When rolling to wound or penetrate against a target with this weapon, instead of using the targets Toughness (T) characteristic roll to wound by comparing the targets Initiative (I) characteristic to the weapons Strength (S) characteristic on the wound chart. Monofilament weapons are resolved against the AV of Vehicles, Fortifications, Titans, Knights and Aircraft type units as normal. For Instant Death, the weapon is Instant Death if its Strength (S) characteristic is double the targets Initiative (I) characteristic."
+   "text": "When rolling to wound or penetrate against a target with this weapon, instead of using the targets Toughness (T) characteristic roll to wound by comparing the targets Initiative (I) characteristic to the weapons Strength (S) characteristic on the wound chart. Monofilament weapons are resolved against the AV of Vehicles, Fortifications, Titans, Knights and Aircraft type units as normal. For Instant Death, the weapon is Instant Death if its Strength (S) characteristic is double the targets Initiative (I) characteristic.",
+   "text_markup": "When rolling to wound or penetrate against a target with this weapon, instead of using the targets Toughness (T) characteristic roll to wound by comparing the targets Initiative (I) characteristic to the weapons Strength (S) characteristic on the wound chart. Monofilament weapons are resolved against the AV of <bb>Vehicles</bb>, <bb>Fortifications, Titans, Knights</bb> and <bb>Aircraft</bb> type units as normal. For Instant Death, the weapon is Instant Death if its Strength (S) characteristic is double the targets Initiative (I) characteristic."
   },
   {
    "id": "codex/craftworld_eldar/special_rules/strength_from_death",
@@ -131,7 +133,8 @@
    "kind": "datasheet",
    "page": 35,
    "url": "https://longwarindex.app/special_rules/warden_of_yvraine_craftworld_eldar/",
-   "text": "During deployment, if Yvraine, the Herald of Ynnead is in your army, you may permanently attach this unit to Yvraine, Herald of Ynnead. The two are now treated as 1 unit. This does not prevent the unit from Attaching to other eligible units during Deployment or the battle."
+   "text": "During deployment, if Yvraine, the Herald of Ynnead is in your army, you may permanently attach this unit to Yvraine, Herald of Ynnead. The two are now treated as 1 unit. This does not prevent the unit from Attaching to other eligible units during Deployment or the battle.",
+   "text_markup": "During deployment, if <bb>Yvraine, the Herald of Ynnead</bb> is in your army, you may permanently attach this unit to <bb>Yvraine, Herald of Ynnead</bb>. The two are now treated as 1 unit. This does not prevent the unit from Attaching to other eligible units during Deployment or the battle."
   },
   {
    "id": "codex/craftworld_eldar/special_rules/daemon",
@@ -143,6 +146,7 @@
     "universal_special_rules/fear"
    ],
    "text": "A unit with this rule gains the Daemon Keyword. The Daemon unit has a 5+ Invulnerable save and the Fear (1) special rule. Daemon units have +1\" to their Movement (M) characteristic. (This is included in the above profile).",
+   "text_markup": "A unit with this rule gains the <rb>Daemon</rb> Keyword. The Daemon unit has a 5+ Invulnerable save and the Fear (1) special rule. Daemon units have +1\" to their Movement (M) characteristic. (This is included in the above profile).",
    "effects": {
     "keywords": [
      "Daemon"
@@ -174,6 +178,7 @@
    "page": 36,
    "url": "https://longwarindex.app/warlord_traits/avatar_of_ynnead/",
    "text": "Ynnari Eldar units which can draw visibility to this model may use its Leadership (LD) characteristic instead of their own. In addition, the unit gains the Gaze of Ynnead Psychic Weapon.",
+   "text_markup": "<rb>Ynnari</rb> <rb>Eldar</rb> units which can draw visibility to this model may use its Leadership (LD) characteristic instead of their own. In addition, the unit gains the Gaze of Ynnead Psychic Weapon.",
    "effects": {
     "while_warlord": {
      "weapons": [
@@ -691,6 +696,7 @@
    "page": 79,
    "url": "https://longwarindex.app/special_rules/transport_falcon_grav_tank/",
    "text": "This model can transport 6 Infantry models.",
+   "text_markup": "This model can transport 6 <bb>Infantry</bb> models.",
    "effects": {
     "transport_capacity": {
      "type": "shared",
@@ -787,6 +793,7 @@
    "page": 90,
    "url": "https://longwarindex.app/special_rules/transport_vampire_raider/",
    "text": "This model may transport 20 Infantry models.",
+   "text_markup": "This model may transport 20 <bb>Infantry</bb> models.",
    "effects": {
     "transport_capacity": {
      "type": "shared",
@@ -814,7 +821,8 @@
    "references": [
     "universal_special_rules/outflank"
    ],
-   "text": "When Eldar units arrive via Outflank, they may be placed wholly within 12\" of a Webway Gate piece so long as they are more than 3\" from any enemy models."
+   "text": "When Eldar units arrive via Outflank, they may be placed wholly within 12\" of a Webway Gate piece so long as they are more than 3\" from any enemy models.",
+   "text_markup": "When <rb>Eldar</rb> units arrive via Outflank, they may be placed wholly within 12\" of a <bb>Webway Gate</bb> piece so long as they are more than 3\" from any enemy models."
   },
   {
    "id": "codex/craftworld_eldar/special_rules/hidden_webways",
@@ -822,7 +830,8 @@
    "kind": "datasheet",
    "page": 93,
    "url": "https://longwarindex.app/special_rules/hidden_webways_craftworld_eldar/",
-   "text": "The Webway Gate model is made of 2 pieces. During deployment, you may place both pieces together in contact in your deployment zone or you can place 1 in your deployment zone and the other anywhere on the board, more than 9\" away from any enemy models."
+   "text": "The Webway Gate model is made of 2 pieces. During deployment, you may place both pieces together in contact in your deployment zone or you can place 1 in your deployment zone and the other anywhere on the board, more than 9\" away from any enemy models.",
+   "text_markup": "The <bb>Webway Gate</bb> model is made of 2 pieces. During deployment, you may place both pieces together in contact in your deployment zone or you can place 1 in your deployment zone and the other anywhere on the board, more than 9\" away from any enemy models."
   },
   {
    "id": "codex/craftworld_eldar/special_rules/linked_gates",
@@ -830,7 +839,8 @@
    "kind": "datasheet",
    "page": 93,
    "url": "https://longwarindex.app/special_rules/linked_gates_craftworld_eldar/",
-   "text": "If, during deployment you opted to deploy your gate as 2 separate gates, they are considered Linked. During the Movement Phase, friendly Eldar models may embark on this model. The Eldar models may disembark per normal from any Webway Gate piece on the board. There is no limit to the number of type of models that may embark on a Webway Gate."
+   "text": "If, during deployment you opted to deploy your gate as 2 separate gates, they are considered Linked. During the Movement Phase, friendly Eldar models may embark on this model. The Eldar models may disembark per normal from any Webway Gate piece on the board. There is no limit to the number of type of models that may embark on a Webway Gate.",
+   "text_markup": "If, during deployment you opted to deploy your gate as 2 separate gates, they are considered Linked. During the Movement Phase, friendly <rb>Eldar</rb> models may embark on this model. The <rb>Eldar</rb> models may disembark per normal from any <bb>Webway Gate</bb> piece on the board. There is no limit to the number of type of models that may embark on a <bb>Webway Gate</bb>."
   },
   {
    "id": "codex/craftworld_eldar/allegiances/alaitoc",
@@ -842,6 +852,7 @@
     "universal_special_rules/zealot"
    ],
    "text": "All Craftworld Eldar units change their [Craftworld] keyword to Alaitoc. All units with the Alaitoc Keyword gain the Allegiance: Alaitoc special rule. The Allegiance: Alaitoc special rule consists of the following rules:\n\n- Rigid Path Walkers: Alaitoc units in your army gain the Zealot special rule.\n- Despondent Outcasts: Your army must include at least 1 Outcast unit per 1000pts unless restricted by a Rite of War.",
+   "text_markup": "All Craftworld Eldar units change their <rb>[Craftworld]</rb> keyword to <rb>Alaitoc</rb>. All units with the <rb>Alaitoc</rb> Keyword gain the Allegiance: Alaitoc special rule. The Allegiance: Alaitoc special rule consists of the following rules:\n\n- Rigid Path Walkers: <rb>Alaitoc</rb> units in your army gain the Zealot special rule.\n- Despondent Outcasts: Your army must include at least 1 <rb>Outcast</rb> unit per 1000pts unless restricted by a Rite of War.",
    "effects": {
     "rules": [
      {
@@ -863,6 +874,7 @@
     "universal_special_rules/hit_and_run"
    ],
    "text": "All Craftworld Eldar units change their [Craftworld] keyword to Biel-Tan. All units with the Biel-Tan Keyword gain the Allegiance: Biel-Tan special rule. The Allegiance: Biel-Tan special rule consists of the following rules:\n\n- The Swordwind: Biel-Tan units gain the Hit & Run special rule.\n- Preferred Hosts: If your army is using a Rite of War other than the Shrine Host, you do not gain the first listed Benefit of the Rite of War.",
+   "text_markup": "All Craftworld Eldar units change their <rb>[Craftworld]</rb> keyword to <rb>Biel-Tan</rb>. All units with the <rb>Biel-Tan</rb> Keyword gain the Allegiance: Biel-Tan special rule. The Allegiance: Biel-Tan special rule consists of the following rules:\n\n- The Swordwind: <rb>Biel-Tan</rb> units gain the Hit & Run special rule.\n- Preferred Hosts: If your army is using a Rite of War other than the Shrine Host, you do not gain the first listed Benefit of the Rite of War.",
    "effects": {
     "rules": [
      {
@@ -884,6 +896,7 @@
     "universal_special_rules/stubborn"
    ],
    "text": "All Craftworld Eldar units change their [Craftworld] keyword to Iyanden. All units with the Iyanden Keyword gain the Allegiance: Iyanden special rule. The Allegiance: Iyanden special rule consists of the following rules:\n\n- Stoic Endurance: Iyanden units gain the Stubborn special rule.\n- Preferred Hosts: If your army is using a Rite of War other than the Wraith Host, you do not gain the first listed Benefit of the Rite of War.",
+   "text_markup": "All Craftworld Eldar units change their <rb>[Craftworld]</rb> keyword to <rb>Iyanden</rb>. All units with the <rb>Iyanden</rb> Keyword gain the Allegiance: Iyanden special rule. The Allegiance: Iyanden special rule consists of the following rules:\n\n- Stoic Endurance: <rb>Iyanden</rb> units gain the Stubborn special rule.\n- Preferred Hosts: If your army is using a Rite of War other than the Wraith Host, you do not gain the first listed Benefit of the Rite of War.",
    "effects": {
     "rules": [
      {
@@ -901,7 +914,8 @@
    "kind": "allegiance",
    "page": 37,
    "url": "https://longwarindex.app/allegiances/mymeara/",
-   "text": "All Craftworld Eldar units change their [Craftworld] keyword to Mymeara. All units with the Mymeara Keyword gain the Allegiance: Mymeara special rule. The Allegiance: Mymeara special rule consists of the following rules:\n\n- Masterful Stealth: During the first Battle Round, all friendly Mymeara units gain the benefit of Heavy Cover. In addition, all Mymeara Aircraft units always gain the benefit of Light Cover, even if they would normally not.\n- Home of Lost Aspects: Your army must include at least 1 unit of Shadow Spectres per 1000pts."
+   "text": "All Craftworld Eldar units change their [Craftworld] keyword to Mymeara. All units with the Mymeara Keyword gain the Allegiance: Mymeara special rule. The Allegiance: Mymeara special rule consists of the following rules:\n\n- Masterful Stealth: During the first Battle Round, all friendly Mymeara units gain the benefit of Heavy Cover. In addition, all Mymeara Aircraft units always gain the benefit of Light Cover, even if they would normally not.\n- Home of Lost Aspects: Your army must include at least 1 unit of Shadow Spectres per 1000pts.",
+   "text_markup": "All Craftworld Eldar units change their <rb>[Craftworld]</rb> keyword to <rb>Mymeara</rb>. All units with the <rb>Mymeara</rb> Keyword gain the Allegiance: Mymeara special rule. The Allegiance: Mymeara special rule consists of the following rules:\n\n- Masterful Stealth: During the first Battle Round, all friendly <rb>Mymeara</rb> units gain the benefit of Heavy Cover. In addition, all <rb>Mymeara</rb> <bb>Aircraft</bb> units always gain the benefit of Light Cover, even if they would normally not.\n- Home of Lost Aspects: Your army must include at least 1 unit of <bb>Shadow Spectres</bb> per 1000pts."
   },
   {
    "id": "codex/craftworld_eldar/allegiances/saim_hann",
@@ -913,6 +927,7 @@
     "universal_special_rules/furious_charge"
    ],
    "text": "All Craftworld Eldar units change their [Craftworld] keyword to Saim-Hann. All units with the Saim-Hann Keyword gain the Allegiance: Saim-Hann special rule. The Allegiance: Saim-Hann special rule consists of the following rules:\n\n- Wild Host: Saim-Hann units gain the Furious Charge special rule.\n- Preferred Hosts: If your army is using a Rite of War other than the Wind Rider Host, you do not gain the first listed Benefit of the Rite of War.",
+   "text_markup": "All Craftworld Eldar units change their <rb>[Craftworld]</rb> keyword to <rb>Saim-Hann</rb>. All units with the <rb>Saim-Hann</rb> Keyword gain the Allegiance: Saim-Hann special rule. The Allegiance: Saim-Hann special rule consists of the following rules:\n\n- Wild Host: <rb>Saim-Hann</rb> units gain the Furious Charge special rule.\n- Preferred Hosts: If your army is using a Rite of War other than the Wind Rider Host, you do not gain the first listed Benefit of the Rite of War.",
    "effects": {
     "rules": [
      {
@@ -930,7 +945,8 @@
    "kind": "allegiance",
    "page": 37,
    "url": "https://longwarindex.app/allegiances/ulthwe/",
-   "text": "All Craftworld Eldar units change their [Craftworld] keyword to Ulthwe. All units with the Ulthwe Keyword gain the Allegiance: Ulthwe special rule. The Allegiance: Ulthwe special rule consists of the following rules:\n\n- Foresight of the Damned: After deployment is complete but before the first turn begins, you may select 1 Ulthwe unit in your army per 500pts to re-deploy as if it were the Deployment Step.\n- Militia Ranks: An Ulthwe army must include at least 2 Militia units per 1000pts unless restricted by a Rite of War."
+   "text": "All Craftworld Eldar units change their [Craftworld] keyword to Ulthwe. All units with the Ulthwe Keyword gain the Allegiance: Ulthwe special rule. The Allegiance: Ulthwe special rule consists of the following rules:\n\n- Foresight of the Damned: After deployment is complete but before the first turn begins, you may select 1 Ulthwe unit in your army per 500pts to re-deploy as if it were the Deployment Step.\n- Militia Ranks: An Ulthwe army must include at least 2 Militia units per 1000pts unless restricted by a Rite of War.",
+   "text_markup": "All Craftworld Eldar units change their <rb>[Craftworld]</rb> keyword to <rb>Ulthwe</rb>. All units with the <rb>Ulthwe</rb> Keyword gain the Allegiance: Ulthwe special rule. The Allegiance: Ulthwe special rule consists of the following rules:\n\n- Foresight of the Damned: After deployment is complete but before the first turn begins, you may select 1 <rb>Ulthwe</rb> unit in your army per 500pts to re-deploy as if it were the Deployment Step.\n- Militia Ranks: An <rb>Ulthwe</rb> army must include at least 2 <rb>Militia</rb> units per 1000pts unless restricted by a Rite of War."
   }
  ]
 }

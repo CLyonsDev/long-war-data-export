@@ -1,5 +1,5 @@
 {
- "data_version": "5efc40b885ace6ef",
+ "data_version": "22cc52a5f1962bc3",
  "format": 1,
  "faction": "tau_empire",
  "weapons": [
@@ -1011,6 +1011,41 @@
        "rule": "special_rules/linked",
        "name": "Linked",
        "url": "https://longwarindex.app/special_rules/linked/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "seeker_missile_array",
+   "name": "Seeker Missile Array",
+   "section": "armoury",
+   "subtype": "Missile Weapons",
+   "page": 18,
+   "url": "https://longwarindex.app/weapons/seeker_missile_array/",
+   "profiles": [
+    {
+     "type": "Heavy 1",
+     "range": "72\"",
+     "strength": "8",
+     "ap": "2",
+     "rules": [
+      {
+       "rule": "special_rules/blast",
+       "name": "Blast",
+       "param": "Large",
+       "url": "https://longwarindex.app/special_rules/blast/"
+      },
+      {
+       "rule": "special_rules/barrage",
+       "name": "Barrage",
+       "param": "2",
+       "url": "https://longwarindex.app/special_rules/barrage/"
+      },
+      {
+       "rule": "special_rules/indirect_fire",
+       "name": "Indirect Fire",
+       "url": "https://longwarindex.app/special_rules/indirect_fire/"
       }
      ]
     }
@@ -2409,6 +2444,7 @@
    "url": "https://longwarindex.app/wargear/the_fusion_blades/",
    "print_defect": "The book exchanges a weapon \"Plasma Blasters\" for this relic. The book defines no weapon with this name. This data reads this as a Plasma Rifle.",
    "text": "One unit in your army with the Character special rule that does not have the Unique keyword and no other Relic Wargear may exchange a Plasma Blasters for 2 Fusion Blades for 15pts.",
+   "text_markup": "One unit in your army with the Character special rule that does not have the <rb>Unique</rb> keyword and no other Relic Wargear may exchange a Plasma Blasters for 2 Fusion Blades for 15pts.",
    "profiles": [
     {
      "type": "Melee",
@@ -2444,6 +2480,7 @@
    "url": "https://longwarindex.app/wargear/the_onager_gauntlet/",
    "print_defect": "The heading prints +15pts and the text prints 30pts. This data gives the price of the heading.",
    "text": "One unit in your army with the Character special rule and the Battlesuit type that does not have the Unique keyword and no other Relic Wargear may take this Relic for 30pts.",
+   "text_markup": "One unit in your army with the Character special rule and the <bb>Battlesuit</bb> type that does not have the <rb>Unique</rb> keyword and no other Relic Wargear may take this Relic for 30pts.",
    "profiles": [
     {
      "type": "Melee",

@@ -1,5 +1,5 @@
 {
- "data_version": "b906dc29f330795c",
+ "data_version": "0b71d50777a6bbf7",
  "format": 1,
  "faction": "salamanders",
  "codex": {
@@ -462,6 +462,7 @@
      "page": 3,
      "url": "https://longwarindex.app/codex/salamanders/",
      "printed": "You must use the Promethean Psyker Discipline instead of the core Codex Space Marines Indomitus Psyker Discipline for Psykers in your army.",
+     "printed_markup": "You must use the Promethean Psyker Discipline instead of the core Codex Space Marines Indomitus Psyker Discipline for <rb>Psykers</rb> in your army.",
      "scope": "detachment",
      "forbidden_options": {
       "groups": [
@@ -573,6 +574,7 @@
     {
      "id": "speeders_limited",
      "printed": "Salamanders Javelin Assault Speeders, Storm Speeders and Land Speeders gain Limited: 1 Per Detachment.",
+     "printed_markup": "Salamanders <bb>Javelin Assault Speeders</bb>, <bb>Storm Speeders</bb> and <bb>Land Speeders</bb> gain Limited: 1 Per Detachment.",
      "rules": {
       "conditions": [
        {
@@ -603,6 +605,7 @@
     {
      "id": "terminators_limited",
      "printed": "Salamanders Tactical Terminators and Assault Terminators gain Limited: 1 Per Detachment.",
+     "printed_markup": "Salamanders <bb>Tactical Terminators</bb> and <bb>Assault Terminators</bb> gain Limited: 1 Per Detachment.",
      "rules": {
       "conditions": [
        {
@@ -631,6 +634,9 @@
    "game_time": [
     "All Flamer, Acid, Plasma, Bio-Plasma, Melta, Fusion, Phosphor, and Volkite weapons have -1 to all Wound rolls against Salamanders units."
    ],
+   "game_time_markup": [
+    "All <rb>Flamer</rb>, <rb>Acid</rb>, <rb>Plasma</rb>, <rb>Bio-Plasma</rb>, <rb>Melta</rb>, <rb>Fusion</rb>, <rb>Phosphor</rb>, and <rb>Volkite</rb> weapons have -1 to all Wound rolls against Salamanders units."
+   ],
    "unencoded": []
   }
  ],
@@ -644,10 +650,12 @@
     "allegiance": "codex/salamanders/allegiances/allegiance_salamanders"
    },
    "text": "Restrictions\n\n- Your army must include a Space Marine Captain with the Forge Father upgrade.\n- Units in your army may not Deep Strike unless it is via a Drop Pod.\n- You may not include any Fortification type units in your army unless it is a Drop Pod.\n\nBenefits\n\n- You may field Gravis Support Squads as Elites choices.\n- You may field Weapon Support Squads as Troops choices, but they gain the Support Squad special rule.\n- Salamanders' units in your army with the Veteran Keyword gain the Sanctified by Fire special rule (see Special rules Appendix).",
+   "text_markup": "Restrictions\n\n- Your army must include a <bb>Space Marine Captain</bb> with the Forge Father upgrade.\n- Units in your army may not Deep Strike unless it is via a <bb>Drop Pod</bb>.\n- You may not include any <bb>Fortification</bb> type units in your army unless it is a <bb>Drop Pod</bb>.\n\nBenefits\n\n- You may field <bb>Gravis Support Squads</bb> as Elites choices.\n- You may field <bb>Weapon Support Squads</bb> as Troops choices, but they gain the Support Squad special rule.\n- Salamanders' units in your army with the <rb>Veteran</rb> Keyword gain the Sanctified by Fire special rule (see Special rules Appendix).",
    "restrictions": [
     {
      "id": "captain_with_forge_father",
      "printed": "Your army must include a Space Marine Captain with the Forge Father upgrade.",
+     "printed_markup": "Your army must include a <bb>Space Marine Captain</bb> with the Forge Father upgrade.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -668,6 +676,7 @@
     {
      "id": "no_fortifications_except_drop_pod",
      "printed": "You may not include any Fortification type units in your army unless it is a Drop Pod.",
+     "printed_markup": "You may not include any <bb>Fortification</bb> type units in your army unless it is a <bb>Drop Pod</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -688,6 +697,7 @@
     {
      "id": "gravis_support_squads_elites",
      "printed": "You may field Gravis Support Squads as Elites choices.",
+     "printed_markup": "You may field <bb>Gravis Support Squads</bb> as Elites choices.",
      "role": {
       "conditions": [
        {
@@ -701,6 +711,7 @@
     {
      "id": "weapon_support_squads_troops",
      "printed": "You may field Weapon Support Squads as Troops choices, but they gain the Support Squad special rule.",
+     "printed_markup": "You may field <bb>Weapon Support Squads</bb> as Troops choices, but they gain the Support Squad special rule.",
      "role": {
       "conditions": [
        {
@@ -714,6 +725,7 @@
     {
      "id": "weapon_support_squads_support_squad",
      "printed": "You may field Weapon Support Squads as Troops choices, but they gain the Support Squad special rule.",
+     "printed_markup": "You may field <bb>Weapon Support Squads</bb> as Troops choices, but they gain the Support Squad special rule.",
      "rules": {
       "conditions": [
        {
@@ -735,6 +747,7 @@
     {
      "id": "veteran_sanctified_by_fire",
      "printed": "Salamanders' units in your army with the Veteran Keyword gain the Sanctified by Fire special rule (see Special rules Appendix).",
+     "printed_markup": "Salamanders' units in your army with the <rb>Veteran</rb> Keyword gain the Sanctified by Fire special rule (see Special rules Appendix).",
      "rules": {
       "conditions": [
        {
@@ -757,6 +770,9 @@
    "game_time": [
     "Units in your army may not Deep Strike unless it is via a Drop Pod."
    ],
+   "game_time_markup": [
+    "Units in your army may not Deep Strike unless it is via a <bb>Drop Pod</bb>."
+   ],
    "unencoded": []
   },
   {
@@ -768,10 +784,12 @@
     "allegiance": "codex/salamanders/allegiances/allegiance_salamanders"
    },
    "text": "Restrictions\n\n- Your army must include at least 1 Captain upgraded to a Forge Father or Vulkan He'stan.\n- Your Warlord must be a Forge Father or Vulkan He'stan.\n- Your army must include at least 2 HQ choice.\n\nBenefits\n\n- You may field Sanctifiers as Troops choices.\n- Salamanders' units in your army gain the Adherents to Prophecy special rule (See Special Rules Appendix).\n- You may select a second Salamanders Character unit in your army that is not Vulkan He'stan or a Forge Father to generate a Warlord Trait as if they were your Warlord.",
+   "text_markup": "Restrictions\n\n- Your army must include at least 1 Captain upgraded to a <bb>Forge Father</bb> or <bb>Vulkan He'stan</bb>.\n- Your Warlord must be a <bb>Forge Father</bb> or <bb>Vulkan He'stan</bb>.\n- Your army must include at least 2 HQ choice.\n\nBenefits\n\n- You may field <bb>Sanctifiers</bb> as Troops choices.\n- Salamanders' units in your army gain the Adherents to Prophecy special rule (See Special Rules Appendix).\n- You may select a second Salamanders Character unit in your army that is not <bb>Vulkan He'stan</bb> or a <bb>Forge Father</bb> to generate a Warlord Trait as if they were your Warlord.",
    "restrictions": [
     {
      "id": "captain_forge_father_or_vulkan",
      "printed": "Your army must include at least 1 Captain upgraded to a Forge Father or Vulkan He'stan.",
+     "printed_markup": "Your army must include at least 1 Captain upgraded to a <bb>Forge Father</bb> or <bb>Vulkan He'stan</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -796,6 +814,7 @@
     {
      "id": "warlord_forge_father_or_vulkan",
      "printed": "Your Warlord must be a Forge Father or Vulkan He'stan.",
+     "printed_markup": "Your Warlord must be a <bb>Forge Father</bb> or <bb>Vulkan He'stan</bb>.",
      "scope": "detachment",
      "warlord": {
       "conditions": [
@@ -834,6 +853,7 @@
     {
      "id": "sanctifiers_troops",
      "printed": "You may field Sanctifiers as Troops choices.",
+     "printed_markup": "You may field <bb>Sanctifiers</bb> as Troops choices.",
      "role": {
       "conditions": [
        {
@@ -865,6 +885,7 @@
     {
      "id": "second_character_warlord_trait",
      "printed": "You may select a second Salamanders Character unit in your army that is not Vulkan He'stan or a Forge Father to generate a Warlord Trait as if they were your Warlord.",
+     "printed_markup": "You may select a second Salamanders Character unit in your army that is not <bb>Vulkan He'stan</bb> or a <bb>Forge Father</bb> to generate a Warlord Trait as if they were your Warlord.",
      "warlord_trait_access": {
       "conditions": [
        {

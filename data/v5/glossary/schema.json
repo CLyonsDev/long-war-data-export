@@ -65,6 +65,10 @@
      "type": "string",
      "description": "The text as plain text, in the form of the special rules export: no Markdown, no HTML and no wiki links. One blank line separates two paragraphs. Each list item is on its own line and starts with \"- \". Each row of a table is one line, with a tab character between two cells."
     },
+    "text_markup": {
+     "type": "string",
+     "description": "The rules text with the colour tags of the page: <rb>...</rb> marks a red keyword and <bb>...</bb> a blue unit name. Without these tags it is equal to text, character for character. No tag contains another tag, and no tag continues past a line break. Absent if the page marks no word of the text."
+    },
     "other_spellings": {
      "type": "array",
      "items": {

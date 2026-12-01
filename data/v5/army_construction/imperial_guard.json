@@ -1,5 +1,5 @@
 {
- "data_version": "596777d4c9d20186",
+ "data_version": "dcab58c0ba09d57b",
  "format": 1,
  "faction": "imperial_guard",
  "codex": {
@@ -674,6 +674,10 @@
     "Armageddon Steel Legion Infantry units gain the Linked special rule during the turn they Disembark from a Transport. This does not apply to Emergency Disembarkation as a result of the Transport being destroyed.",
     "If your army is not using the Mechanized Company Rite of War (See Rites of War section) you do not gain the first listed benefit under the Rite of War."
    ],
+   "game_time_markup": [
+    "Armageddon Steel Legion Infantry units gain the Linked special rule during the turn they Disembark from a <rb>Transport</rb>. This does not apply to Emergency Disembarkation as a result of the <rb>Transport</rb> being destroyed.",
+    "If your army is not using the Mechanized Company Rite of War (See Rites of War section) you do not gain the first listed benefit under the Rite of War."
+   ],
    "unencoded": []
   },
   {
@@ -760,6 +764,7 @@
     {
      "id": "disciplined_reserves",
      "printed": "Cadian Shock Trooper Conscript Squads gain +1 to their Ballistic Skill (BS), Weapon Skill (WS), and Leadership (LD) characteristics. In addition, they gain the Preferred Enemy (Chaos) special rule.",
+     "printed_markup": "Cadian Shock Trooper <bb>Conscript Squads</bb> gain +1 to their Ballistic Skill (BS), Weapon Skill (WS), and Leadership (LD) characteristics. In addition, they gain the Preferred Enemy (Chaos) special rule.",
      "stat_mods": {
       "conditions": [
        {
@@ -785,6 +790,7 @@
     {
      "id": "disciplined_reserves_preferred_enemy",
      "printed": "Cadian Shock Trooper Conscript Squads gain +1 to their Ballistic Skill (BS), Weapon Skill (WS), and Leadership (LD) characteristics. In addition, they gain the Preferred Enemy (Chaos) special rule.",
+     "printed_markup": "Cadian Shock Trooper <bb>Conscript Squads</bb> gain +1 to their Ballistic Skill (BS), Weapon Skill (WS), and Leadership (LD) characteristics. In addition, they gain the Preferred Enemy (Chaos) special rule.",
      "rules": {
       "conditions": [
        {
@@ -804,6 +810,9 @@
    ],
    "game_time": [
     "If your opponent has any units with the Black Legion keyword in their army, you must play 1 additional battle round of the battle, regardless of scenario rules within the battle pack you are playing."
+   ],
+   "game_time_markup": [
+    "If your opponent has any units with the <rb>Black Legion</rb> keyword in their army, you must play 1 additional battle round of the battle, regardless of scenario rules within the battle pack you are playing."
    ],
    "unencoded": []
   },
@@ -967,6 +976,7 @@
     {
      "id": "pride_of_mordian",
      "printed": "Your army must include at least 1 unit of Mordian Honour Guard.",
+     "printed_markup": "Your army must include at least 1 unit of <bb>Mordian Honour Guard</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -1007,6 +1017,7 @@
     {
      "id": "penal_battalions",
      "printed": "Your army must include at least 2 units of Penal Squads.",
+     "printed_markup": "Your army must include at least 2 units of <bb>Penal Squads</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -1022,6 +1033,7 @@
     {
      "id": "penal_battalions_expendable",
      "printed": "All units in your army gain the Expendable Keyword.",
+     "printed_markup": "All units in your army gain the <rb>Expendable</rb> Keyword.",
      "keywords": {
       "applies_to": "army",
       "add": [
@@ -1319,10 +1331,12 @@
     "codex": "imperial_guard"
    },
    "text": "Restrictions\n\n- Your army must include at least 2 Infantry Section.\n- Your army must include at least 1 Company Command Squad.\n- Your army must include more Infantry type units than any other type.\n\nBenefit\n\n- You may replace Guardsmen Squads with Veteran Squads in any Infantry Section you include in your army.\n- Guardsmen Squads in your army may purchase Krak Grenade for all models in the unit for 10pts.\n- Veteran Squads in your army may purchase a Breacher Charge for all models in the unit for 10pts.",
+   "text_markup": "Restrictions\n\n- Your army must include at least 2 <bb>Infantry Section</bb>.\n- Your army must include at least 1 <bb>Company Command Squad</bb>.\n- Your army must include more Infantry type units than any other type.\n\nBenefit\n\n- You may replace <bb>Guardsmen Squads</bb> with <bb>Veteran Squads</bb> in any <bb>Infantry Section</bb> you include in your army.\n- <bb>Guardsmen Squads</bb> in your army may purchase Krak Grenade for all models in the unit for 10pts.\n- <bb>Veteran Squads</bb> in your army may purchase a Breacher Charge for all models in the unit for 10pts.",
    "restrictions": [
     {
      "id": "infantry_company_infantry_section",
      "printed": "Your army must include at least 2 Infantry Section.",
+     "printed_markup": "Your army must include at least 2 <bb>Infantry Section</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -1336,6 +1350,7 @@
     {
      "id": "infantry_company_command_squad",
      "printed": "Your army must include at least 1 Company Command Squad.",
+     "printed_markup": "Your army must include at least 1 <bb>Company Command Squad</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -1359,6 +1374,7 @@
     {
      "id": "infantry_company_krak_grenades",
      "printed": "Guardsmen Squads in your army may purchase Krak Grenade for all models in the unit for 10pts.",
+     "printed_markup": "<bb>Guardsmen Squads</bb> in your army may purchase Krak Grenade for all models in the unit for 10pts.",
      "options": [
       {
        "book_options": "imperial_guard",
@@ -1369,6 +1385,7 @@
     {
      "id": "infantry_company_breacher_charges",
      "printed": "Veteran Squads in your army may purchase a Breacher Charge for all models in the unit for 10pts.",
+     "printed_markup": "<bb>Veteran Squads</bb> in your army may purchase a Breacher Charge for all models in the unit for 10pts.",
      "options": [
       {
        "book_options": "imperial_guard",
@@ -1379,6 +1396,7 @@
     {
      "id": "infantry_section_veteran_squads",
      "printed": "You may replace Guardsmen Squads with Veteran Squads in any Infantry Section you include in your army.",
+     "printed_markup": "You may replace <bb>Guardsmen Squads</bb> with <bb>Veteran Squads</bb> in any <bb>Infantry Section</bb> you include in your army.",
      "section_substitution": {
       "section": "codex/imperial_guard/roster/infantry_section",
       "replace": "codex/imperial_guard/roster/guardsmen_squad",
@@ -1398,10 +1416,12 @@
     "codex": "imperial_guard"
    },
    "text": "Restrictions\n\n- Your army must include at least 1 Recon Section.\n- All Infantry type units in your army must begin the game in a Transport or in reserves.\n- Your army must include at least 2 Hippogriff AFV or Sentinels.\n\nBenefit\n\n- You may replace Rough Riders with Taurox Armoured Cars in any Recon Section you include in your army.\n- You may field Salamander Scout Tank units with the Salamander Command option as HQ choices.\n- You gain access to the Combined Fire Order below.\n\nCombined Fire",
+   "text_markup": "Restrictions\n\n- Your army must include at least 1 <bb>Recon Section</bb>.\n- All Infantry type units in your army must begin the game in a <rb>Transport</rb> or in reserves.\n- Your army must include at least 2 <bb>Hippogriff AFV</bb> or <bb>Sentinels</bb>.\n\nBenefit\n\n- You may replace <bb>Rough Riders</bb> with <bb>Taurox Armoured Cars</bb> in any <bb>Recon Section</bb> you include in your army.\n- You may field <bb>Salamander Scout Tank</bb> units with the Salamander Command option as HQ choices.\n- You gain access to the Combined Fire Order below.\n\nCombined Fire",
    "restrictions": [
     {
      "id": "mechanized_company_recon_section",
      "printed": "Your army must include at least 1 Recon Section.",
+     "printed_markup": "Your army must include at least 1 <bb>Recon Section</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -1415,6 +1435,7 @@
     {
      "id": "mechanized_company_hippogriff_sentinel",
      "printed": "Your army must include at least 2 Hippogriff AFV or Sentinels.",
+     "printed_markup": "Your army must include at least 2 <bb>Hippogriff AFV</bb> or <bb>Sentinels</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -1437,6 +1458,7 @@
     {
      "id": "mechanized_company_salamander_hq",
      "printed": "You may field Salamander Scout Tank units with the Salamander Command option as HQ choices.",
+     "printed_markup": "You may field <bb>Salamander Scout Tank</bb> units with the Salamander Command option as HQ choices.",
      "role": {
       "conditions": [
        {
@@ -1458,6 +1480,7 @@
     {
      "id": "recon_section_taurox",
      "printed": "You may replace Rough Riders with Taurox Armoured Cars in any Recon Section you include in your army.",
+     "printed_markup": "You may replace <bb>Rough Riders</bb> with <bb>Taurox Armoured Cars</bb> in any <bb>Recon Section</bb> you include in your army.",
      "section_substitution": {
       "section": "codex/imperial_guard/roster/recon_section",
       "replace": "codex/imperial_guard/roster/rough_rider_squad",
@@ -1468,6 +1491,10 @@
    "game_time": [
     "You gain access to the Combined Fire Order below.",
     "All Infantry type units in your army must begin the game in a Transport or in reserves."
+   ],
+   "game_time_markup": [
+    "You gain access to the Combined Fire Order below.",
+    "All Infantry type units in your army must begin the game in a <rb>Transport</rb> or in reserves."
    ],
    "unencoded": []
   },
@@ -1480,10 +1507,12 @@
     "codex": "imperial_guard"
    },
    "text": "Restrictions\n\n- Your army must include at least 1 Artillery Section or Mobile Artillery Section.\n- Your army must include at least 1 Company Command Squad.\n- For every 1000pts, your army must include an additional Artillery Section or Mobile Artillery Section.\n\nBenefit\n\n- You may field Artillery Section as Troops choices but it gains the Support Squad special rule.\n- or Mobile Artillery Section as Elites choices.\n- Master of Ordinance units do not take up a Force Organization Slot.",
+   "text_markup": "Restrictions\n\n- Your army must include at least 1 <bb>Artillery Section</bb> or <bb>Mobile Artillery Section</bb>.\n- Your army must include at least 1 <bb>Company Command Squad</bb>.\n- For every 1000pts, your army must include an additional <bb>Artillery Section</bb> or <bb>Mobile Artillery Section</bb>.\n\nBenefit\n\n- You may field <bb>Artillery Section</bb> as Troops choices but it gains the Support Squad special rule.\n- or <bb>Mobile Artillery Section</bb> as Elites choices.\n- <bb>Master of Ordinance</bb> units do not take up a Force Organization Slot.",
    "restrictions": [
     {
      "id": "artillery_company_artillery_section",
      "printed": "Your army must include at least 1 Artillery Section or Mobile Artillery Section.",
+     "printed_markup": "Your army must include at least 1 <bb>Artillery Section</bb> or <bb>Mobile Artillery Section</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -1504,6 +1533,7 @@
     {
      "id": "artillery_company_command_squad",
      "printed": "Your army must include at least 1 Company Command Squad.",
+     "printed_markup": "Your army must include at least 1 <bb>Company Command Squad</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -1517,6 +1547,7 @@
     {
      "id": "artillery_company_sections_per_1000",
      "printed": "For every 1000pts, your army must include an additional Artillery Section or Mobile Artillery Section.",
+     "printed_markup": "For every 1000pts, your army must include an additional <bb>Artillery Section</bb> or <bb>Mobile Artillery Section</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -1542,6 +1573,7 @@
     {
      "id": "master_of_ordnance_unslotted",
      "printed": "Master of Ordinance units do not take up a Force Organization Slot.",
+     "printed_markup": "<bb>Master of Ordinance</bb> units do not take up a Force Organization Slot.",
      "unslotted": {
       "conditions": [
        {
@@ -1553,6 +1585,7 @@
     {
      "id": "artillery_section_troops",
      "printed": "You may field Artillery Section as Troops choices but it gains the Support Squad special rule.",
+     "printed_markup": "You may field <bb>Artillery Section</bb> as Troops choices but it gains the Support Squad special rule.",
      "role": {
       "conditions": [
        {
@@ -1566,6 +1599,7 @@
     {
      "id": "artillery_section_troops_support_squad",
      "printed": "You may field Artillery Section as Troops choices but it gains the Support Squad special rule.",
+     "printed_markup": "You may field <bb>Artillery Section</bb> as Troops choices but it gains the Support Squad special rule.",
      "rules": {
       "conditions": [
        {
@@ -1587,6 +1621,7 @@
     {
      "id": "mobile_artillery_section_elites",
      "printed": "or Mobile Artillery Section as Elites choices.",
+     "printed_markup": "or <bb>Mobile Artillery Section</bb> as Elites choices.",
      "role": {
       "conditions": [
        {
@@ -1610,10 +1645,12 @@
     "codex": "imperial_guard"
    },
    "text": "Restrictions\n\n- Your army must include at least 1 Tank Section.\n- Your army must include at least 1 Leman Russ Tank Commander or Rogal Dorn Heavy Tank Commander.\n- Your warlord must have the Vehicle type.\n\nBenefit\n\n- You may field Tank Sections as Elites choices.\n- You may field 1 Baneblade Super Heavy Battle Tank as a Heavy Support choice.\n- You gain access to the Take Aim! Order (see below)\n\nTake Aim!",
+   "text_markup": "Restrictions\n\n- Your army must include at least 1 <bb>Tank Section</bb>.\n- Your army must include at least 1 <bb>Leman Russ Tank Commander</bb> or <bb>Rogal Dorn Heavy Tank Commander</bb>.\n- Your warlord must have the Vehicle type.\n\nBenefit\n\n- You may field <bb>Tank Sections</bb> as Elites choices.\n- You may field 1 <bb>Baneblade Super Heavy Battle Tank</bb> as a Heavy Support choice.\n- You gain access to the Take Aim! Order (see below)\n\nTake Aim!",
    "restrictions": [
     {
      "id": "armoured_company_tank_section",
      "printed": "Your army must include at least 1 Tank Section.",
+     "printed_markup": "Your army must include at least 1 <bb>Tank Section</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -1627,6 +1664,7 @@
     {
      "id": "armoured_company_tank_commander",
      "printed": "Your army must include at least 1 Leman Russ Tank Commander or Rogal Dorn Heavy Tank Commander.",
+     "printed_markup": "Your army must include at least 1 <bb>Leman Russ Tank Commander</bb> or <bb>Rogal Dorn Heavy Tank Commander</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -1661,6 +1699,7 @@
     {
      "id": "tank_section_elites",
      "printed": "You may field Tank Sections as Elites choices.",
+     "printed_markup": "You may field <bb>Tank Sections</bb> as Elites choices.",
      "role": {
       "conditions": [
        {
@@ -1674,6 +1713,7 @@
     {
      "id": "baneblade_heavy_support",
      "printed": "You may field 1 Baneblade Super Heavy Battle Tank as a Heavy Support choice.",
+     "printed_markup": "You may field 1 <bb>Baneblade Super Heavy Battle Tank</bb> as a Heavy Support choice.",
      "role": {
       "conditions": [
        {
@@ -1700,10 +1740,12 @@
     "codex": "imperial_guard"
    },
    "text": "Restrictions\n\n- Your army must include at least 1 Air Section.\n- At least half the Infantry units in your army may not begin the game on the battlefield and must begin the game in reserves or embarked in a Transport unless they have the Scout or Infiltrate special rules.\n- You may not field the following units:\n    - Tank keyword units.\n    - Artillery Keyword.\n    - Ogryn Squad unit.\n    - Ratling Squad units.\n    - Rough Rider units.\n\nBenefit\n\n- You may field Air Sections as Heavy Support choices.\n- Any Infantry, Bike, Vehicle and Walker type units in your army may purchase Grav-Chute wargear for 10pts.\n- Tauros units may purchase Grav-Chutes for 10pts.\n- Master of the Fleet units do not take up a Force Organization Slot.",
+   "text_markup": "Restrictions\n\n- Your army must include at least 1 <bb>Air Section</bb>.\n- At least half the Infantry units in your army may not begin the game on the battlefield and must begin the game in reserves or embarked in a <rb>Transport</rb> unless they have the Scout or Infiltrate special rules.\n- You may not field the following units:\n    - <rb>Tank</rb> keyword units.\n    - <rb>Artillery</rb> Keyword.\n    - <bb>Ogryn Squad</bb> unit.\n    - <bb>Ratling Squad</bb> units.\n    - <bb>Rough Rider</bb> units.\n\nBenefit\n\n- You may field <bb>Air Sections</bb> as Heavy Support choices.\n- Any Infantry, Bike, Vehicle and Walker type units in your army may purchase Grav-Chute wargear for 10pts.\n- <bb>Tauros</bb> units may purchase Grav-Chutes for 10pts.\n- <bb>Master of the Fleet</bb> units do not take up a Force Organization Slot.",
    "restrictions": [
     {
      "id": "airborne_company_air_section",
      "printed": "Your army must include at least 1 Air Section.",
+     "printed_markup": "Your army must include at least 1 <bb>Air Section</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -1746,6 +1788,7 @@
     {
      "id": "air_section_heavy_support",
      "printed": "You may field Air Sections as Heavy Support choices.",
+     "printed_markup": "You may field <bb>Air Sections</bb> as Heavy Support choices.",
      "role": {
       "conditions": [
        {
@@ -1769,6 +1812,7 @@
     {
      "id": "airborne_company_tauros_grav_chutes",
      "printed": "Tauros units may purchase Grav-Chutes for 10pts.",
+     "printed_markup": "<bb>Tauros</bb> units may purchase Grav-Chutes for 10pts.",
      "options": [
       {
        "book_options": "imperial_guard",
@@ -1779,6 +1823,7 @@
     {
      "id": "master_of_the_fleet_unslotted",
      "printed": "Master of the Fleet units do not take up a Force Organization Slot.",
+     "printed_markup": "<bb>Master of the Fleet</bb> units do not take up a Force Organization Slot.",
      "unslotted": {
       "conditions": [
        {
@@ -1791,6 +1836,9 @@
    "game_time": [
     "At least half the Infantry units in your army may not begin the game on the battlefield and must begin the game in reserves or embarked in a Transport unless they have the Scout or Infiltrate special rules."
    ],
+   "game_time_markup": [
+    "At least half the Infantry units in your army may not begin the game on the battlefield and must begin the game in reserves or embarked in a <rb>Transport</rb> unless they have the Scout or Infiltrate special rules."
+   ],
    "unencoded": []
   },
   {
@@ -1802,10 +1850,12 @@
     "codex": "imperial_guard"
    },
    "text": "Restrictions\n\n- All units in your army must have the Tempestus Scion Keyword or Auxiliary Troops special rule.\n- Your army must include at least 1 Storm Trooper Section.\n- Your army must include at least 1 Command Section.\n\nBenefit\n\n- Ignore the Auxiliary Troops special rule.\n- You may field Storm Trooper Sections as Troops choices.\n- Valkyrie Dropships gain the Tempestus Scion Keyword and may be fielded as Dedicated Transports.\n- You may replace Company Command Squads with Scion Command Squads in any Command Section you include in your army.\n- You may replace Veteran Squads with Tempestus Scion Squads in any Command Section you include in your army.",
+   "text_markup": "Restrictions\n\n- All units in your army must have the <rb>Tempestus Scion</rb> Keyword or Auxiliary Troops special rule.\n- Your army must include at least 1 <bb>Storm Trooper Section</bb>.\n- Your army must include at least 1 <bb>Command Section</bb>.\n\nBenefit\n\n- Ignore the Auxiliary Troops special rule.\n- You may field <bb>Storm Trooper Sections</bb> as Troops choices.\n- <bb>Valkyrie Dropships</bb> gain the <rb>Tempestus Scion</rb> Keyword and may be fielded as Dedicated Transports.\n- You may replace <bb>Company Command Squads</bb> with <bb>Scion Command Squads</bb> in any <bb>Command Section</bb> you include in your army.\n- You may replace <bb>Veteran Squads</bb> with <bb>Tempestus Scion Squads</bb> in any <bb>Command Section</bb> you include in your army.",
    "restrictions": [
     {
      "id": "tempestus_drop_force_storm_trooper_section",
      "printed": "Your army must include at least 1 Storm Trooper Section.",
+     "printed_markup": "Your army must include at least 1 <bb>Storm Trooper Section</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -1819,6 +1869,7 @@
     {
      "id": "tempestus_drop_force_command_section",
      "printed": "Your army must include at least 1 Command Section.",
+     "printed_markup": "Your army must include at least 1 <bb>Command Section</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -1832,6 +1883,7 @@
     {
      "id": "tempestus_drop_force_keyword_or_auxiliary",
      "printed": "All units in your army must have the Tempestus Scion Keyword or Auxiliary Troops special rule.",
+     "printed_markup": "All units in your army must have the <rb>Tempestus Scion</rb> Keyword or Auxiliary Troops special rule.",
      "scope": "detachment",
      "every_unit": {
       "must": [
@@ -1879,6 +1931,7 @@
     {
      "id": "storm_trooper_section_troops",
      "printed": "You may field Storm Trooper Sections as Troops choices.",
+     "printed_markup": "You may field <bb>Storm Trooper Sections</bb> as Troops choices.",
      "role": {
       "conditions": [
        {
@@ -1892,6 +1945,7 @@
     {
      "id": "valkyrie_tempestus_scion_keyword",
      "printed": "Valkyrie Dropships gain the Tempestus Scion Keyword and may be fielded as Dedicated Transports.",
+     "printed_markup": "<bb>Valkyrie Dropships</bb> gain the <rb>Tempestus Scion</rb> Keyword and may be fielded as Dedicated Transports.",
      "keywords": {
       "conditions": [
        {
@@ -1906,6 +1960,7 @@
     {
      "id": "valkyrie_dedicated_transport",
      "printed": "Valkyrie Dropships gain the Tempestus Scion Keyword and may be fielded as Dedicated Transports.",
+     "printed_markup": "<bb>Valkyrie Dropships</bb> gain the <rb>Tempestus Scion</rb> Keyword and may be fielded as Dedicated Transports.",
      "role": {
       "conditions": [
        {
@@ -1919,6 +1974,7 @@
     {
      "id": "command_section_scion_command_squad",
      "printed": "You may replace Company Command Squads with Scion Command Squads in any Command Section you include in your army.",
+     "printed_markup": "You may replace <bb>Company Command Squads</bb> with <bb>Scion Command Squads</bb> in any <bb>Command Section</bb> you include in your army.",
      "section_substitution": {
       "section": "codex/imperial_guard/roster/command_section",
       "replace": "codex/imperial_guard/roster/company_command_squad",
@@ -1928,6 +1984,7 @@
     {
      "id": "command_section_tempestus_scion_squads",
      "printed": "You may replace Veteran Squads with Tempestus Scion Squads in any Command Section you include in your army.",
+     "printed_markup": "You may replace <bb>Veteran Squads</bb> with <bb>Tempestus Scion Squads</bb> in any <bb>Command Section</bb> you include in your army.",
      "section_substitution": {
       "section": "codex/imperial_guard/roster/command_section",
       "replace": "codex/imperial_guard/roster/veteran_squad",

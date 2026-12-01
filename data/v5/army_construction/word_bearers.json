@@ -1,5 +1,5 @@
 {
- "data_version": "4f3f96cbfa6d5068",
+ "data_version": "097b85bf2956b9e9",
  "format": 1,
  "faction": "word_bearers",
  "codex": {
@@ -390,6 +390,7 @@
     {
      "id": "mark_of_chaos",
      "printed": "Word Bearers units in your army must have a Mark of Chaos.",
+     "printed_markup": "<rb>Word Bearers</rb> units in your army must have a Mark of Chaos.",
      "scope": "detachment",
      "every_unit": {
       "must": [
@@ -468,10 +469,12 @@
     "allegiance": "codex/word_bearers/allegiances/allegiance_word_bearers"
    },
    "text": "Requirements\n\n- Your army must include at least 2 unit of Ashen Circle units.\n- Your army must include at least 1 Chaos Champion upgraded to a Dark Apostle.\n- Your army must include 1 unit with the Daemon special rule.\n\nBenefits\n\n- You may field Ashen Circle units as Troops choices.\n- Word Bearers Vehicle units in your army gain the Siege Attacker special rule.\n- Legionnaire Squads may purchase the Priest (1) special rule for 10pts. The unit only benefits from the Priest (x) special rule while the Aspiring Champion is alive.",
+   "text_markup": "Requirements\n\n- Your army must include at least 2 unit of <bb>Ashen Circle</bb> units.\n- Your army must include at least 1 <bb>Chaos Champion</bb> upgraded to a <bb>Dark Apostle</bb>.\n- Your army must include 1 unit with the Daemon special rule.\n\nBenefits\n\n- You may field <bb>Ashen Circle</bb> units as Troops choices.\n- <rb>Word Bearers</rb> <bb>Vehicle</bb> units in your army gain the Siege Attacker special rule.\n- <bb>Legionnaire Squad</bb>s may purchase the Priest (1) special rule for 10pts. The unit only benefits from the Priest (x) special rule while the Aspiring Champion is alive.",
    "restrictions": [
     {
      "id": "ashen_circle_units",
      "printed": "Your army must include at least 2 unit of Ashen Circle units.",
+     "printed_markup": "Your army must include at least 2 unit of <bb>Ashen Circle</bb> units.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -485,6 +488,7 @@
     {
      "id": "dark_apostle_chaos_champion",
      "printed": "Your army must include at least 1 Chaos Champion upgraded to a Dark Apostle.",
+     "printed_markup": "Your army must include at least 1 <bb>Chaos Champion</bb> upgraded to a <bb>Dark Apostle</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -534,6 +538,7 @@
     {
      "id": "ashen_circle_troops",
      "printed": "You may field Ashen Circle units as Troops choices.",
+     "printed_markup": "You may field <bb>Ashen Circle</bb> units as Troops choices.",
      "role": {
       "conditions": [
        {
@@ -547,6 +552,7 @@
     {
      "id": "vehicles_siege_attacker",
      "printed": "Word Bearers Vehicle units in your army gain the Siege Attacker special rule.",
+     "printed_markup": "<rb>Word Bearers</rb> <bb>Vehicle</bb> units in your army gain the Siege Attacker special rule.",
      "rules": {
       "conditions": [
        {
@@ -566,6 +572,7 @@
     {
      "id": "legionnaire_squad_priest",
      "printed": "Legionnaire Squads may purchase the Priest (1) special rule for 10pts. The unit only benefits from the Priest (x) special rule while the Aspiring Champion is alive.",
+     "printed_markup": "<bb>Legionnaire Squad</bb>s may purchase the Priest (1) special rule for 10pts. The unit only benefits from the Priest (x) special rule while the Aspiring Champion is alive.",
      "options": [
       {
        "book_options": "word_bearers",

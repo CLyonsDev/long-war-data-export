@@ -1,5 +1,5 @@
 {
- "data_version": "a904dc684008cdcc",
+ "data_version": "a3c6a52ab2abb574",
  "format": 1,
  "faction": "blood_angels",
  "codex": {
@@ -548,6 +548,7 @@
     {
      "id": "black_rage_per_1000",
      "printed": "A Blood Angels army must include at least 1 Death Company unit for every 1000pts.",
+     "printed_markup": "A <rb>Blood Angels</rb> army must include at least 1 <rb>Death Company</rb> unit for every 1000pts.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -565,6 +566,7 @@
     {
      "id": "no_chapter_master",
      "printed": "Blood Angels Space Marine Captains may not purchase the Chapter Master upgrade.",
+     "printed_markup": "<rb>Blood Angels</rb> <bb>Space Marine Captains</bb> may not purchase the Chapter Master upgrade.",
      "scope": "detachment",
      "forbidden_options": {
       "choices": [
@@ -580,6 +582,7 @@
     {
      "id": "red_thirst_rage",
      "printed": "Blood Angels Infantry, Bike, Cavalry and Walker type units gain the Rage special rule.",
+     "printed_markup": "<rb>Blood Angels</rb> <bb>Infantry</bb>, <bb>Bike</bb>, <bb>Cavalry</bb> and <bb>Walker</bb> type units gain the Rage special rule.",
      "rules": {
       "conditions": [
        {
@@ -614,6 +617,7 @@
     {
      "id": "the_black_rage",
      "printed": "When mustering your army, you must select 1 Blood Angels Infantry or Walker type unit that does not have the Veteran Keyword per 1,000pts to gain the Death Company special rule.",
+     "printed_markup": "When mustering your army, you must select 1 <rb>Blood Angels</rb> <bb>Infantry</bb> or <bb>Walker</bb> type unit that does not have the <rb>Veteran</rb> Keyword per 1,000pts to gain the Death Company special rule.",
      "options": [
       {
        "book_options": "blood_angels",
@@ -626,6 +630,11 @@
     "All Blood Angels units in your army must make a Leadership test at the start of each of Combat Phase if they are engaged with an enemy unit:",
     "If the Leadership test is passed, the Blood Angels unit automatically pass all Panic tests they would be required to make that phase.",
     "If the Blood Angels unit fails the Leadership test, the Blood Angels unit gains +1 to its Strength (S) characteristic until the end of the Phase."
+   ],
+   "game_time_markup": [
+    "All <rb>Blood Angels</rb> units in your army must make a Leadership test at the start of each of Combat Phase if they are engaged with an enemy unit:",
+    "If the Leadership test is passed, the <rb>Blood Angels</rb> unit automatically pass all Panic tests they would be required to make that phase.",
+    "If the <rb>Blood Angels</rb> unit fails the Leadership test, the <rb>Blood Angels</rb> unit gains +1 to its Strength (S) characteristic until the end of the Phase."
    ],
    "unencoded": []
   }
@@ -640,10 +649,12 @@
     "allegiance": "codex/blood_angels/allegiances/allegiance_blood_angels"
    },
    "text": "Restrictions\n\n- Your army must include at least 2 Aircraft type units.\n- Infantry, Bike or Cavalry type units that do not have the Fly or Infiltrate special rule must begin the game in Reserves or Embarked on a Transport.\n- Vehicle type units in your army must begin the game in Reserves.\n- Walker type units in your army that do not have the Infiltrate special rule must begin the game in Reserves or Embarked on a Transport.\n\nBenefits\n\n- You may field Stormtalon Gunships as Heavy Support choices.\n- You may field Stormraven Gunships as Dedicated Transports.\n- You may field Assault Marines as Troops choices.\n- All units in your army that do not have the Fly or Infiltrate special rule may be placed in reserves. They may arrive via the Outflank special rule but may only enter on the board within your deployment zone.",
+   "text_markup": "Restrictions\n\n- Your army must include at least 2 <bb>Aircraft</bb> type units.\n- <bb>Infantry</bb>, <bb>Bike</bb> or <bb>Cavalry</bb> type units that do not have the Fly or Infiltrate special rule must begin the game in Reserves or Embarked on a <rb>Transport</rb>.\n- <bb>Vehicle</bb> type units in your army must begin the game in Reserves.\n- <bb>Walker</bb> type units in your army that do not have the Infiltrate special rule must begin the game in Reserves or Embarked on a <rb>Transport</rb>.\n\nBenefits\n\n- You may field <bb>Stormtalon Gunships</bb> as Heavy Support choices.\n- You may field <bb>Stormraven Gunships</bb> as Dedicated Transports.\n- You may field <bb>Assault Marines</bb> as Troops choices.\n- All units in your army that do not have the Fly or Infiltrate special rule may be placed in reserves. They may arrive via the Outflank special rule but may only enter on the board within your deployment zone.",
    "restrictions": [
     {
      "id": "aircraft_min",
      "printed": "Your army must include at least 2 Aircraft type units.",
+     "printed_markup": "Your army must include at least 2 <bb>Aircraft</bb> type units.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -659,6 +670,7 @@
     {
      "id": "stormtalon_heavy_support",
      "printed": "You may field Stormtalon Gunships as Heavy Support choices.",
+     "printed_markup": "You may field <bb>Stormtalon Gunships</bb> as Heavy Support choices.",
      "role": {
       "conditions": [
        {
@@ -672,6 +684,7 @@
     {
      "id": "stormraven_transport",
      "printed": "You may field Stormraven Gunships as Dedicated Transports.",
+     "printed_markup": "You may field <bb>Stormraven Gunships</bb> as Dedicated Transports.",
      "role": {
       "conditions": [
        {
@@ -685,6 +698,7 @@
     {
      "id": "assault_marines_troops",
      "printed": "You may field Assault Marines as Troops choices.",
+     "printed_markup": "You may field <bb>Assault Marines</bb> as Troops choices.",
      "role": {
       "conditions": [
        {
@@ -702,6 +716,12 @@
     "Walker type units in your army that do not have the Infiltrate special rule must begin the game in Reserves or Embarked on a Transport.",
     "All units in your army that do not have the Fly or Infiltrate special rule may be placed in reserves. They may arrive via the Outflank special rule but may only enter on the board within your deployment zone."
    ],
+   "game_time_markup": [
+    "<bb>Infantry</bb>, <bb>Bike</bb> or <bb>Cavalry</bb> type units that do not have the Fly or Infiltrate special rule must begin the game in Reserves or Embarked on a <rb>Transport</rb>.",
+    "<bb>Vehicle</bb> type units in your army must begin the game in Reserves.",
+    "<bb>Walker</bb> type units in your army that do not have the Infiltrate special rule must begin the game in Reserves or Embarked on a <rb>Transport</rb>.",
+    "All units in your army that do not have the Fly or Infiltrate special rule may be placed in reserves. They may arrive via the Outflank special rule but may only enter on the board within your deployment zone."
+   ],
    "unencoded": []
   },
   {
@@ -713,10 +733,12 @@
     "allegiance": "codex/blood_angels/allegiances/allegiance_blood_angels"
    },
    "text": "Restrictions\n\n- All units in your army must have the Death Company Keyword unless they are the vehicle type.\n- You may not include a Space Marine Captain in your army.\n- Your Warlord must be a Space Marine Lieutenant upgraded to a Chaplain, or Lemartes.\n\nBenefits\n\n- Any Infantry or Walker type units in your army that do not have the Veteran Keyword may be upgraded to have the Death Company special rule for 0pts.\n- All Blood Angels units with the Character special rule gain the Death Company Keyword.\n- All units with the Death Company special rule and their attached units gain the Scout special rule.",
+   "text_markup": "Restrictions\n\n- All units in your army must have the <rb>Death Company</rb> Keyword unless they are the <bb>vehicle</bb> type.\n- You may not include a <bb>Space Marine Captain</bb> in your army.\n- Your Warlord must be a <bb>Space Marine Lieutenant</bb> upgraded to a <bb>Chaplain</bb>, or <bb>Lemartes</bb>.\n\nBenefits\n\n- Any <bb>Infantry</bb> or <bb>Walker</bb> type units in your army that do not have the <rb>Veteran</rb> Keyword may be upgraded to have the Death Company special rule for 0pts.\n- All <rb>Blood Angels</rb> units with the Character special rule gain the <rb>Death Company</rb> Keyword.\n- All units with the Death Company special rule and their attached units gain the Scout special rule.",
    "restrictions": [
     {
      "id": "death_company_keyword",
      "printed": "All units in your army must have the Death Company Keyword unless they are the vehicle type.",
+     "printed_markup": "All units in your army must have the <rb>Death Company</rb> Keyword unless they are the <bb>vehicle</bb> type.",
      "scope": "detachment",
      "every_unit": {
       "must": [
@@ -734,6 +756,7 @@
     {
      "id": "no_space_marine_captain",
      "printed": "You may not include a Space Marine Captain in your army.",
+     "printed_markup": "You may not include a <bb>Space Marine Captain</bb> in your army.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -747,6 +770,7 @@
     {
      "id": "warlord_chaplain_or_lemartes",
      "printed": "Your Warlord must be a Space Marine Lieutenant upgraded to a Chaplain, or Lemartes.",
+     "printed_markup": "Your Warlord must be a <bb>Space Marine Lieutenant</bb> upgraded to a <bb>Chaplain</bb>, or <bb>Lemartes</bb>.",
      "scope": "detachment",
      "warlord": {
       "conditions": [
@@ -771,6 +795,7 @@
     {
      "id": "death_company_free_upgrade",
      "printed": "Any Infantry or Walker type units in your army that do not have the Veteran Keyword may be upgraded to have the Death Company special rule for 0pts.",
+     "printed_markup": "Any <bb>Infantry</bb> or <bb>Walker</bb> type units in your army that do not have the <rb>Veteran</rb> Keyword may be upgraded to have the Death Company special rule for 0pts.",
      "options": [
       {
        "book_options": "blood_angels",
@@ -781,6 +806,7 @@
     {
      "id": "character_death_company_keyword",
      "printed": "All Blood Angels units with the Character special rule gain the Death Company Keyword.",
+     "printed_markup": "All <rb>Blood Angels</rb> units with the Character special rule gain the <rb>Death Company</rb> Keyword.",
      "keywords": {
       "conditions": [
        {

@@ -1,5 +1,5 @@
 {
- "data_version": "22d310856d995ae8",
+ "data_version": "e1910fa2c928b19b",
  "format": 1,
  "faction": "imperial_guard",
  "units": [
@@ -27459,6 +27459,42 @@
            "kind": "weapon",
            "id": "storm_bolter",
            "mount": "secondary"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "demolisher_cannon",
+     "label": "The Tank may exchange their Demolisher Cannon (P) for a Laser Destroyer (P)",
+     "printed": "The Tank may exchange their Demolisher Cannon (P) for a Laser Destroyer (P)",
+     "takers": {
+      "scope": "model"
+     },
+     "pick": {
+      "max": 1
+     },
+     "choices": [
+      {
+       "id": "laser_destroyer",
+       "name": "Laser Destroyer",
+       "points": 5,
+       "pricing": "flat",
+       "exchanges": [
+        {
+         "remove": [
+          {
+           "kind": "weapon",
+           "id": "demolisher_cannon"
+          }
+         ],
+         "add": [
+          {
+           "kind": "weapon",
+           "id": "laser_destroyer",
+           "mount": "primary"
           }
          ]
         }

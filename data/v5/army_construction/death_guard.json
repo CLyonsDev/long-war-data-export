@@ -1,5 +1,5 @@
 {
- "data_version": "5fba62036d62ce35",
+ "data_version": "8d03a1226cd2aafa",
  "format": 1,
  "faction": "death_guard",
  "codex": {
@@ -360,6 +360,7 @@
     {
      "id": "mark_of_nurgle",
      "printed": "All of your units must have the Mark of Nurgle or Nurgle Keyword.",
+     "printed_markup": "All of your units must have the Mark of Nurgle or <rb>Nurgle</rb> Keyword.",
      "scope": "detachment",
      "every_unit": {
       "must": [
@@ -385,6 +386,7 @@
     {
      "id": "nurgle_daemon_allies",
      "printed": "You may only include allied units from Codex Chaos Daemons that have the Nurgle Keyword.",
+     "printed_markup": "You may only include allied units from Codex Chaos Daemons that have the <rb>Nurgle</rb> Keyword.",
      "scope": "detachment",
      "allies": {
       "factions": [
@@ -402,6 +404,7 @@
     {
      "id": "chaos_lord_upgrade_bans",
      "printed": "Death Guard Chaos Lords may not purchase the Sorcerer Lord, Master of Possessions or Lord Discordant upgrades.",
+     "printed_markup": "<rb>Death Guard</rb> <bb>Chaos Lords</bb> may not purchase the Sorcerer Lord, Master of Possessions or Lord Discordant upgrades.",
      "scope": "detachment",
      "excluded_choices": {
       "conditions": [
@@ -428,6 +431,7 @@
     {
      "id": "chaos_champion_upgrade_bans",
      "printed": "Death Guard Chaos Champions may not purchase the Dark Apostle or Master of Executions upgrades.",
+     "printed_markup": "<rb>Death Guard</rb> <bb>Chaos Champions</bb> may not purchase the Dark Apostle or Master of Executions upgrades.",
      "scope": "detachment",
      "excluded_choices": {
       "conditions": [
@@ -520,10 +524,12 @@
     "allegiance": "codex/death_guard/allegiances/allegiance_death_guard"
    },
    "text": "Requirements\n\n- If your army contains Typhus, he must be your Warlord.\n- Your army must include at least 3 units of Pox Walkers.\n- Your army may not include Mortarion, Daemon Primarch of the Death Guard.\n\nBenefits\n\n- You may field Pox Walkers from Codex – Renegades & Heretics as Troops choices but they gain the Support Squad special rule.\n- You may field Plague Ogryns from Codex – Renegades & Heretics as Elites choices.\n- Pox Walker units in your army gain the Deep Strike special rule.",
+   "text_markup": "Requirements\n\n- If your army contains <bb>Typhus</bb>, he must be your Warlord.\n- Your army must include at least 3 units of <bb>Pox Walkers</bb>.\n- Your army may not include <bb>Mortarion, Daemon Primarch of the Death Guard</bb>.\n\nBenefits\n\n- You may field <bb>Pox Walkers</bb> from Codex – Renegades & Heretics as Troops choices but they gain the Support Squad special rule.\n- You may field <bb>Plague Ogryns</bb> from Codex – Renegades & Heretics as Elites choices.\n- <bb>Pox Walker</bb> units in your army gain the Deep Strike special rule.",
    "restrictions": [
     {
      "id": "typhus_warlord",
      "printed": "If your army contains Typhus, he must be your Warlord.",
+     "printed_markup": "If your army contains <bb>Typhus</bb>, he must be your Warlord.",
      "scope": "detachment",
      "warlord": {
       "conditions": [
@@ -537,6 +543,7 @@
     {
      "id": "pox_walkers",
      "printed": "Your army must include at least 3 units of Pox Walkers.",
+     "printed_markup": "Your army must include at least 3 units of <bb>Pox Walkers</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -550,6 +557,7 @@
     {
      "id": "no_mortarion",
      "printed": "Your army may not include Mortarion, Daemon Primarch of the Death Guard.",
+     "printed_markup": "Your army may not include <bb>Mortarion, Daemon Primarch of the Death Guard</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -565,6 +573,7 @@
     {
      "id": "pox_walkers_troops",
      "printed": "You may field Pox Walkers from Codex – Renegades & Heretics as Troops choices but they gain the Support Squad special rule.",
+     "printed_markup": "You may field <bb>Pox Walkers</bb> from Codex – Renegades & Heretics as Troops choices but they gain the Support Squad special rule.",
      "opens": [
       {
        "faction": "renegades_and_heretics",
@@ -578,6 +587,7 @@
     {
      "id": "pox_walkers_support_squad",
      "printed": "You may field Pox Walkers from Codex – Renegades & Heretics as Troops choices but they gain the Support Squad special rule.",
+     "printed_markup": "You may field <bb>Pox Walkers</bb> from Codex – Renegades & Heretics as Troops choices but they gain the Support Squad special rule.",
      "rules": {
       "conditions": [
        {
@@ -599,6 +609,7 @@
     {
      "id": "plague_ogryns_elites",
      "printed": "You may field Plague Ogryns from Codex – Renegades & Heretics as Elites choices.",
+     "printed_markup": "You may field <bb>Plague Ogryns</bb> from Codex – Renegades & Heretics as Elites choices.",
      "opens": [
       {
        "faction": "renegades_and_heretics",
@@ -612,6 +623,7 @@
     {
      "id": "pox_walkers_deep_strike",
      "printed": "Pox Walker units in your army gain the Deep Strike special rule.",
+     "printed_markup": "<bb>Pox Walker</bb> units in your army gain the Deep Strike special rule.",
      "rules": {
       "conditions": [
        {
@@ -640,10 +652,12 @@
     "allegiance": "codex/death_guard/allegiances/allegiance_death_guard"
    },
    "text": "Requirements\n\n- Your Army must include 1 unit of Deathshroud Terminators.\n- If Mortarion, Daemon Primarch of the Death Guard is in your army, he must be your Warlord.\n- Your army must include at least 2 Chaos Champions.\n\nBenefits\n\n- You may field Chaos Champions as Elites choices.\n- You may field Deathshroud Terminators as Troops choices.\n- All Spray weapons that Death Guard units in your army are equipped with gain +1 to their Strength characteristic.",
+   "text_markup": "Requirements\n\n- Your Army must include 1 unit of <bb>Deathshroud Terminators</bb>.\n- If <bb>Mortarion, Daemon Primarch of the Death Guard</bb> is in your army, he must be your Warlord.\n- Your army must include at least 2 <bb>Chaos Champions</bb>.\n\nBenefits\n\n- You may field <bb>Chaos Champions</bb> as Elites choices.\n- You may field <bb>Deathshroud Terminators</bb> as Troops choices.\n- All Spray weapons that <rb>Death Guard</rb> units in your army are equipped with gain +1 to their Strength characteristic.",
    "restrictions": [
     {
      "id": "deathshroud_unit",
      "printed": "Your Army must include 1 unit of Deathshroud Terminators.",
+     "printed_markup": "Your Army must include 1 unit of <bb>Deathshroud Terminators</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -657,6 +671,7 @@
     {
      "id": "mortarion_warlord",
      "printed": "If Mortarion, Daemon Primarch of the Death Guard is in your army, he must be your Warlord.",
+     "printed_markup": "If <bb>Mortarion, Daemon Primarch of the Death Guard</bb> is in your army, he must be your Warlord.",
      "scope": "detachment",
      "warlord": {
       "conditions": [
@@ -670,6 +685,7 @@
     {
      "id": "chaos_champion_units",
      "printed": "Your army must include at least 2 Chaos Champions.",
+     "printed_markup": "Your army must include at least 2 <bb>Chaos Champions</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -685,6 +701,7 @@
     {
      "id": "chaos_champions_elites",
      "printed": "You may field Chaos Champions as Elites choices.",
+     "printed_markup": "You may field <bb>Chaos Champions</bb> as Elites choices.",
      "role": {
       "conditions": [
        {
@@ -698,6 +715,7 @@
     {
      "id": "deathshroud_troops",
      "printed": "You may field Deathshroud Terminators as Troops choices.",
+     "printed_markup": "You may field <bb>Deathshroud Terminators</bb> as Troops choices.",
      "role": {
       "conditions": [
        {
@@ -711,6 +729,7 @@
     {
      "id": "spray_weapons_strength",
      "printed": "All Spray weapons that Death Guard units in your army are equipped with gain +1 to their Strength characteristic.",
+     "printed_markup": "All Spray weapons that <rb>Death Guard</rb> units in your army are equipped with gain +1 to their Strength characteristic.",
      "weapon_stat_mods": {
       "conditions": [
        {
@@ -745,6 +764,7 @@
     "allegiance": "codex/death_guard/allegiances/allegiance_death_guard"
    },
    "text": "Requirements\n\n- Your army must include at least 1 unit with the Daemon special rule.\n- Your army must include at least 1 Daemon Prince or Great Unclean One unit.\n\nBenefits\n\n- You may field units with the Nurgle Keyword from Codex – Chaos Daemons as part of your Primary Detachment.\n- You may field units with the Nurgle Keyword from Codex – Renegades & Heretics as part of your Primary Detachment.",
+   "text_markup": "Requirements\n\n- Your army must include at least 1 unit with the Daemon special rule.\n- Your army must include at least 1 <rb>Daemon Prince</rb> or <bb>Great Unclean One</bb> unit.\n\nBenefits\n\n- You may field units with the <rb>Nurgle</rb> Keyword from Codex – Chaos Daemons as part of your Primary Detachment.\n- You may field units with the <rb>Nurgle</rb> Keyword from Codex – Renegades & Heretics as part of your Primary Detachment.",
    "restrictions": [
     {
      "id": "daemon_unit",
@@ -777,13 +797,14 @@
     {
      "id": "daemon_prince_or_great_unclean_one",
      "printed": "Your army must include at least 1 Daemon Prince or Great Unclean One unit.",
+     "printed_markup": "Your army must include at least 1 <rb>Daemon Prince</rb> or <bb>Great Unclean One</bb> unit.",
      "scope": "detachment",
      "units": {
       "conditions": [
        {
         "any_of": [
          {
-          "datasheet": "codex/chaos_space_marines/roster/daemon_prince"
+          "keyword": "Daemon Prince"
          },
          {
           "datasheet": "codex/chaos_daemons/roster/great_unclean_one"
@@ -799,6 +820,7 @@
     {
      "id": "nurgle_daemons_primary",
      "printed": "You may field units with the Nurgle Keyword from Codex – Chaos Daemons as part of your Primary Detachment.",
+     "printed_markup": "You may field units with the <rb>Nurgle</rb> Keyword from Codex – Chaos Daemons as part of your Primary Detachment.",
      "opens": [
       {
        "faction": "chaos_daemons",
@@ -813,6 +835,7 @@
     {
      "id": "nurgle_renegades_primary",
      "printed": "You may field units with the Nurgle Keyword from Codex – Renegades & Heretics as part of your Primary Detachment.",
+     "printed_markup": "You may field units with the <rb>Nurgle</rb> Keyword from Codex – Renegades & Heretics as part of your Primary Detachment.",
      "opens": [
       {
        "faction": "renegades_and_heretics",
@@ -837,10 +860,12 @@
     "allegiance": "codex/death_guard/allegiances/allegiance_death_guard"
    },
    "text": "Requirements\n\n- Your army must include at least 2 Blightlord Terminator units.\n- Your army must include a Chaos Lord equipped with Terminator Armour.\n- Your army may not contain more Vehicles, Bikes or Monsters than Infantry type units.\n\nBenefits\n\n- You may field Blightlords Terminator units as Troops choices.\n- You may field Foetid Bloat Drones as Elites choices instead of Fast Attack choices.\n- During the first Battle Round, all friendly Death Guard units gain the benefit of Heavy Cover.",
+   "text_markup": "Requirements\n\n- Your army must include at least 2 <bb>Blightlord Terminator</bb> units.\n- Your army must include a <rb>Chaos Lord</rb> equipped with Terminator Armour.\n- Your army may not contain more <bb>Vehicles</bb>, <bb>Bikes</bb> or <bb>Monsters</bb> than <bb>Infantry</bb> type units.\n\nBenefits\n\n- You may field <bb>Blightlords Terminator</bb> units as Troops choices.\n- You may field <bb>Foetid Bloat Drones</bb> as Elites choices instead of Fast Attack choices.\n- During the first Battle Round, all friendly Death Guard units gain the benefit of Heavy Cover.",
    "restrictions": [
     {
      "id": "blightlord_units",
      "printed": "Your army must include at least 2 Blightlord Terminator units.",
+     "printed_markup": "Your army must include at least 2 <bb>Blightlord Terminator</bb> units.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -854,11 +879,12 @@
     {
      "id": "chaos_lord_terminator_armour",
      "printed": "Your army must include a Chaos Lord equipped with Terminator Armour.",
+     "printed_markup": "Your army must include a <rb>Chaos Lord</rb> equipped with Terminator Armour.",
      "scope": "detachment",
      "units": {
       "conditions": [
        {
-        "datasheet": "codex/chaos_space_marines/roster/chaos_lord"
+        "keyword": "Chaos Lord"
        },
        {
         "holds": [
@@ -886,6 +912,7 @@
     {
      "id": "infantry_at_least_vehicles_bikes_monsters",
      "printed": "Your army may not contain more Vehicles, Bikes or Monsters than Infantry type units.",
+     "printed_markup": "Your army may not contain more <bb>Vehicles</bb>, <bb>Bikes</bb> or <bb>Monsters</bb> than <bb>Infantry</bb> type units.",
      "scope": "detachment",
      "compare": {
       "more": [
@@ -919,6 +946,7 @@
     {
      "id": "blightlords_troops",
      "printed": "You may field Blightlords Terminator units as Troops choices.",
+     "printed_markup": "You may field <bb>Blightlords Terminator</bb> units as Troops choices.",
      "role": {
       "conditions": [
        {
@@ -932,6 +960,7 @@
     {
      "id": "foetid_bloat_drones_elites",
      "printed": "You may field Foetid Bloat Drones as Elites choices instead of Fast Attack choices.",
+     "printed_markup": "You may field <bb>Foetid Bloat Drones</bb> as Elites choices instead of Fast Attack choices.",
      "role": {
       "conditions": [
        {

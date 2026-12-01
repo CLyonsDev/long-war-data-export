@@ -1,5 +1,5 @@
 {
- "data_version": "65184c16beb46123",
+ "data_version": "532d9e8e719595e2",
  "format": 1,
  "faction": "tau_empire",
  "codex": {
@@ -397,10 +397,12 @@
     "codex": "tau_empire"
    },
    "text": "Restrictions\n\n- Your army must include at least 2 Hammerhead Gunship units.\n- Your army must include at least 1 Skyray Gunship unit.\n- Your army must include more Vehicle units than Infantry or Battlesuit units.\n\nBenefits\n\n- You may field Hammerhead Gunships as Elite choices instead of Heavy Support.\n- You may field Piranhas as Troops choices instead of Fast Attack choices.\n- You may select a single Hammerhead Gunship in your army to be your Warlord. That unit may take a Warlord trait. It gains the Character special rule and +1 to its Ballistic Skill (BS), Attacks (A) and Leadership (LD) characteristics. If you do so, you do not require a HQ slot for your army.",
+   "text_markup": "Restrictions\n\n- Your army must include at least 2 <bb>Hammerhead Gunship</bb> units.\n- Your army must include at least 1 <bb>Skyray Gunship</bb> unit.\n- Your army must include more <bb>Vehicle</bb> units than <bb>Infantry</bb> or <bb>Battlesuit</bb> units.\n\nBenefits\n\n- You may field <bb>Hammerhead Gunships</bb> as Elite choices instead of Heavy Support.\n- You may field <bb>Piranhas</bb> as Troops choices instead of Fast Attack choices.\n- You may select a single <bb>Hammerhead Gunship</bb> in your army to be your Warlord. That unit may take a Warlord trait. It gains the Character special rule and +1 to its Ballistic Skill (BS), Attacks (A) and Leadership (LD) characteristics. If you do so, you do not require a HQ slot for your army.",
    "restrictions": [
     {
      "id": "hammerhead_gunships",
      "printed": "Your army must include at least 2 Hammerhead Gunship units.",
+     "printed_markup": "Your army must include at least 2 <bb>Hammerhead Gunship</bb> units.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -414,6 +416,7 @@
     {
      "id": "skyray_gunship",
      "printed": "Your army must include at least 1 Skyray Gunship unit.",
+     "printed_markup": "Your army must include at least 1 <bb>Skyray Gunship</bb> unit.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -427,6 +430,7 @@
     {
      "id": "more_vehicles_than_infantry_or_battlesuit",
      "printed": "Your army must include more Vehicle units than Infantry or Battlesuit units.",
+     "printed_markup": "Your army must include more <bb>Vehicle</bb> units than <bb>Infantry</bb> or <bb>Battlesuit</bb> units.",
      "scope": "detachment",
      "compare": {
       "more": [
@@ -454,6 +458,7 @@
     {
      "id": "hammerhead_elites",
      "printed": "You may field Hammerhead Gunships as Elite choices instead of Heavy Support.",
+     "printed_markup": "You may field <bb>Hammerhead Gunships</bb> as Elite choices instead of Heavy Support.",
      "role": {
       "conditions": [
        {
@@ -467,6 +472,7 @@
     {
      "id": "piranhas_troops",
      "printed": "You may field Piranhas as Troops choices instead of Fast Attack choices.",
+     "printed_markup": "You may field <bb>Piranhas</bb> as Troops choices instead of Fast Attack choices.",
      "role": {
       "conditions": [
        {
@@ -480,6 +486,7 @@
     {
      "id": "hammerhead_warlord",
      "printed": "You may select a single Hammerhead Gunship in your army to be your Warlord. That unit may take a Warlord trait. It gains the Character special rule and +1 to its Ballistic Skill (BS), Attacks (A) and Leadership (LD) characteristics. If you do so, you do not require a HQ slot for your army.",
+     "printed_markup": "You may select a single <bb>Hammerhead Gunship</bb> in your army to be your Warlord. That unit may take a Warlord trait. It gains the Character special rule and +1 to its Ballistic Skill (BS), Attacks (A) and Leadership (LD) characteristics. If you do so, you do not require a HQ slot for your army.",
      "options": [
       {
        "book_options": "tau_empire",
@@ -500,6 +507,7 @@
     "codex": "tau_empire"
    },
    "text": "Restrictions\n\n- You may not include the following units in your Army:\n    - Ethereal.\n    - Aun'va.\n    - Aun'shi.\n    - XV95 Ghostkeel Suit.\n    - XV107 R'varna suit.\n    - XV109 Y'vahra suit\n    - KV128 Storm surge.\n    - KX139 Ta'unar Supremacy Armour.\n    - XV9 Hazard Suit.\n- Your army must include 2 units of XV8 Crisis Suit Teams.\n\nBenefits\n\n- You may field up to 2 units of XV8 Crisis Suit Teams as Troops choices instead of Elites Choices.\n- You gain access to Commander Farsight (see below).\n- Crisis Suit Commanders remove the Limited: 1 per detachment special rule from their profile.",
+   "text_markup": "Restrictions\n\n- You may not include the following units in your Army:\n    - <bb>Ethereal</bb>.\n    - <bb>Aun'va</bb>.\n    - <bb>Aun'shi</bb>.\n    - <bb>XV95 Ghostkeel Suit</bb>.\n    - <bb>XV107 R'varna suit</bb>.\n    - <bb>XV109 Y'vahra suit</bb>\n    - <bb>KV128 Storm surge</bb>.\n    - <bb>KX139 Ta'unar Supremacy Armour</bb>.\n    - <bb>XV9 Hazard Suit</bb>.\n- Your army must include 2 units of <bb>XV8 Crisis Suit Teams</bb>.\n\nBenefits\n\n- You may field up to 2 units of <bb>XV8 Crisis Suit Teams</bb> as Troops choices instead of Elites Choices.\n- You gain access to <bb>Commander Farsight</bb> (see below).\n- <bb>Crisis Suit Commanders</bb> remove the Limited: 1 per detachment special rule from their profile.",
    "restrictions": [
     {
      "id": "forbidden_units",
@@ -546,6 +554,7 @@
     {
      "id": "crisis_suit_teams",
      "printed": "Your army must include 2 units of XV8 Crisis Suit Teams.",
+     "printed_markup": "Your army must include 2 units of <bb>XV8 Crisis Suit Teams</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -561,6 +570,7 @@
     {
      "id": "crisis_suit_teams_troops",
      "printed": "You may field up to 2 units of XV8 Crisis Suit Teams as Troops choices instead of Elites Choices.",
+     "printed_markup": "You may field up to 2 units of <bb>XV8 Crisis Suit Teams</bb> as Troops choices instead of Elites Choices.",
      "role": {
       "conditions": [
        {
@@ -575,6 +585,7 @@
     {
      "id": "commander_farsight_unit",
      "printed": "You gain access to Commander Farsight (see below).",
+     "printed_markup": "You gain access to <bb>Commander Farsight</bb> (see below).",
      "unlocks": [
       "codex/tau_empire/roster/commander_farsight"
      ]
@@ -582,6 +593,7 @@
     {
      "id": "crisis_suit_commanders_no_limit",
      "printed": "Crisis Suit Commanders remove the Limited: 1 per detachment special rule from their profile.",
+     "printed_markup": "<bb>Crisis Suit Commanders</bb> remove the Limited: 1 per detachment special rule from their profile.",
      "limit": {
       "conditions": [
        {
@@ -604,10 +616,12 @@
     "codex": "tau_empire"
    },
    "text": "Restrictions\n\n- Your army must include at least 1 unit of Fire Warrior Team, 1 Crisis Suit Team, and 1 Pathfinder team.\n- For every 3 Fire Warrior Teams in your army, you must include at least 1 Cadre Fireblade unit.\n- You can only include 1 Auxiliary unit for every 3 other units in your army.\n\nBenefits\n\n- You may field 1 Crisis Suit Team without taking up a Force Organization Slot.\n- Night Fighting is always in effect even if your Battle Pack does not contain the Night Fighting special rule. You may select whether Dawn or Dusk is active. If both players would force night fighting. Roll off to determine which Night Fighting is active.\n- Pathfinder team units in your army gain the Hit & Run special rule.",
+   "text_markup": "Restrictions\n\n- Your army must include at least 1 unit of <bb>Fire Warrior Team</bb>, 1 <bb>Crisis Suit Team</bb>, and 1 <bb>Pathfinder team</bb>.\n- For every 3 <bb>Fire Warrior Teams</bb> in your army, you must include at least 1 <bb>Cadre Fireblade</bb> unit.\n- You can only include 1 <rb>Auxiliary</rb> unit for every 3 other units in your army.\n\nBenefits\n\n- You may field 1 <bb>Crisis Suit Team</bb> without taking up a Force Organization Slot.\n- Night Fighting is always in effect even if your Battle Pack does not contain the Night Fighting special rule. You may select whether Dawn or Dusk is active. If both players would force night fighting. Roll off to determine which Night Fighting is active.\n- <bb>Pathfinder team</bb> units in your army gain the Hit & Run special rule.",
    "restrictions": [
     {
      "id": "fire_warrior_team_required",
      "printed": "Your army must include at least 1 unit of Fire Warrior Team, 1 Crisis Suit Team, and 1 Pathfinder team.",
+     "printed_markup": "Your army must include at least 1 unit of <bb>Fire Warrior Team</bb>, 1 <bb>Crisis Suit Team</bb>, and 1 <bb>Pathfinder team</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -621,6 +635,7 @@
     {
      "id": "crisis_suit_team_required",
      "printed": "Your army must include at least 1 unit of Fire Warrior Team, 1 Crisis Suit Team, and 1 Pathfinder team.",
+     "printed_markup": "Your army must include at least 1 unit of <bb>Fire Warrior Team</bb>, 1 <bb>Crisis Suit Team</bb>, and 1 <bb>Pathfinder team</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -634,6 +649,7 @@
     {
      "id": "pathfinder_team_required",
      "printed": "Your army must include at least 1 unit of Fire Warrior Team, 1 Crisis Suit Team, and 1 Pathfinder team.",
+     "printed_markup": "Your army must include at least 1 unit of <bb>Fire Warrior Team</bb>, 1 <bb>Crisis Suit Team</bb>, and 1 <bb>Pathfinder team</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -647,6 +663,7 @@
     {
      "id": "cadre_fireblade_ratio",
      "printed": "For every 3 Fire Warrior Teams in your army, you must include at least 1 Cadre Fireblade unit.",
+     "printed_markup": "For every 3 <bb>Fire Warrior Teams</bb> in your army, you must include at least 1 <bb>Cadre Fireblade</bb> unit.",
      "scope": "detachment",
      "ratio": {
       "limited": [
@@ -667,6 +684,7 @@
     {
      "id": "auxiliary_ratio",
      "printed": "You can only include 1 Auxiliary unit for every 3 other units in your army.",
+     "printed_markup": "You can only include 1 <rb>Auxiliary</rb> unit for every 3 other units in your army.",
      "scope": "detachment",
      "ratio": {
       "limited": [
@@ -690,6 +708,7 @@
     {
      "id": "crisis_suit_team_unslotted",
      "printed": "You may field 1 Crisis Suit Team without taking up a Force Organization Slot.",
+     "printed_markup": "You may field 1 <bb>Crisis Suit Team</bb> without taking up a Force Organization Slot.",
      "unslotted": {
       "conditions": [
        {
@@ -702,6 +721,7 @@
     {
      "id": "pathfinder_hit_and_run",
      "printed": "Pathfinder team units in your army gain the Hit & Run special rule.",
+     "printed_markup": "<bb>Pathfinder team</bb> units in your army gain the Hit & Run special rule.",
      "rules": {
       "conditions": [
        {
@@ -732,10 +752,12 @@
     "codex": "tau_empire"
    },
    "text": "Restrictions\n\n- Your army can only include units with the Kroot keyword.\n- Your army must include 3 units of Kroot Carnivores.\n\nBenefits\n\n- All units with the Kroot keyword ignore the Expendable and Support Squad special rule.\n- Night Fighting is always in effect even if your Battle Pack does not contain the Night Fighting special rule. You may select whether Dawn or Dusk is active. If both players would force night fighting. Roll off to determine which Night Fighting is active.\n- You gain access to the Kroot Warlord traits below.\n- You gain access to the following units:\n    - Kroot Skin Cutters.\n    - Kroot Cold Bloods.\n    - Kroot Knarloc Riders.\n    - Kroot Greater Knarloc Riders.\n\nWarlord Traits\n\n- Flesh Hunger\n- Master of the Hunt\n- Strange Blessings",
+   "text_markup": "Restrictions\n\n- Your army can only include units with the <rb>Kroot</rb> keyword.\n- Your army must include 3 units of <bb>Kroot Carnivores</bb>.\n\nBenefits\n\n- All units with the <rb>Kroot</rb> keyword ignore the Expendable and Support Squad special rule.\n- Night Fighting is always in effect even if your Battle Pack does not contain the Night Fighting special rule. You may select whether Dawn or Dusk is active. If both players would force night fighting. Roll off to determine which Night Fighting is active.\n- You gain access to the Kroot Warlord traits below.\n- You gain access to the following units:\n    - <bb>Kroot Skin Cutters</bb>.\n    - <bb>Kroot Cold Bloods</bb>.\n    - <bb>Kroot Knarloc Riders</bb>.\n    - <bb>Kroot Greater Knarloc Riders</bb>.\n\nWarlord Traits\n\n- Flesh Hunger\n- Master of the Hunt\n- Strange Blessings",
    "restrictions": [
     {
      "id": "only_kroot",
      "printed": "Your army can only include units with the Kroot keyword.",
+     "printed_markup": "Your army can only include units with the <rb>Kroot</rb> keyword.",
      "scope": "detachment",
      "every_unit": {
       "must": [
@@ -748,6 +770,7 @@
     {
      "id": "kroot_carnivores",
      "printed": "Your army must include 3 units of Kroot Carnivores.",
+     "printed_markup": "Your army must include 3 units of <bb>Kroot Carnivores</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -763,6 +786,7 @@
     {
      "id": "kroot_suppress_rules",
      "printed": "All units with the Kroot keyword ignore the Expendable and Support Squad special rule.",
+     "printed_markup": "All units with the <rb>Kroot</rb> keyword ignore the Expendable and Support Squad special rule.",
      "suppress_rules": {
       "conditions": [
        {
@@ -818,6 +842,7 @@
     "codex": "tau_empire"
    },
    "text": "Restrictions\n\n- You cannot include the following units in your army.\n    - Ethereal.\n    - Aun'va.\n    - Aun'shi.\n    - XV104 Riptide suit.\n    - XV107 R'varna suit.\n    - XV109 Y'vahra suit\n    - XV88 Broadside suit.\n    - Skyray Gunship.\n    - Hammerhead Gunship.\n    - KV128 Storm surge.\n- Your army cannot include any Fortifications.\n- Your army must include at least 2 units of XV25/XV15 Stealth Suit Teams.\n\nBenefits\n\n- XV25/15 Stealth Suit teams may be fielded as Troops Choices.\n- DX-6 Remora Stealth Drone may be fielded as Fast Attack choices.\n- XV95 Ghostkeel Stealth Suits become Limited: 3 per detachment instead of Limited: 1 per Detachment.",
+   "text_markup": "Restrictions\n\n- You cannot include the following units in your army.\n    - <bb>Ethereal</bb>.\n    - <bb>Aun'va</bb>.\n    - <bb>Aun'shi</bb>.\n    - <bb>XV104 Riptide suit</bb>.\n    - <bb>XV107 R'varna suit</bb>.\n    - <bb>XV109 Y'vahra suit</bb>\n    - <bb>XV88 Broadside suit</bb>.\n    - <bb>Skyray Gunship</bb>.\n    - <bb>Hammerhead Gunship</bb>.\n    - <bb>KV128 Storm surge</bb>.\n- Your army cannot include any <bb>Fortifications</bb>.\n- Your army must include at least 2 units of <bb>XV25/XV15 Stealth Suit Teams</bb>.\n\nBenefits\n\n- <bb>XV25/15 Stealth Suit teams</bb> may be fielded as Troops Choices.\n- <bb>DX-6 Remora Stealth Drone</bb> may be fielded as Fast Attack choices.\n- <bb>XV95 Ghostkeel Stealth Suits</bb> become Limited: 3 per detachment instead of Limited: 1 per Detachment.",
    "restrictions": [
     {
      "id": "forbidden_units",
@@ -866,6 +891,7 @@
     {
      "id": "no_fortifications",
      "printed": "Your army cannot include any Fortifications.",
+     "printed_markup": "Your army cannot include any <bb>Fortifications</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -879,6 +905,7 @@
     {
      "id": "stealth_suit_teams",
      "printed": "Your army must include at least 2 units of XV25/XV15 Stealth Suit Teams.",
+     "printed_markup": "Your army must include at least 2 units of <bb>XV25/XV15 Stealth Suit Teams</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -894,6 +921,7 @@
     {
      "id": "stealth_suit_teams_troops",
      "printed": "XV25/15 Stealth Suit teams may be fielded as Troops Choices.",
+     "printed_markup": "<bb>XV25/15 Stealth Suit teams</bb> may be fielded as Troops Choices.",
      "role": {
       "conditions": [
        {
@@ -907,6 +935,7 @@
     {
      "id": "remora_fast_attack",
      "printed": "DX-6 Remora Stealth Drone may be fielded as Fast Attack choices.",
+     "printed_markup": "<bb>DX-6 Remora Stealth Drone</bb> may be fielded as Fast Attack choices.",
      "role": {
       "conditions": [
        {
@@ -920,6 +949,7 @@
     {
      "id": "ghostkeel_limit",
      "printed": "XV95 Ghostkeel Stealth Suits become Limited: 3 per detachment instead of Limited: 1 per Detachment.",
+     "printed_markup": "<bb>XV95 Ghostkeel Stealth Suits</bb> become Limited: 3 per detachment instead of Limited: 1 per Detachment.",
      "limit": {
       "conditions": [
        {
@@ -943,10 +973,12 @@
     "codex": "tau_empire"
    },
    "text": "Restrictions\n\n- Every unit in your army must have the Vespid keyword.\n- Your army must include 3 Vespid Stingwing units.\n\nBenefits\n\n- All units with the Vespid keyword ignore the Expendable and Support Squad special rule.\n- You may field Vespid Stingwings as Troops choices.\n- You gain access to the Vespid Warlord Traits below.\n- You can access the following units:\n    - Vespid Swarmguard.\n    - Vespid Shade Strain.\n\nWarlord Traits\n\n- Blood Wing\n- Communion Vector\n- Swarm Caller",
+   "text_markup": "Restrictions\n\n- Every unit in your army must have the <rb>Vespid</rb> keyword.\n- Your army must include 3 <bb>Vespid Stingwing</bb> units.\n\nBenefits\n\n- All units with the <rb>Vespid</rb> keyword ignore the Expendable and Support Squad special rule.\n- You may field <bb>Vespid Stingwings</bb> as Troops choices.\n- You gain access to the Vespid Warlord Traits below.\n- You can access the following units:\n    - <bb>Vespid Swarmguard</bb>.\n    - <bb>Vespid Shade Strain</bb>.\n\nWarlord Traits\n\n- Blood Wing\n- Communion Vector\n- Swarm Caller",
    "restrictions": [
     {
      "id": "only_vespid",
      "printed": "Every unit in your army must have the Vespid keyword.",
+     "printed_markup": "Every unit in your army must have the <rb>Vespid</rb> keyword.",
      "scope": "detachment",
      "every_unit": {
       "must": [
@@ -959,6 +991,7 @@
     {
      "id": "vespid_stingwings",
      "printed": "Your army must include 3 Vespid Stingwing units.",
+     "printed_markup": "Your army must include 3 <bb>Vespid Stingwing</bb> units.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -974,6 +1007,7 @@
     {
      "id": "vespid_suppress_rules",
      "printed": "All units with the Vespid keyword ignore the Expendable and Support Squad special rule.",
+     "printed_markup": "All units with the <rb>Vespid</rb> keyword ignore the Expendable and Support Squad special rule.",
      "suppress_rules": {
       "conditions": [
        {
@@ -997,6 +1031,7 @@
     {
      "id": "vespid_stingwings_troops",
      "printed": "You may field Vespid Stingwings as Troops choices.",
+     "printed_markup": "You may field <bb>Vespid Stingwings</bb> as Troops choices.",
      "role": {
       "conditions": [
        {

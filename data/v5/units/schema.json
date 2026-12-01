@@ -146,12 +146,26 @@
      },
      "description": "Printed sentences that the fields do not encode."
     },
+    "unencoded_markup": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "description": "Each sentence of unencoded, at the same position, with the colour tags of the page: <rb>...</rb> marks a red keyword and <bb>...</bb> a blue unit name. A sentence with no mark is as in unencoded. Without the tags each item is equal to the item of unencoded, character for character. No tag contains another tag, and no tag continues past a line break. Absent if the page marks no word of the sentences."
+    },
     "game_time": {
      "type": "array",
      "items": {
       "type": "string"
      },
      "description": "Sentences of the page that act only during the game. Text to show; no list check."
+    },
+    "game_time_markup": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "description": "Each sentence of game_time, at the same position, with the colour tags of the page: <rb>...</rb> marks a red keyword and <bb>...</bb> a blue unit name. A sentence with no mark is as in game_time. Without the tags each item is equal to the item of game_time, character for character. No tag contains another tag, and no tag continues past a line break. Absent if the page marks no word of the sentences."
     },
     "printed": {
      "type": "object",
@@ -744,6 +758,10 @@
     "printed": {
      "type": "string",
      "description": "The book's sentence, with its subject, without its price. The points of each choice give the price."
+    },
+    "printed_markup": {
+     "type": "string",
+     "description": "printed with the colour tags of the page: <rb>...</rb> marks a red keyword and <bb>...</bb> a blue unit name. Without these tags it is equal to printed, character for character. No tag contains another tag, and no tag continues past a line break. Absent if the page marks no word of the sentence."
     },
     "takers": {
      "$ref": "#/$defs/takers"

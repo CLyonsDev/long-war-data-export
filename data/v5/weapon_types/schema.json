@@ -82,6 +82,10 @@
      "type": "string",
      "description": "The text of the type as plain text, in the form of special_rules/schema.json. Not present for a type that the book does not define."
     },
+    "text_markup": {
+     "type": "string",
+     "description": "The rules text with the colour tags of the page: <rb>...</rb> marks a red keyword and <bb>...</bb> a blue unit name. Without these tags it is equal to text, character for character. No tag contains another tag, and no tag continues past a line break. Absent if the page marks no word of the text."
+    },
     "note": {
      "type": "string",
      "description": "Present for a type that the book does not define. It says why the type has no text."

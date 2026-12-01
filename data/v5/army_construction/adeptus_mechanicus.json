@@ -1,5 +1,5 @@
 {
- "data_version": "b0dc4440d6799b21",
+ "data_version": "278b0795a8f00cab",
  "format": 1,
  "faction": "adeptus_mechanicus",
  "codex": {
@@ -310,6 +310,7 @@
     {
      "id": "mars_orthodox_priesthood",
      "printed": "Your army must include at least 1 Tech-Priest Dominus.",
+     "printed_markup": "Your army must include at least 1 <bb>Tech-Priest Dominus</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -325,6 +326,7 @@
     {
      "id": "mars_cult_of_the_machine_god",
      "printed": "All Mars units in your army gain the Zealot special rule.",
+     "printed_markup": "All <rb>Mars</rb> units in your army gain the Zealot special rule.",
      "rules": {
       "conditions": [
        {
@@ -367,6 +369,7 @@
     {
      "id": "ryza_beset_on_all_sides",
      "printed": "Your army must include at least 1 Combat Servitor or Kataphron Battle Servitor unit per 1,000pts.",
+     "printed_markup": "Your army must include at least 1 <bb>Combat Servitor</bb> or <bb>Kataphron Battle Servitor</bb> unit per 1,000pts.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -393,6 +396,9 @@
    "game_time": [
     "Ryza units may re-roll Armour saves taken against wounds caused as a result of the Gets Hot! special rule."
    ],
+   "game_time_markup": [
+    "<rb>Ryza</rb> units may re-roll Armour saves taken against wounds caused as a result of the Gets Hot! special rule."
+   ],
    "unencoded": []
   },
   {
@@ -418,6 +424,7 @@
     {
      "id": "lucius_jealous_secrets",
      "printed": "You may not include any allies or Allied detachment if your army is Lucius.",
+     "printed_markup": "You may not include any allies or Allied detachment if your army is <rb>Lucius</rb>.",
      "scope": "detachment",
      "no_allied_detachment": true
     }
@@ -426,6 +433,7 @@
     {
      "id": "lucius_pattern_solar_armour",
      "printed": "Lucius units in your army gain a 6+ Invulnerable save. If they already have an Invulnerable save, this is increased by 1 to a max of 4+.",
+     "printed_markup": "<rb>Lucius</rb> units in your army gain a 6+ Invulnerable save. If they already have an Invulnerable save, this is increased by 1 to a max of 4+.",
      "invulnerable_save_improve": {
       "conditions": [
        {
@@ -464,6 +472,7 @@
     {
      "id": "agripinaa_servitor_reserves",
      "printed": "Your army must include at least 2 units of Kataphron Battle Servitors.",
+     "printed_markup": "Your army must include at least 2 units of <bb>Kataphron Battle Servitors</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -479,6 +488,7 @@
     {
      "id": "agripinaa_pattern_auto_weapons",
      "printed": "Agripinaa units equipped with Auto Weapons gain +6\" to their range. For the purposes of this special rule, an Auto Weapon is any weapon listed under the 'Auto' category.",
+     "printed_markup": "<rb>Agripinaa</rb> units equipped with Auto Weapons gain +6\" to their range. For the purposes of this special rule, an Auto Weapon is any weapon listed under the 'Auto' category.",
      "weapon_stat_mods": {
       "conditions": [
        {
@@ -524,6 +534,7 @@
     {
      "id": "graia_pattern_cerebral_implants",
      "printed": "Graia Skitarii units gain the Binaric Domination special rule.",
+     "printed_markup": "<rb>Graia Skitarii</rb> units gain the Binaric Domination special rule.",
      "rules": {
       "conditions": [
        {
@@ -545,6 +556,9 @@
    ],
    "game_time": [
     "Graia units may not perform Retreat Moves in the Movement phase unless they are within 6\" of a Tech-Priest unit."
+   ],
+   "game_time_markup": [
+    "<rb>Graia</rb> units may not perform Retreat Moves in the Movement phase unless they are within 6\" of a <rb>Tech-Priest</rb> unit."
    ],
    "unencoded": []
   },
@@ -579,6 +593,9 @@
    "game_time": [
     "Stygies units in your army always gain the benefit of Light Cover. If the unit is already benefiting from Light Cover, it gains the benefit of Heavy Cover."
    ],
+   "game_time_markup": [
+    "<rb>Stygies</rb> units in your army always gain the benefit of Light Cover. If the unit is already benefiting from Light Cover, it gains the benefit of Heavy Cover."
+   ],
    "unencoded": []
   }
  ],
@@ -592,10 +609,12 @@
     "codex": "adeptus_mechanicus"
    },
    "text": "Restrictions\n\n- Your army must include a Skitarii Marshal.\n- Your army must include 2 units of either Skitarii Vanguard or Skitarii Rangers in any combination.\n- Your army must include at least 1 Kataphron Battle Servitor unit.\n- Your army must include at least 1 Kastelan Battle Automata unit.\n\nBenefits\n\n- A Skitarii Marshal may select 2 different units for the Doctrina Imperative special rule in your Movement Phase.\n- Kataphron Battle Servitors ignore the Support Squad special rule.\n- Skitarii Infantry units in your army may purchase Frag Grenades for 5pts.",
+   "text_markup": "Restrictions\n\n- Your army must include a <bb>Skitarii Marshal</bb>.\n- Your army must include 2 units of either <bb>Skitarii Vanguard</bb> or <bb>Skitarii Rangers</bb> in any combination.\n- Your army must include at least 1 <bb>Kataphron Battle Servitor</bb> unit.\n- Your army must include at least 1 <bb>Kastelan Battle Automata</bb> unit.\n\nBenefits\n\n- A <bb>Skitarii Marshal</bb> may select 2 different units for the Doctrina Imperative special rule in your Movement Phase.\n- <bb>Kataphron Battle Servitors</bb> ignore the Support Squad special rule.\n- <rb>Skitarii</rb> Infantry units in your army may purchase Frag Grenades for 5pts.",
    "restrictions": [
     {
      "id": "battle_maniple_skitarii_marshal",
      "printed": "Your army must include a Skitarii Marshal.",
+     "printed_markup": "Your army must include a <bb>Skitarii Marshal</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -609,6 +628,7 @@
     {
      "id": "battle_maniple_vanguard_or_rangers",
      "printed": "Your army must include 2 units of either Skitarii Vanguard or Skitarii Rangers in any combination.",
+     "printed_markup": "Your army must include 2 units of either <bb>Skitarii Vanguard</bb> or <bb>Skitarii Rangers</bb> in any combination.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -629,6 +649,7 @@
     {
      "id": "battle_maniple_kataphron_battle_servitors",
      "printed": "Your army must include at least 1 Kataphron Battle Servitor unit.",
+     "printed_markup": "Your army must include at least 1 <bb>Kataphron Battle Servitor</bb> unit.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -642,6 +663,7 @@
     {
      "id": "battle_maniple_kastelan_battle_automata",
      "printed": "Your army must include at least 1 Kastelan Battle Automata unit.",
+     "printed_markup": "Your army must include at least 1 <bb>Kastelan Battle Automata</bb> unit.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -657,6 +679,7 @@
     {
      "id": "battle_maniple_ignore_support_squad",
      "printed": "Kataphron Battle Servitors ignore the Support Squad special rule.",
+     "printed_markup": "<bb>Kataphron Battle Servitors</bb> ignore the Support Squad special rule.",
      "suppress_rules": {
       "conditions": [
        {
@@ -675,6 +698,7 @@
     {
      "id": "battle_maniple_frag_grenades",
      "printed": "Skitarii Infantry units in your army may purchase Frag Grenades for 5pts.",
+     "printed_markup": "<rb>Skitarii</rb> Infantry units in your army may purchase Frag Grenades for 5pts.",
      "options": [
       {
        "book_options": "adeptus_mechanicus",
@@ -685,6 +709,9 @@
    ],
    "game_time": [
     "A Skitarii Marshal may select 2 different units for the Doctrina Imperative special rule in your Movement Phase."
+   ],
+   "game_time_markup": [
+    "A <bb>Skitarii Marshal</bb> may select 2 different units for the Doctrina Imperative special rule in your Movement Phase."
    ],
    "unencoded": []
   },
@@ -697,10 +724,12 @@
     "codex": "adeptus_mechanicus"
    },
    "text": "Restrictions\n\n- Your army must include at least 1 unit of Sicarian Infiltrators or Sicarian Ruststalkers.\n- Your army must include at least 1 Ironstrider Ballistarii.\n- Your army may not include any units with the Vehicle type.\n\nBenefits\n\n- You may field Sicarian Infiltrators as Troops choices.\n- You may field Sicarian Ruststalkers as Troops choices.\n- You may field Archeopter Transvectors as Dedicated Transports.",
+   "text_markup": "Restrictions\n\n- Your army must include at least 1 unit of <bb>Sicarian Infiltrators</bb> or <bb>Sicarian Ruststalkers</bb>.\n- Your army must include at least 1 <bb>Ironstrider Ballistarii</bb>.\n- Your army may not include any units with the <bb>Vehicle</bb> type.\n\nBenefits\n\n- You may field <bb>Sicarian Infiltrators</bb> as Troops choices.\n- You may field <bb>Sicarian Ruststalkers</bb> as Troops choices.\n- You may field <bb>Archeopter Transvectors</bb> as Dedicated Transports.",
    "restrictions": [
     {
      "id": "infiltration_clade_infiltrators_or_ruststalkers",
      "printed": "Your army must include at least 1 unit of Sicarian Infiltrators or Sicarian Ruststalkers.",
+     "printed_markup": "Your army must include at least 1 unit of <bb>Sicarian Infiltrators</bb> or <bb>Sicarian Ruststalkers</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -721,6 +750,7 @@
     {
      "id": "infiltration_clade_ironstrider_ballistarii",
      "printed": "Your army must include at least 1 Ironstrider Ballistarii.",
+     "printed_markup": "Your army must include at least 1 <bb>Ironstrider Ballistarii</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -734,6 +764,7 @@
     {
      "id": "infiltration_clade_no_vehicle",
      "printed": "Your army may not include any units with the Vehicle type.",
+     "printed_markup": "Your army may not include any units with the <bb>Vehicle</bb> type.",
      "scope": "detachment",
      "forbidden_units": {
       "conditions": [
@@ -748,6 +779,7 @@
     {
      "id": "infiltration_clade_infiltrators_troops",
      "printed": "You may field Sicarian Infiltrators as Troops choices.",
+     "printed_markup": "You may field <bb>Sicarian Infiltrators</bb> as Troops choices.",
      "role": {
       "conditions": [
        {
@@ -761,6 +793,7 @@
     {
      "id": "infiltration_clade_ruststalkers_troops",
      "printed": "You may field Sicarian Ruststalkers as Troops choices.",
+     "printed_markup": "You may field <bb>Sicarian Ruststalkers</bb> as Troops choices.",
      "role": {
       "conditions": [
        {
@@ -774,6 +807,7 @@
     {
      "id": "infiltration_clade_transvectors_dedicated_transport",
      "printed": "You may field Archeopter Transvectors as Dedicated Transports.",
+     "printed_markup": "You may field <bb>Archeopter Transvectors</bb> as Dedicated Transports.",
      "role": {
       "conditions": [
        {
@@ -797,10 +831,12 @@
     "codex": "adeptus_mechanicus"
    },
    "text": "Restrictions\n\n- Your army must include a Skitarii Marshal.\n- Your army must include at least 2 Skitarii Vanguard units.\n- Your army must include at least 1 unit of Serberys Sulphurhounds.\n\nBenefits\n\n- You may field Sydonian Dragoons as Elites choices.\n- All Skitarii Infantry and Cavalry type units in your army when targeted by a weapon with the Poison (x) special rule, have -1 to Wound them. (e.g. Poison (4+) becomes Poison (5+) for the purposes of wounding).\n- At the beginning of the game, during deployment, you may place down D3 Rad Bombardment Markers. All terrain (including open terrain) within 6\" of these markers is treated as Dangerous Terrain.",
+   "text_markup": "Restrictions\n\n- Your army must include a <bb>Skitarii Marshal</bb>.\n- Your army must include at least 2 <bb>Skitarii Vanguard</bb> units.\n- Your army must include at least 1 unit of <bb>Serberys Sulphurhounds</bb>.\n\nBenefits\n\n- You may field <bb>Sydonian Dragoons</bb> as Elites choices.\n- All <rb>Skitarii</rb> <bb>Infantry</bb> and <bb>Cavalry</bb> type units in your army when targeted by a weapon with the Poison (x) special rule, have -1 to Wound them. (e.g. Poison (4+) becomes Poison (5+) for the purposes of wounding).\n- At the beginning of the game, during deployment, you may place down D3 Rad Bombardment Markers. All terrain (including open terrain) within 6\" of these markers is treated as Dangerous Terrain.",
    "restrictions": [
     {
      "id": "rad_zone_corp_skitarii_marshal",
      "printed": "Your army must include a Skitarii Marshal.",
+     "printed_markup": "Your army must include a <bb>Skitarii Marshal</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -814,6 +850,7 @@
     {
      "id": "rad_zone_corp_skitarii_vanguard",
      "printed": "Your army must include at least 2 Skitarii Vanguard units.",
+     "printed_markup": "Your army must include at least 2 <bb>Skitarii Vanguard</bb> units.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -827,6 +864,7 @@
     {
      "id": "rad_zone_corp_serberys_sulphurhounds",
      "printed": "Your army must include at least 1 unit of Serberys Sulphurhounds.",
+     "printed_markup": "Your army must include at least 1 unit of <bb>Serberys Sulphurhounds</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -842,6 +880,7 @@
     {
      "id": "rad_zone_corp_sydonian_dragoons_elites",
      "printed": "You may field Sydonian Dragoons as Elites choices.",
+     "printed_markup": "You may field <bb>Sydonian Dragoons</bb> as Elites choices.",
      "role": {
       "conditions": [
        {
@@ -857,6 +896,10 @@
     "All Skitarii Infantry and Cavalry type units in your army when targeted by a weapon with the Poison (x) special rule, have -1 to Wound them. (e.g. Poison (4+) becomes Poison (5+) for the purposes of wounding).",
     "At the beginning of the game, during deployment, you may place down D3 Rad Bombardment Markers. All terrain (including open terrain) within 6\" of these markers is treated as Dangerous Terrain."
    ],
+   "game_time_markup": [
+    "All <rb>Skitarii</rb> <bb>Infantry</bb> and <bb>Cavalry</bb> type units in your army when targeted by a weapon with the Poison (x) special rule, have -1 to Wound them. (e.g. Poison (4+) becomes Poison (5+) for the purposes of wounding).",
+    "At the beginning of the game, during deployment, you may place down D3 Rad Bombardment Markers. All terrain (including open terrain) within 6\" of these markers is treated as Dangerous Terrain."
+   ],
    "unencoded": []
   },
   {
@@ -868,10 +911,12 @@
     "codex": "adeptus_mechanicus"
    },
    "text": "Restrictions\n\n- Your army must include at least 2 Skorpius Disintegrators.\n- For each Skitarii Infantry type unit in your army that does not have the Infiltrate, Outflank or Deep Strike special rule, you must include a Skorpius Dunerider.\n- Your army must include more Walker and Vehicle type units than Infantry type units.\n\nBenefits\n\n- When Mustering your Army, you may field 1 Skorpius Disintegrator as a HQ choice. This Skorpius Disintegrator chosen as your HQ choice must be your Warlord unless your army contains a Tech-Priest Dominus. The Skorpius Disintegrator gains +1 to its Ballistic Skill (BS), Attacks (A), and Leadership (LD) characteristic and the Character special rule.\n- You may field Skorpius Disintegrators as Fast Attack choices.\n- You may field Onager Dune Crawlers as Elites choices.",
+   "text_markup": "Restrictions\n\n- Your army must include at least 2 <bb>Skorpius Disintegrators</bb>.\n- For each <rb>Skitarii</rb> <bb>Infantry</bb> type unit in your army that does not have the Infiltrate, Outflank or Deep Strike special rule, you must include a <bb>Skorpius Dunerider</bb>.\n- Your army must include more <bb>Walker</bb> and <bb>Vehicle</bb> type units than <bb>Infantry</bb> type units.\n\nBenefits\n\n- When Mustering your Army, you may field 1 <bb>Skorpius Disintegrator</bb> as a HQ choice. This <bb>Skorpius Disintegrator</bb> chosen as your HQ choice must be your Warlord unless your army contains a <bb>Tech-Priest Dominus</bb>. The <bb>Skorpius Disintegrator</bb> gains +1 to its Ballistic Skill (BS), Attacks (A), and Leadership (LD) characteristic and the Character special rule.\n- You may field <bb>Skorpius Disintegrators</bb> as Fast Attack choices.\n- You may field <bb>Onager Dune Crawlers</bb> as Elites choices.",
    "restrictions": [
     {
      "id": "armoured_maniple_skorpius_disintegrators",
      "printed": "Your army must include at least 2 Skorpius Disintegrators.",
+     "printed_markup": "Your army must include at least 2 <bb>Skorpius Disintegrators</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -885,6 +930,7 @@
     {
      "id": "armoured_maniple_dunerider_ratio",
      "printed": "For each Skitarii Infantry type unit in your army that does not have the Infiltrate, Outflank or Deep Strike special rule, you must include a Skorpius Dunerider.",
+     "printed_markup": "For each <rb>Skitarii</rb> <bb>Infantry</bb> type unit in your army that does not have the Infiltrate, Outflank or Deep Strike special rule, you must include a <bb>Skorpius Dunerider</bb>.",
      "scope": "detachment",
      "ratio": {
       "limited": [
@@ -934,6 +980,7 @@
     {
      "id": "armoured_maniple_disintegrator_warlord",
      "printed": "This Skorpius Disintegrator chosen as your HQ choice must be your Warlord unless your army contains a Tech-Priest Dominus.",
+     "printed_markup": "This <bb>Skorpius Disintegrator</bb> chosen as your HQ choice must be your Warlord unless your army contains a <bb>Tech-Priest Dominus</bb>.",
      "scope": "detachment",
      "warlord": {
       "conditions": [
@@ -955,6 +1002,7 @@
     {
      "id": "armoured_maniple_majority",
      "printed": "Your army must include more Walker and Vehicle type units than Infantry type units.",
+     "printed_markup": "Your army must include more <bb>Walker</bb> and <bb>Vehicle</bb> type units than <bb>Infantry</bb> type units.",
      "scope": "detachment",
      "compare": {
       "more": [
@@ -983,6 +1031,7 @@
     {
      "id": "armoured_maniple_disintegrator_hq",
      "printed": "When Mustering your Army, you may field 1 Skorpius Disintegrator as a HQ choice.",
+     "printed_markup": "When Mustering your Army, you may field 1 <bb>Skorpius Disintegrator</bb> as a HQ choice.",
      "role": {
       "conditions": [
        {
@@ -997,6 +1046,7 @@
     {
      "id": "armoured_maniple_disintegrator_stat_mods",
      "printed": "The Skorpius Disintegrator gains +1 to its Ballistic Skill (BS), Attacks (A), and Leadership (LD) characteristic and the Character special rule.",
+     "printed_markup": "The <bb>Skorpius Disintegrator</bb> gains +1 to its Ballistic Skill (BS), Attacks (A), and Leadership (LD) characteristic and the Character special rule.",
      "stat_mods": {
       "conditions": [
        {
@@ -1025,6 +1075,7 @@
     {
      "id": "armoured_maniple_disintegrator_character",
      "printed": "The Skorpius Disintegrator gains +1 to its Ballistic Skill (BS), Attacks (A), and Leadership (LD) characteristic and the Character special rule.",
+     "printed_markup": "The <bb>Skorpius Disintegrator</bb> gains +1 to its Ballistic Skill (BS), Attacks (A), and Leadership (LD) characteristic and the Character special rule.",
      "rules": {
       "conditions": [
        {
@@ -1046,6 +1097,7 @@
     {
      "id": "armoured_maniple_disintegrator_fast_attack",
      "printed": "You may field Skorpius Disintegrators as Fast Attack choices.",
+     "printed_markup": "You may field <bb>Skorpius Disintegrators</bb> as Fast Attack choices.",
      "role": {
       "conditions": [
        {
@@ -1059,6 +1111,7 @@
     {
      "id": "armoured_maniple_onager_elites",
      "printed": "You may field Onager Dune Crawlers as Elites choices.",
+     "printed_markup": "You may field <bb>Onager Dune Crawlers</bb> as Elites choices.",
      "role": {
       "conditions": [
        {
@@ -1082,10 +1135,12 @@
     "codex": "adeptus_mechanicus"
    },
    "text": "Restrictions\n\n- Your army must include 1 Tech-Priest Dominus with the Ordo Cybernetica upgrade.\n- Your army must include 1 Tech Priest upgraded to a Cybernetica Data Smith.\n- Every unit in your army must either have the Cybernetica Keyword or Tech-Priest Keyword.\n\nBenefits\n\n- Ignore the Limited: X special rule on all Cybernetica units.\n- You may field Castellax Battle Automata as Troops choices.\n- You may select 1 Cybernetica unit in your army which contains only 1 model to be upgraded to a Paragon of Metal for 25pts.\n\nParagon of Metal",
+   "text_markup": "Restrictions\n\n- Your army must include 1 <bb>Tech-Priest Dominus</bb> with the Ordo Cybernetica upgrade.\n- Your army must include 1 <bb>Tech Priest</bb> upgraded to a Cybernetica Data Smith.\n- Every unit in your army must either have the <rb>Cybernetica</rb> Keyword or <rb>Tech-Priest</rb> Keyword.\n\nBenefits\n\n- Ignore the Limited: X special rule on all <rb>Cybernetica</rb> units.\n- You may field <bb>Castellax Battle Automata</bb> as Troops choices.\n- You may select 1 <rb>Cybernetica</rb> unit in your army which contains only 1 model to be upgraded to a Paragon of Metal for 25pts.\n\nParagon of Metal",
    "restrictions": [
     {
      "id": "legio_cybernetica_maniple_dominus_ordo_cybernetica",
      "printed": "Your army must include 1 Tech-Priest Dominus with the Ordo Cybernetica upgrade.",
+     "printed_markup": "Your army must include 1 <bb>Tech-Priest Dominus</bb> with the Ordo Cybernetica upgrade.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -1105,6 +1160,7 @@
     {
      "id": "legio_cybernetica_maniple_tech_priest_data_smith",
      "printed": "Your army must include 1 Tech Priest upgraded to a Cybernetica Data Smith.",
+     "printed_markup": "Your army must include 1 <bb>Tech Priest</bb> upgraded to a Cybernetica Data Smith.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -1124,6 +1180,7 @@
     {
      "id": "legio_cybernetica_maniple_every_unit_keyword",
      "printed": "Every unit in your army must either have the Cybernetica Keyword or Tech-Priest Keyword.",
+     "printed_markup": "Every unit in your army must either have the <rb>Cybernetica</rb> Keyword or <rb>Tech-Priest</rb> Keyword.",
      "scope": "detachment",
      "every_unit": {
       "must": [
@@ -1148,6 +1205,7 @@
     {
      "id": "legio_cybernetica_maniple_ignore_limited",
      "printed": "Ignore the Limited: X special rule on all Cybernetica units.",
+     "printed_markup": "Ignore the Limited: X special rule on all <rb>Cybernetica</rb> units.",
      "limit": {
       "conditions": [
        {
@@ -1160,6 +1218,7 @@
     {
      "id": "legio_cybernetica_maniple_castellax_troops",
      "printed": "You may field Castellax Battle Automata as Troops choices.",
+     "printed_markup": "You may field <bb>Castellax Battle Automata</bb> as Troops choices.",
      "role": {
       "conditions": [
        {
@@ -1173,6 +1232,7 @@
     {
      "id": "legio_cybernetica_maniple_paragon_of_metal",
      "printed": "You may select 1 Cybernetica unit in your army which contains only 1 model to be upgraded to a Paragon of Metal for 25pts.",
+     "printed_markup": "You may select 1 <rb>Cybernetica</rb> unit in your army which contains only 1 model to be upgraded to a Paragon of Metal for 25pts.",
      "options": [
       {
        "book_options": "adeptus_mechanicus",
@@ -1193,10 +1253,12 @@
     "codex": "adeptus_mechanicus"
    },
    "text": "Restrictions\n\n- Your army must include at least 1 Titan Type unit.\n- Your army must include at least 2 units of Secutarii Peltasts or Secutarii Hoplites.\n- You may not field Skitarii Ranger or Skitarii Vanguard units.\n\nBenefits\n\n- You gain access to the Secutarii Hoplites unit below.\n- You gain access to the Secutarii Peltasts unit below.\n- You can gain access to the Warhound Scout Titan unit below.\n- You can gain access to the Reaver Battle Titan unit below.",
+   "text_markup": "Restrictions\n\n- Your army must include at least 1 <bb>Titan</bb> Type unit.\n- Your army must include at least 2 units of <bb>Secutarii Peltasts</bb> or <bb>Secutarii Hoplites</bb>.\n- You may not field <bb>Skitarii Ranger</bb> or <bb>Skitarii Vanguard</bb> units.\n\nBenefits\n\n- You gain access to the <bb>Secutarii Hoplites</bb> unit below.\n- You gain access to the <bb>Secutarii Peltasts</bb> unit below.\n- You can gain access to the <bb>Warhound Scout Titan</bb> unit below.\n- You can gain access to the <bb>Reaver Battle Titan</bb> unit below.",
    "restrictions": [
     {
      "id": "legio_titanica_elite_maniple_titan",
      "printed": "Your army must include at least 1 Titan Type unit.",
+     "printed_markup": "Your army must include at least 1 <bb>Titan</bb> Type unit.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -1210,6 +1272,7 @@
     {
      "id": "legio_titanica_elite_maniple_secutarii",
      "printed": "Your army must include at least 2 units of Secutarii Peltasts or Secutarii Hoplites.",
+     "printed_markup": "Your army must include at least 2 units of <bb>Secutarii Peltasts</bb> or <bb>Secutarii Hoplites</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -1230,6 +1293,7 @@
     {
      "id": "legio_titanica_elite_maniple_no_skitarii_ranger_vanguard",
      "printed": "You may not field Skitarii Ranger or Skitarii Vanguard units.",
+     "printed_markup": "You may not field <bb>Skitarii Ranger</bb> or <bb>Skitarii Vanguard</bb> units.",
      "scope": "detachment",
      "forbidden_units": {
       "conditions": [
@@ -1251,6 +1315,7 @@
     {
      "id": "legio_titanica_elite_maniple_secutarii_hoplites_unlock",
      "printed": "You gain access to the Secutarii Hoplites unit below.",
+     "printed_markup": "You gain access to the <bb>Secutarii Hoplites</bb> unit below.",
      "unlocks": [
       "codex/adeptus_mechanicus/roster/secutarii_hoplites"
      ]
@@ -1258,6 +1323,7 @@
     {
      "id": "legio_titanica_elite_maniple_secutarii_peltasts_unlock",
      "printed": "You gain access to the Secutarii Peltasts unit below.",
+     "printed_markup": "You gain access to the <bb>Secutarii Peltasts</bb> unit below.",
      "unlocks": [
       "codex/adeptus_mechanicus/roster/secutarii_peltasts"
      ]
@@ -1265,6 +1331,7 @@
     {
      "id": "legio_titanica_elite_maniple_warhound_unlock",
      "printed": "You can gain access to the Warhound Scout Titan unit below.",
+     "printed_markup": "You can gain access to the <bb>Warhound Scout Titan</bb> unit below.",
      "unlocks": [
       "codex/adeptus_mechanicus/roster/warhound_scout_titan"
      ]
@@ -1272,6 +1339,7 @@
     {
      "id": "legio_titanica_elite_maniple_reaver_unlock",
      "printed": "You can gain access to the Reaver Battle Titan unit below.",
+     "printed_markup": "You can gain access to the <bb>Reaver Battle Titan</bb> unit below.",
      "unlocks": [
       "codex/adeptus_mechanicus/roster/reaver_battle_titan"
      ]

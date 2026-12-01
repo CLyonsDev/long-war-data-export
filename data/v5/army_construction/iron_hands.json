@@ -1,5 +1,5 @@
 {
- "data_version": "9c3a26b5d422b9fd",
+ "data_version": "4f31ad34cb03dc38",
  "format": 1,
  "faction": "iron_hands",
  "codex": {
@@ -526,6 +526,7 @@
      "page": 3,
      "url": "https://longwarindex.app/allegiances/allegiance_iron_hands/",
      "printed": "Iron Hands Space Marine Lieutenants may not purchase the Chaplain upgrade.",
+     "printed_markup": "Iron Hands <bb>Space Marine Lieutenants</bb> may not purchase the Chaplain upgrade.",
      "scope": "detachment",
      "forbidden_options": {
       "choices": [
@@ -541,6 +542,7 @@
     {
      "id": "flesh_is_weak_bionics",
      "printed": "All Infantry, Bike, Walker and Cavalry type units gain the Bionics Wargear (which confers the Feel no Pain (6+) special rule).",
+     "printed_markup": "All <bb>Infantry</bb>, <bb>Bike</bb>, <bb>Walker</bb> and <bb>Cavalry</bb> type units gain the Bionics Wargear (which confers the Feel no Pain (6+) special rule).",
      "weapons": {
       "conditions": [
        {
@@ -572,6 +574,7 @@
     {
      "id": "terminator_limit",
      "printed": "An Iron Hands army gains the Limited: 1 per army special rule on the following units:",
+     "printed_markup": "An <rb>Iron Hands</rb> army gains the Limited: 1 per army special rule on the following units:",
      "limit": {
       "conditions": [
        {
@@ -593,6 +596,9 @@
    "game_time": [
     "All Vehicle, Aircraft type units ignore any results of Crew Injury on the Vehicle damage table and treat it as a Superficial damage result instead."
    ],
+   "game_time_markup": [
+    "All <bb>Vehicle</bb>, <bb>Aircraft</bb> type units ignore any results of Crew Injury on the Vehicle damage table and treat it as a Superficial damage result instead."
+   ],
    "unencoded": []
   }
  ],
@@ -606,10 +612,12 @@
     "allegiance": "codex/iron_hands/allegiances/allegiance_iron_hands"
    },
    "text": "Restrictions\n\n- Your army must include at least 1 Walker type unit per 1,000pts.\n- Your army must include at least 1 Firestrike Servo Turret or Space Marine Lieutenant upgraded to be a Tech-Marine with a Thunderfire cannon.\n- If you do not have a unit in your Deployment Zone at the end of the battle, you lose 1VP.\n\nBenefits\n\n- You may field Castaferrum Dreadnoughts as Troops choices, but they gain the Support Squad special rule.\n- You may field Redemptor Dreadnoughts as Troops choices, but they gain the Support Squad special rule.\n- You may field 1 Redemptor Dreadnought, Contemptor Dreadnought or Castraferrum Dreadnought in your army as a HQ choice. The unit gains the Character special rule and must be your Warlord.",
+   "text_markup": "Restrictions\n\n- Your army must include at least 1 <bb>Walker</bb> type unit per 1,000pts.\n- Your army must include at least 1 <bb>Firestrike Servo Turret</bb> or <bb>Space Marine Lieutenant</bb> upgraded to be a Tech-Marine with a Thunderfire cannon.\n- If you do not have a unit in your Deployment Zone at the end of the battle, you lose 1VP.\n\nBenefits\n\n- You may field <bb>Castaferrum Dreadnoughts</bb> as Troops choices, but they gain the Support Squad special rule.\n- You may field <bb>Redemptor Dreadnoughts</bb> as Troops choices, but they gain the Support Squad special rule.\n- You may field 1 <bb>Redemptor Dreadnought</bb>, <bb>Contemptor Dreadnought</bb> or <bb>Castraferrum Dreadnought</bb> in your army as a HQ choice. The unit gains the Character special rule and must be your Warlord.",
    "restrictions": [
     {
      "id": "firestrike_or_thunderfire_tech_marine",
      "printed": "Your army must include at least 1 Firestrike Servo Turret or Space Marine Lieutenant upgraded to be a Tech-Marine with a Thunderfire cannon.",
+     "printed_markup": "Your army must include at least 1 <bb>Firestrike Servo Turret</bb> or <bb>Space Marine Lieutenant</bb> upgraded to be a Tech-Marine with a Thunderfire cannon.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -636,6 +644,7 @@
     {
      "id": "walker_per_1000",
      "printed": "Your army must include at least 1 Walker type unit per 1,000pts.",
+     "printed_markup": "Your army must include at least 1 <bb>Walker</bb> type unit per 1,000pts.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -681,6 +690,7 @@
     {
      "id": "castraferrum_troops_role",
      "printed": "You may field Castaferrum Dreadnoughts as Troops choices, but they gain the Support Squad special rule.",
+     "printed_markup": "You may field <bb>Castaferrum Dreadnoughts</bb> as Troops choices, but they gain the Support Squad special rule.",
      "role": {
       "conditions": [
        {
@@ -694,6 +704,7 @@
     {
      "id": "castraferrum_troops_support_squad",
      "printed": "You may field Castaferrum Dreadnoughts as Troops choices, but they gain the Support Squad special rule.",
+     "printed_markup": "You may field <bb>Castaferrum Dreadnoughts</bb> as Troops choices, but they gain the Support Squad special rule.",
      "rules": {
       "conditions": [
        {
@@ -715,6 +726,7 @@
     {
      "id": "redemptor_troops_role",
      "printed": "You may field Redemptor Dreadnoughts as Troops choices, but they gain the Support Squad special rule.",
+     "printed_markup": "You may field <bb>Redemptor Dreadnoughts</bb> as Troops choices, but they gain the Support Squad special rule.",
      "role": {
       "conditions": [
        {
@@ -728,6 +740,7 @@
     {
      "id": "redemptor_troops_support_squad",
      "printed": "You may field Redemptor Dreadnoughts as Troops choices, but they gain the Support Squad special rule.",
+     "printed_markup": "You may field <bb>Redemptor Dreadnoughts</bb> as Troops choices, but they gain the Support Squad special rule.",
      "rules": {
       "conditions": [
        {
@@ -749,6 +762,7 @@
     {
      "id": "dreadnought_hq_role",
      "printed": "You may field 1 Redemptor Dreadnought, Contemptor Dreadnought or Castraferrum Dreadnought in your army as a HQ choice. The unit gains the Character special rule and must be your Warlord.",
+     "printed_markup": "You may field 1 <bb>Redemptor Dreadnought</bb>, <bb>Contemptor Dreadnought</bb> or <bb>Castraferrum Dreadnought</bb> in your army as a HQ choice. The unit gains the Character special rule and must be your Warlord.",
      "role": {
       "conditions": [
        {
@@ -773,6 +787,7 @@
     {
      "id": "dreadnought_hq_character",
      "printed": "You may field 1 Redemptor Dreadnought, Contemptor Dreadnought or Castraferrum Dreadnought in your army as a HQ choice. The unit gains the Character special rule and must be your Warlord.",
+     "printed_markup": "You may field 1 <bb>Redemptor Dreadnought</bb>, <bb>Contemptor Dreadnought</bb> or <bb>Castraferrum Dreadnought</bb> in your army as a HQ choice. The unit gains the Character special rule and must be your Warlord.",
      "rules": {
       "conditions": [
        {
@@ -816,10 +831,12 @@
     "allegiance": "codex/iron_hands/allegiances/allegiance_iron_hands"
    },
    "text": "Restrictions\n\n- Your army must include at least 1 Vehicle with the Super Heavy (x) special rule.\n- Your army must include at least 1 Space Marine Lieutenant upgraded to be a Tech-Marine or a Space Marine Captain upgraded to be an Iron Father.\n- You must include 3 Infantry type units per vehicle in your Army with the Super Heavy (x) special rule.\n- You may not include Fortification type units in your army except for Drop Pods.\n\nBenefits\n\n- 'Sergeant' models in your Iron Hands units may purchase Indomitus Terminator Armor for 10pts per model.\n- 1 Vehicle unit in your army may purchase the Awakened Machine Spirit upgrade (see below) for 50pts.\n- You may field 1 of the following units as a HQ choice:\n    - Fellblade.\n    - Typhon.\n    - Astraeus.\n    - Cerberus.\n    - Falchion.",
+   "text_markup": "Restrictions\n\n- Your army must include at least 1 <bb>Vehicle</bb> with the Super Heavy (x) special rule.\n- Your army must include at least 1 <bb>Space Marine Lieutenant</bb> upgraded to be a Tech-Marine or a <bb>Space Marine Captain</bb> upgraded to be an Iron Father.\n- You must include 3 <bb>Infantry</bb> type units per vehicle in your Army with the Super Heavy (x) special rule.\n- You may not include <bb>Fortification</bb> type units in your army except for <bb>Drop Pods</bb>.\n\nBenefits\n\n- 'Sergeant' models in your <rb>Iron Hands</rb> units may purchase Indomitus Terminator Armor for 10pts per model.\n- 1 <bb>Vehicle</bb> unit in your army may purchase the Awakened Machine Spirit upgrade (see below) for 50pts.\n- You may field 1 of the following units as a HQ choice:\n    - <bb>Fellblade</bb>.\n    - <bb>Typhon</bb>.\n    - <bb>Astraeus</bb>.\n    - <bb>Cerberus</bb>.\n    - <bb>Falchion</bb>.",
    "restrictions": [
     {
      "id": "tech_marine_or_iron_father",
      "printed": "Your army must include at least 1 Space Marine Lieutenant upgraded to be a Tech-Marine or a Space Marine Captain upgraded to be an Iron Father.",
+     "printed_markup": "Your army must include at least 1 <bb>Space Marine Lieutenant</bb> upgraded to be a Tech-Marine or a <bb>Space Marine Captain</bb> upgraded to be an Iron Father.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -846,6 +863,7 @@
     {
      "id": "super_heavy_vehicle_required",
      "printed": "Your army must include at least 1 Vehicle with the Super Heavy (x) special rule.",
+     "printed_markup": "Your army must include at least 1 <bb>Vehicle</bb> with the Super Heavy (x) special rule.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -867,6 +885,7 @@
     {
      "id": "infantry_per_super_heavy_vehicle",
      "printed": "You must include 3 Infantry type units per vehicle in your Army with the Super Heavy (x) special rule.",
+     "printed_markup": "You must include 3 <bb>Infantry</bb> type units per vehicle in your Army with the Super Heavy (x) special rule.",
      "scope": "detachment",
      "ratio": {
       "limited": [
@@ -895,6 +914,7 @@
     {
      "id": "no_fortifications_except_drop_pod",
      "printed": "You may not include Fortification type units in your army except for Drop Pods.",
+     "printed_markup": "You may not include <bb>Fortification</bb> type units in your army except for <bb>Drop Pods</bb>.",
      "scope": "detachment",
      "every_unit": {
       "of": [
@@ -914,6 +934,7 @@
     {
      "id": "awakened_machine_spirit_option",
      "printed": "1 Vehicle unit in your army may purchase the Awakened Machine Spirit upgrade (see below) for 50pts.",
+     "printed_markup": "1 <bb>Vehicle</bb> unit in your army may purchase the Awakened Machine Spirit upgrade (see below) for 50pts.",
      "options": [
       {
        "book_options": "iron_hands",
@@ -924,6 +945,7 @@
     {
      "id": "sergeant_terminator_armour_option",
      "printed": "'Sergeant' models in your Iron Hands units may purchase Indomitus Terminator Armor for 10pts per model.",
+     "printed_markup": "'Sergeant' models in your <rb>Iron Hands</rb> units may purchase Indomitus Terminator Armor for 10pts per model.",
      "options": [
       {
        "book_options": "iron_hands",

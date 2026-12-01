@@ -1,5 +1,5 @@
 {
- "data_version": "8152e3717fca51db",
+ "data_version": "f6e74ecf29db68de",
  "format": 1,
  "faction": "leagues_of_votann",
  "codex": {
@@ -202,6 +202,9 @@
    "game_time": [
     "Greater Thurian units always count as controlling an objective regardless of how many models are contesting the objective."
    ],
+   "game_time_markup": [
+    "<rb>Greater Thurian</rb> units always count as controlling an objective regardless of how many models are contesting the objective."
+   ],
    "unencoded": []
   },
   {
@@ -227,6 +230,9 @@
    "benefits": [],
    "game_time": [
     "Kronus Hegemony units must attempt to charge in the Charge Phase if there are any eligible units in Charge range."
+   ],
+   "game_time_markup": [
+    "<rb>Kronus Hegemony</rb> units must attempt to charge in the Charge Phase if there are any eligible units in Charge range."
    ],
    "unencoded": []
   },
@@ -254,6 +260,9 @@
    "game_time": [
     "Trans-Hyperian units must re-roll all successful Pinning and Panic tests."
    ],
+   "game_time_markup": [
+    "<rb>Trans-Hyperian</rb> units must re-roll all successful Pinning and Panic tests."
+   ],
    "unencoded": []
   },
   {
@@ -279,6 +288,9 @@
    "benefits": [],
    "game_time": [
     "URSR units in your army may not perform Retreat Moves in the Movement Phase. In addition, when a URSR unit would lose combat and Panic, it does not perform a move and instead simply remains in locked in combat."
+   ],
+   "game_time_markup": [
+    "<rb>URSR</rb> units in your army may not perform Retreat Moves in the Movement Phase. In addition, when a <rb>URSR</rb> unit would lose combat and Panic, it does not perform a move and instead simply remains in locked in combat."
    ],
    "unencoded": []
   },
@@ -306,6 +318,7 @@
     {
      "id": "ymyr_conglomerate_hearthkyn_warriors_expendable",
      "printed": "YMYR Conglomerate Hearthkyn Warrior units gain the Expendable special rule.",
+     "printed_markup": "<rb>YMYR Conglomerate</rb> <bb>Hearthkyn Warrior</bb> units gain the Expendable special rule.",
      "rules": {
       "conditions": [
        {
@@ -339,10 +352,12 @@
     "codex": "leagues_of_votann"
    },
    "text": "Restrictions\n\n- Your army must include 1 Kâhl.\n- Your army must include at least 3 units of Hearthkyn Warriors.\n- Your army must have at least 1 Heavy Support Choice, 1 Fast Attack Choice and 1 Elites Choice.\n\nBenefits\n\n- During deployment, you may select a single enemy unit in your opponent's army. It gains a Grudge Token.\n- Hearthkyn Warriors gain the Counter Attack special rule.\n- You may field Hekaton Land Fortress as Dedicated Transports.",
+   "text_markup": "Restrictions\n\n- Your army must include 1 <rb>Kâhl</rb>.\n- Your army must include at least 3 units of <bb>Hearthkyn Warriors</bb>.\n- Your army must have at least 1 Heavy Support Choice, 1 Fast Attack Choice and 1 Elites Choice.\n\nBenefits\n\n- During deployment, you may select a single enemy unit in your opponent's army. It gains a Grudge Token.\n- <bb>Hearthkyn Warriors</bb> gain the Counter Attack special rule.\n- You may field <bb>Hekaton Land Fortress</bb> as Dedicated Transports.",
    "restrictions": [
     {
      "id": "oathband_kahl",
      "printed": "Your army must include 1 Kâhl.",
+     "printed_markup": "Your army must include 1 <rb>Kâhl</rb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -356,6 +371,7 @@
     {
      "id": "oathband_hearthkyn_warriors",
      "printed": "Your army must include at least 3 units of Hearthkyn Warriors.",
+     "printed_markup": "Your army must include at least 3 units of <bb>Hearthkyn Warriors</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -410,6 +426,7 @@
     {
      "id": "oathband_hearthkyn_warriors_counter_attack",
      "printed": "Hearthkyn Warriors gain the Counter Attack special rule.",
+     "printed_markup": "<bb>Hearthkyn Warriors</bb> gain the Counter Attack special rule.",
      "rules": {
       "conditions": [
        {
@@ -428,6 +445,7 @@
     {
      "id": "oathband_hekaton_land_fortress_dedicated_transport",
      "printed": "You may field Hekaton Land Fortress as Dedicated Transports.",
+     "printed_markup": "You may field <bb>Hekaton Land Fortress</bb> as Dedicated Transports.",
      "role": {
       "conditions": [
        {
@@ -453,10 +471,12 @@
     "codex": "leagues_of_votann"
    },
    "text": "Restrictions\n\n- Your army must include at least 2 Cthonian Beserk units.\n- Your army must include at least 1 unit of Hernkyn Pioneers.\n- Your army may not include any Einhyr Hearthguard or Hearthkyn Warrior units.\n\nBenefits\n\n- You may field Cthonian Beserks as Troops choices.\n- Cthonian Beserk units in your army gain the Monster Hunter special rule.\n- You may field Cthonian Earthshakers as Elites choices.",
+   "text_markup": "Restrictions\n\n- Your army must include at least 2 <bb>Cthonian Beserk</bb> units.\n- Your army must include at least 1 unit of <bb>Hernkyn Pioneers</bb>.\n- Your army may not include any <bb>Einhyr Hearthguard</bb> or <bb>Hearthkyn Warrior</bb> units.\n\nBenefits\n\n- You may field <bb>Cthonian Beserks</bb> as Troops choices.\n- <bb>Cthonian Beserk</bb> units in your army gain the Monster Hunter special rule.\n- You may field <bb>Cthonian Earthshakers</bb> as Elites choices.",
    "restrictions": [
     {
      "id": "cthonian_guild_crew_beserks",
      "printed": "Your army must include at least 2 Cthonian Beserk units.",
+     "printed_markup": "Your army must include at least 2 <bb>Cthonian Beserk</bb> units.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -470,6 +490,7 @@
     {
      "id": "cthonian_guild_crew_hernkyn_pioneers",
      "printed": "Your army must include at least 1 unit of Hernkyn Pioneers.",
+     "printed_markup": "Your army must include at least 1 unit of <bb>Hernkyn Pioneers</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -483,6 +504,7 @@
     {
      "id": "cthonian_guild_crew_forbidden_units",
      "printed": "Your army may not include any Einhyr Hearthguard or Hearthkyn Warrior units.",
+     "printed_markup": "Your army may not include any <bb>Einhyr Hearthguard</bb> or <bb>Hearthkyn Warrior</bb> units.",
      "scope": "detachment",
      "forbidden_units": {
       "conditions": [
@@ -500,6 +522,7 @@
     {
      "id": "cthonian_guild_crew_beserks_troops",
      "printed": "You may field Cthonian Beserks as Troops choices.",
+     "printed_markup": "You may field <bb>Cthonian Beserks</bb> as Troops choices.",
      "role": {
       "conditions": [
        {
@@ -513,6 +536,7 @@
     {
      "id": "cthonian_guild_crew_beserks_monster_hunter",
      "printed": "Cthonian Beserk units in your army gain the Monster Hunter special rule.",
+     "printed_markup": "<bb>Cthonian Beserk</bb> units in your army gain the Monster Hunter special rule.",
      "rules": {
       "conditions": [
        {
@@ -531,6 +555,7 @@
     {
      "id": "cthonian_guild_crew_earthshakers_elites",
      "printed": "You may field Cthonian Earthshakers as Elites choices.",
+     "printed_markup": "You may field <bb>Cthonian Earthshakers</bb> as Elites choices.",
      "role": {
       "conditions": [
        {
@@ -554,10 +579,12 @@
     "codex": "leagues_of_votann"
    },
    "text": "Restrictions\n\n- Your army must include at least 2 Brokhyr Thunderkyn units.\n- Your army must include at least 1 Brokhyr Iron-Master.\n- Your army must include at least 1 Hekaton Land Fortress.\n- You may not field the following units:\n    - Hearthkyn Warriors.\n    - Einhyr Hearthguard.\n    - Hernkyn Pioneers.\n    - Cthonian Beserks.\n\nBenefits\n\n- You may field Brokhyr Thunderkyn as Troops choices but gain the Support Squad special rule.\n- You may field Sagutar ATV as Fast Attack units.\n- During deployment, you may select a single piece of terrain on the battlefield to become a Fortification type unit with an Armour value of 10 on all sides. The terrain piece can be garrisoned by up to 15 Votann Infantry models.",
+   "text_markup": "Restrictions\n\n- Your army must include at least 2 <bb>Brokhyr Thunderkyn</bb> units.\n- Your army must include at least 1 <bb>Brokhyr Iron-Master</bb>.\n- Your army must include at least 1 <bb>Hekaton Land Fortress</bb>.\n- You may not field the following units:\n    - <bb>Hearthkyn Warriors</bb>.\n    - <bb>Einhyr Hearthguard</bb>.\n    - <bb>Hernkyn Pioneers</bb>.\n    - <bb>Cthonian Beserks</bb>.\n\nBenefits\n\n- You may field <bb>Brokhyr Thunderkyn</bb> as Troops choices but gain the Support Squad special rule.\n- You may field <bb>Sagutar ATV</bb> as Fast Attack units.\n- During deployment, you may select a single piece of terrain on the battlefield to become a <bb>Fortification</bb> type unit with an Armour value of 10 on all sides. The terrain piece can be garrisoned by up to 15 <rb>Votann</rb> <bb>Infantry</bb> models.",
    "restrictions": [
     {
      "id": "brokhyr_construction_band_thunderkyn",
      "printed": "Your army must include at least 2 Brokhyr Thunderkyn units.",
+     "printed_markup": "Your army must include at least 2 <bb>Brokhyr Thunderkyn</bb> units.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -571,6 +598,7 @@
     {
      "id": "brokhyr_construction_band_iron_master",
      "printed": "Your army must include at least 1 Brokhyr Iron-Master.",
+     "printed_markup": "Your army must include at least 1 <bb>Brokhyr Iron-Master</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -584,6 +612,7 @@
     {
      "id": "brokhyr_construction_band_hekaton_land_fortress",
      "printed": "Your army must include at least 1 Hekaton Land Fortress.",
+     "printed_markup": "Your army must include at least 1 <bb>Hekaton Land Fortress</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -620,6 +649,7 @@
     {
      "id": "brokhyr_construction_band_thunderkyn_troops",
      "printed": "You may field Brokhyr Thunderkyn as Troops choices but gain the Support Squad special rule.",
+     "printed_markup": "You may field <bb>Brokhyr Thunderkyn</bb> as Troops choices but gain the Support Squad special rule.",
      "role": {
       "conditions": [
        {
@@ -633,6 +663,7 @@
     {
      "id": "brokhyr_construction_band_thunderkyn_support_squad",
      "printed": "You may field Brokhyr Thunderkyn as Troops choices but gain the Support Squad special rule.",
+     "printed_markup": "You may field <bb>Brokhyr Thunderkyn</bb> as Troops choices but gain the Support Squad special rule.",
      "rules": {
       "conditions": [
        {
@@ -654,6 +685,7 @@
     {
      "id": "brokhyr_construction_band_sagutar_atv_fast_attack",
      "printed": "You may field Sagutar ATV as Fast Attack units.",
+     "printed_markup": "You may field <bb>Sagutar ATV</bb> as Fast Attack units.",
      "role": {
       "conditions": [
        {
@@ -668,6 +700,9 @@
    "game_time": [
     "During deployment, you may select a single piece of terrain on the battlefield to become a Fortification type unit with an Armour value of 10 on all sides. The terrain piece can be garrisoned by up to 15 Votann Infantry models."
    ],
+   "game_time_markup": [
+    "During deployment, you may select a single piece of terrain on the battlefield to become a <bb>Fortification</bb> type unit with an Armour value of 10 on all sides. The terrain piece can be garrisoned by up to 15 <rb>Votann</rb> <bb>Infantry</bb> models."
+   ],
    "unencoded": []
   },
   {
@@ -679,10 +714,12 @@
     "codex": "leagues_of_votann"
    },
    "text": "Restrictions\n\n- Your army must include at least 2 unit of Hernkyn Pioneers.\n- Your army must include at least 1 unit of Hernkyn Yaegirs.\n- Units in your army except for Vehicles, Bike or Cavalry type units must begin the game in reserve and arrive via the Outflank special rule or begin the game embarked on a Transport unless they have the Infiltrate or Scout special rules.\n\nBenefits\n\n- You may field Hernkyn Yaegirs as Troops choices.\n- You may field Hernkyn Pioneers as Elites choices.\n- You may field Sagutar ATV's as Fast Attack choices.",
+   "text_markup": "Restrictions\n\n- Your army must include at least 2 unit of <bb>Hernkyn Pioneers</bb>.\n- Your army must include at least 1 unit of <bb>Hernkyn Yaegirs</bb>.\n- Units in your army except for <bb>Vehicles</bb>, <bb>Bike</bb> or <bb>Cavalry</bb> type units must begin the game in reserve and arrive via the Outflank special rule or begin the game embarked on a <rb>Transport</rb> unless they have the Infiltrate or Scout special rules.\n\nBenefits\n\n- You may field <bb>Hernkyn Yaegirs</bb> as Troops choices.\n- You may field <bb>Hernkyn Pioneers</bb> as Elites choices.\n- You may field <bb>Sagutar ATV's</bb> as Fast Attack choices.",
    "restrictions": [
     {
      "id": "pioneer_expedition_hernkyn_pioneers",
      "printed": "Your army must include at least 2 unit of Hernkyn Pioneers.",
+     "printed_markup": "Your army must include at least 2 unit of <bb>Hernkyn Pioneers</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -696,6 +733,7 @@
     {
      "id": "pioneer_expedition_hernkyn_yaegirs",
      "printed": "Your army must include at least 1 unit of Hernkyn Yaegirs.",
+     "printed_markup": "Your army must include at least 1 unit of <bb>Hernkyn Yaegirs</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -711,6 +749,7 @@
     {
      "id": "pioneer_expedition_yaegirs_troops",
      "printed": "You may field Hernkyn Yaegirs as Troops choices.",
+     "printed_markup": "You may field <bb>Hernkyn Yaegirs</bb> as Troops choices.",
      "role": {
       "conditions": [
        {
@@ -724,6 +763,7 @@
     {
      "id": "pioneer_expedition_pioneers_elites",
      "printed": "You may field Hernkyn Pioneers as Elites choices.",
+     "printed_markup": "You may field <bb>Hernkyn Pioneers</bb> as Elites choices.",
      "role": {
       "conditions": [
        {
@@ -737,6 +777,7 @@
     {
      "id": "pioneer_expedition_sagutar_atv_fast_attack",
      "printed": "You may field Sagutar ATV's as Fast Attack choices.",
+     "printed_markup": "You may field <bb>Sagutar ATV's</bb> as Fast Attack choices.",
      "role": {
       "conditions": [
        {
@@ -750,6 +791,9 @@
    ],
    "game_time": [
     "Units in your army except for Vehicles, Bike or Cavalry type units must begin the game in reserve and arrive via the Outflank special rule or begin the game embarked on a Transport unless they have the Infiltrate or Scout special rules."
+   ],
+   "game_time_markup": [
+    "Units in your army except for <bb>Vehicles</bb>, <bb>Bike</bb> or <bb>Cavalry</bb> type units must begin the game in reserve and arrive via the Outflank special rule or begin the game embarked on a <rb>Transport</rb> unless they have the Infiltrate or Scout special rules."
    ],
    "unencoded": []
   }

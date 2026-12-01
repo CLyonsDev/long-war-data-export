@@ -1,5 +1,5 @@
 {
- "data_version": "7175f5e9ca4aa49c",
+ "data_version": "ed6c396e15989faa",
  "format": 1,
  "faction": "sisters_of_battle",
  "codex": {
@@ -70,6 +70,7 @@
     "page": 5,
     "url": "https://longwarindex.app/special_rules/decree_passive/",
     "printed": "You may only include 1 unit with the Cult Ministorum keyword for every 3 Adeptus Sororitas units in your army.",
+    "printed_markup": "You may only include 1 unit with the <rb>Cult Ministorum</rb> keyword for every 3 <rb>Adeptus Sororitas</rb> units in your army.",
     "scope": "detachment",
     "ratio": {
      "limited": [
@@ -307,6 +308,7 @@
     {
      "id": "devout_belief",
      "printed": "Increase all Argent Shroud units' Invulnerable saves by 1 from Shield of Faith special rule to a max of 4+.",
+     "printed_markup": "Increase all <rb>Argent Shroud</rb> units' Invulnerable saves by 1 from Shield of Faith special rule to a max of 4+.",
      "invulnerable_save": {
       "conditions": [
        {
@@ -319,6 +321,7 @@
     {
      "id": "deeds_not_words",
      "printed": "If your army is Argent Shroud, you do not generate any Faith Points from units with the Faith special rule in your army during the first battle round unless obtained via Relic Wargear.",
+     "printed_markup": "If your army is <rb>Argent Shroud</rb>, you do not generate any Faith Points from units with the Faith special rule in your army during the first battle round unless obtained via Relic Wargear.",
      "starting_pool": {
       "from_wargear_only": true
      }
@@ -351,6 +354,9 @@
    "game_time": [
     "Bloody Rose units may not set to Overwatch."
    ],
+   "game_time_markup": [
+    "<rb>Bloody Rose</rb> units may not set to Overwatch."
+   ],
    "unencoded": []
   },
   {
@@ -376,6 +382,7 @@
     {
      "id": "first_of_the_brides",
      "printed": "Ebon Chalice armies may not include Cult Ministorum units and may not use the Zealous Congregation Rite of War.",
+     "printed_markup": "<rb>Ebon Chalice</rb> armies may not include <rb>Cult Ministorum</rb> units and may not use the Zealous Congregation Rite of War.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -394,6 +401,7 @@
     {
      "id": "cleanse_with_fire",
      "printed": "All Ebon Chalice units in your army gain the +1 to their Strength characteristic on all 'Flamer' weapons they are equipped with.",
+     "printed_markup": "All <rb>Ebon Chalice</rb> units in your army gain the +1 to their Strength characteristic on all 'Flamer' weapons they are equipped with.",
      "weapon_stat_mods": {
       "conditions": [
        {
@@ -440,6 +448,7 @@
     {
      "id": "blood_of_martyrs",
      "printed": "All Our Martyred Lady Sisters of Battle, Dominions and Retributors units in your army gain the Martyrdom special rule.",
+     "printed_markup": "All <rb>Our Martyred Lady</rb> <bb>Sisters of Battle</bb>, <bb>Dominions</bb> and <bb>Retributors</bb> units in your army gain the Martyrdom special rule.",
      "rules": {
       "conditions": [
        {
@@ -472,6 +481,9 @@
    "game_time": [
     "Our Martyred Lady units may not perform Retreat moves in the Movement Phase."
    ],
+   "game_time_markup": [
+    "<rb>Our Martyred Lady</rb> units may not perform Retreat moves in the Movement Phase."
+   ],
    "unencoded": []
   },
   {
@@ -497,6 +509,9 @@
    "benefits": [],
    "game_time": [
     "Sacred Rose units have -2\" to all Charge rolls."
+   ],
+   "game_time_markup": [
+    "<rb>Sacred Rose</rb> units have -2\" to all Charge rolls."
    ],
    "unencoded": []
   },
@@ -524,6 +539,9 @@
    "game_time": [
     "Valorous Heart units with the Martyrdom special rule must roll a D6 each time the last model is slain and removed from play. Only on a 4+ do you gain a Faith Point."
    ],
+   "game_time_markup": [
+    "<rb>Valorous Heart</rb> units with the Martyrdom special rule must roll a D6 each time the last model is slain and removed from play. Only on a 4+ do you gain a Faith Point."
+   ],
    "unencoded": []
   }
  ],
@@ -537,10 +555,12 @@
     "codex": "sisters_of_battle"
    },
    "text": "Restrictions\n\n- Your army must include at least 1 Canoness or Palatine who must be your Warlord.\n- Your army must include at least 2 Sisters of Battle Units.\n- Your army must include at least 1 Cult Ministorum unit.\n\nBenefits\n\n- You may include 1 Cult Ministorum unit in your army for each Adeptus Sororitas unit in your army instead of per 3 units as described in the Decree Passive special rule.\n- Generate 1 additional Faith Point at the start of the First Battle Round.\n- Sister Novitiate Squads in your army gain the Acts of Faith special rule.",
+   "text_markup": "Restrictions\n\n- Your army must include at least 1 <bb>Canoness</bb> or <bb>Palatine</bb> who must be your Warlord.\n- Your army must include at least 2 <bb>Sisters of Battle</bb> Units.\n- Your army must include at least 1 <rb>Cult Ministorum</rb> unit.\n\nBenefits\n\n- You may include 1 <rb>Cult Ministorum</rb> unit in your army for each <rb>Adeptus Sororitas</rb> unit in your army instead of per 3 units as described in the Decree Passive special rule.\n- Generate 1 additional Faith Point at the start of the First Battle Round.\n- <bb>Sister Novitiate Squads</bb> in your army gain the Acts of Faith special rule.",
    "restrictions": [
     {
      "id": "canoness_or_palatine_warlord",
      "printed": "Your army must include at least 1 Canoness or Palatine who must be your Warlord.",
+     "printed_markup": "Your army must include at least 1 <bb>Canoness</bb> or <bb>Palatine</bb> who must be your Warlord.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -575,6 +595,7 @@
     {
      "id": "sisters_of_battle_units",
      "printed": "Your army must include at least 2 Sisters of Battle Units.",
+     "printed_markup": "Your army must include at least 2 <bb>Sisters of Battle</bb> Units.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -588,6 +609,7 @@
     {
      "id": "cult_ministorum_unit",
      "printed": "Your army must include at least 1 Cult Ministorum unit.",
+     "printed_markup": "Your army must include at least 1 <rb>Cult Ministorum</rb> unit.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -603,6 +625,7 @@
     {
      "id": "cult_ministorum_ratio",
      "printed": "You may include 1 Cult Ministorum unit in your army for each Adeptus Sororitas unit in your army instead of per 3 units as described in the Decree Passive special rule.",
+     "printed_markup": "You may include 1 <rb>Cult Ministorum</rb> unit in your army for each <rb>Adeptus Sororitas</rb> unit in your army instead of per 3 units as described in the Decree Passive special rule.",
      "ratio_change": {
       "restriction": {
        "id": "decree_passive"
@@ -620,6 +643,7 @@
     {
      "id": "novitiate_acts_of_faith",
      "printed": "Sister Novitiate Squads in your army gain the Acts of Faith special rule.",
+     "printed_markup": "<bb>Sister Novitiate Squads</bb> in your army gain the Acts of Faith special rule.",
      "rules": {
       "conditions": [
        {
@@ -648,10 +672,12 @@
     "codex": "sisters_of_battle"
    },
    "text": "Restrictions\n\n- Your army must include a Canoness or Morvenn Vahl.\n- Your army must include 3 units with the Veteran Keyword.\n- If your Warlord is Slain, you lose D3 Victory Points at the end of the battle.\n\nBenefits\n\n- You may field Celestians as Troops Choices.\n- You may field Seraphim as Troops choices but they gain the Support Squad special rule.\n- You may field Paragon War Suits as Elite Choices.",
+   "text_markup": "Restrictions\n\n- Your army must include a <bb>Canoness</bb> or <bb>Morvenn Vahl</bb>.\n- Your army must include 3 units with the <rb>Veteran</rb> Keyword.\n- If your Warlord is Slain, you lose D3 Victory Points at the end of the battle.\n\nBenefits\n\n- You may field <bb>Celestians</bb> as Troops Choices.\n- You may field <bb>Seraphim</bb> as Troops choices but they gain the Support Squad special rule.\n- You may field <bb>Paragon War Suits</bb> as Elite Choices.",
    "restrictions": [
     {
      "id": "canoness_or_morvenn_vahl",
      "printed": "Your army must include a Canoness or Morvenn Vahl.",
+     "printed_markup": "Your army must include a <bb>Canoness</bb> or <bb>Morvenn Vahl</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -672,6 +698,7 @@
     {
      "id": "veteran_units",
      "printed": "Your army must include 3 units with the Veteran Keyword.",
+     "printed_markup": "Your army must include 3 units with the <rb>Veteran</rb> Keyword.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -687,6 +714,7 @@
     {
      "id": "celestians_troops",
      "printed": "You may field Celestians as Troops Choices.",
+     "printed_markup": "You may field <bb>Celestians</bb> as Troops Choices.",
      "role": {
       "conditions": [
        {
@@ -700,6 +728,7 @@
     {
      "id": "seraphim_troops",
      "printed": "You may field Seraphim as Troops choices but they gain the Support Squad special rule.",
+     "printed_markup": "You may field <bb>Seraphim</bb> as Troops choices but they gain the Support Squad special rule.",
      "role": {
       "conditions": [
        {
@@ -713,6 +742,7 @@
     {
      "id": "seraphim_troops_support_squad",
      "printed": "You may field Seraphim as Troops choices but they gain the Support Squad special rule.",
+     "printed_markup": "You may field <bb>Seraphim</bb> as Troops choices but they gain the Support Squad special rule.",
      "rules": {
       "conditions": [
        {
@@ -734,6 +764,7 @@
     {
      "id": "paragon_war_suits_elites",
      "printed": "You may field Paragon War Suits as Elite Choices.",
+     "printed_markup": "You may field <bb>Paragon War Suits</bb> as Elite Choices.",
      "role": {
       "conditions": [
        {
@@ -759,10 +790,12 @@
     "codex": "sisters_of_battle"
    },
    "text": "Restrictions\n\n- Your army must include 1 Castigator Tanks.\n- Your army must include 2 Immolator IFV.\n- Your army must include more Vehicle type units than any other type.\n\nBenefits\n\n- You may field Immolator IFV's as Troops choices.\n- You may field Castigator Tanks as Elite choices.\n- 1 Castigator Tank in your army may be selected to be your Warlord and fielded as a HQ instead of its normal Slot. This unit gains the Character special rule and +1 to its Ballistic Skill (BS) Characteristic.",
+   "text_markup": "Restrictions\n\n- Your army must include 1 <bb>Castigator Tanks</bb>.\n- Your army must include 2 <bb>Immolator IFV</bb>.\n- Your army must include more <bb>Vehicle</bb> type units than any other type.\n\nBenefits\n\n- You may field <bb>Immolator IFV's</bb> as Troops choices.\n- You may field <bb>Castigator Tanks</bb> as Elite choices.\n- 1 <bb>Castigator Tank</bb> in your army may be selected to be your Warlord and fielded as a HQ instead of its normal Slot. This unit gains the Character special rule and +1 to its Ballistic Skill (BS) Characteristic.",
    "restrictions": [
     {
      "id": "castigator_tank",
      "printed": "Your army must include 1 Castigator Tanks.",
+     "printed_markup": "Your army must include 1 <bb>Castigator Tanks</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -776,6 +809,7 @@
     {
      "id": "immolator_ifv",
      "printed": "Your army must include 2 Immolator IFV.",
+     "printed_markup": "Your army must include 2 <bb>Immolator IFV</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -789,6 +823,7 @@
     {
      "id": "more_vehicles",
      "printed": "Your army must include more Vehicle type units than any other type.",
+     "printed_markup": "Your army must include more <bb>Vehicle</bb> type units than any other type.",
      "scope": "detachment",
      "compare": {
       "more": [
@@ -886,6 +921,7 @@
     {
      "id": "immolator_troops",
      "printed": "You may field Immolator IFV's as Troops choices.",
+     "printed_markup": "You may field <bb>Immolator IFV's</bb> as Troops choices.",
      "role": {
       "conditions": [
        {
@@ -899,6 +935,7 @@
     {
      "id": "castigator_elites",
      "printed": "You may field Castigator Tanks as Elite choices.",
+     "printed_markup": "You may field <bb>Castigator Tanks</bb> as Elite choices.",
      "role": {
       "conditions": [
        {
@@ -912,6 +949,7 @@
     {
      "id": "castigator_warlord",
      "printed": "1 Castigator Tank in your army may be selected to be your Warlord and fielded as a HQ instead of its normal Slot.",
+     "printed_markup": "1 <bb>Castigator Tank</bb> in your army may be selected to be your Warlord and fielded as a HQ instead of its normal Slot.",
      "options": [
       {
        "book_options": "sisters_of_battle",
@@ -932,10 +970,12 @@
     "codex": "sisters_of_battle"
    },
    "text": "Restrictions\n\n- Your army must include a Missionary.\n- Your army must include 2 units of Sisters Repentia.\n- Your army may only include the following units:\n    - Sister Repentia.\n    - Preachers.\n    - Missionary.\n    - Rhino.\n    - Penitent Engine.\n    - Mortifiers.\n    - Sisters Novitiate Squad.\n\nBenefits\n\n- You may field Sisters Repentia as Troops Choices.\n- You may field Mortifiers as Elites choices.\n- Ignore the Decree Passive special rule on Preachers and Missionary units in your army.",
+   "text_markup": "Restrictions\n\n- Your army must include a <bb>Missionary</bb>.\n- Your army must include 2 units of <bb>Sisters Repentia</bb>.\n- Your army may only include the following units:\n    - <bb>Sister Repentia</bb>.\n    - <bb>Preachers</bb>.\n    - <bb>Missionary</bb>.\n    - <bb>Rhino</bb>.\n    - <bb>Penitent Engine</bb>.\n    - <bb>Mortifiers</bb>.\n    - <bb>Sisters Novitiate Squad</bb>.\n\nBenefits\n\n- You may field <bb>Sisters Repentia</bb> as Troops Choices.\n- You may field <bb>Mortifiers</bb> as Elites choices.\n- Ignore the Decree Passive special rule on <bb>Preachers</bb> and <bb>Missionary</bb> units in your army.",
    "restrictions": [
     {
      "id": "missionary",
      "printed": "Your army must include a Missionary.",
+     "printed_markup": "Your army must include a <bb>Missionary</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -949,6 +989,7 @@
     {
      "id": "sisters_repentia",
      "printed": "Your army must include 2 units of Sisters Repentia.",
+     "printed_markup": "Your army must include 2 units of <bb>Sisters Repentia</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -1001,6 +1042,7 @@
     {
      "id": "sisters_repentia_troops",
      "printed": "You may field Sisters Repentia as Troops Choices.",
+     "printed_markup": "You may field <bb>Sisters Repentia</bb> as Troops Choices.",
      "role": {
       "conditions": [
        {
@@ -1014,6 +1056,7 @@
     {
      "id": "mortifiers_elites",
      "printed": "You may field Mortifiers as Elites choices.",
+     "printed_markup": "You may field <bb>Mortifiers</bb> as Elites choices.",
      "role": {
       "conditions": [
        {
@@ -1027,6 +1070,7 @@
     {
      "id": "ignore_decree_passive",
      "printed": "Ignore the Decree Passive special rule on Preachers and Missionary units in your army.",
+     "printed_markup": "Ignore the Decree Passive special rule on <bb>Preachers</bb> and <bb>Missionary</bb> units in your army.",
      "suppress_rules": {
       "conditions": [
        {
@@ -1062,10 +1106,12 @@
     "codex": "sisters_of_battle"
    },
    "text": "Restrictions\n\n- Your army must include 2 units of Dominions.\n- Infantry units in your army must begin embarked in a Transport model or in reserve.\n- You may not include any Cult Ministorum units in your army.\n\nBenefits\n\n- You may field Dominions as Troops choices.\n- Immolator IFV may be fielded as Elite choices.\n- Transport units in your army gain the Scout special rule.",
+   "text_markup": "Restrictions\n\n- Your army must include 2 units of <bb>Dominions</bb>.\n- <bb>Infantry</bb> units in your army must begin embarked in a <rb>Transport</rb> model or in reserve.\n- You may not include any <rb>Cult Ministorum</rb> units in your army.\n\nBenefits\n\n- You may field <bb>Dominions</bb> as Troops choices.\n- <bb>Immolator IFV</bb> may be fielded as Elite choices.\n- <rb>Transport</rb> units in your army gain the Scout special rule.",
    "restrictions": [
     {
      "id": "dominions",
      "printed": "Your army must include 2 units of Dominions.",
+     "printed_markup": "Your army must include 2 units of <bb>Dominions</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -1079,6 +1125,7 @@
     {
      "id": "no_cult_ministorum",
      "printed": "You may not include any Cult Ministorum units in your army.",
+     "printed_markup": "You may not include any <rb>Cult Ministorum</rb> units in your army.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -1094,6 +1141,7 @@
     {
      "id": "dominions_troops",
      "printed": "You may field Dominions as Troops choices.",
+     "printed_markup": "You may field <bb>Dominions</bb> as Troops choices.",
      "role": {
       "conditions": [
        {
@@ -1107,6 +1155,7 @@
     {
      "id": "immolator_elites",
      "printed": "Immolator IFV may be fielded as Elite choices.",
+     "printed_markup": "<bb>Immolator IFV</bb> may be fielded as Elite choices.",
      "role": {
       "conditions": [
        {
@@ -1120,6 +1169,7 @@
     {
      "id": "transport_scout",
      "printed": "Transport units in your army gain the Scout special rule.",
+     "printed_markup": "<rb>Transport</rb> units in your army gain the Scout special rule.",
      "rules": {
       "conditions": [
        {
@@ -1139,6 +1189,9 @@
    "game_time": [
     "Infantry units in your army must begin embarked in a Transport model or in reserve."
    ],
+   "game_time_markup": [
+    "<bb>Infantry</bb> units in your army must begin embarked in a <rb>Transport</rb> model or in reserve."
+   ],
    "unencoded": []
   },
   {
@@ -1150,10 +1203,12 @@
     "codex": "sisters_of_battle"
    },
    "text": "Restrictions\n\n- Your army may only include units with the Cult Ministorum keywords.\n- Your army must include at least 1 Missionary or Preacher unit.\n\nBenefits\n\n- You gain access to the Zealous Congregation unit below. This unit is a Troops choice.\n- You gain access to the Redemptionists unit below. This unit is an Elite choice.\n- You gain access to the Iron Crawler unit below. This unit is a Heavy Support choice.",
+   "text_markup": "Restrictions\n\n- Your army may only include units with the <rb>Cult Ministorum</rb> keywords.\n- Your army must include at least 1 <bb>Missionary</bb> or <bb>Preacher</bb> unit.\n\nBenefits\n\n- You gain access to the <bb>Zealous Congregation</bb> unit below. This unit is a Troops choice.\n- You gain access to the <bb>Redemptionists</bb> unit below. This unit is an Elite choice.\n- You gain access to the <bb>Iron Crawler</bb> unit below. This unit is a Heavy Support choice.",
    "restrictions": [
     {
      "id": "only_cult_ministorum",
      "printed": "Your army may only include units with the Cult Ministorum keywords.",
+     "printed_markup": "Your army may only include units with the <rb>Cult Ministorum</rb> keywords.",
      "scope": "detachment",
      "every_unit": {
       "must": [
@@ -1166,6 +1221,7 @@
     {
      "id": "missionary_or_preacher",
      "printed": "Your army must include at least 1 Missionary or Preacher unit.",
+     "printed_markup": "Your army must include at least 1 <bb>Missionary</bb> or <bb>Preacher</bb> unit.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -1188,6 +1244,7 @@
     {
      "id": "zealous_congregation_unit",
      "printed": "You gain access to the Zealous Congregation unit below. This unit is a Troops choice.",
+     "printed_markup": "You gain access to the <bb>Zealous Congregation</bb> unit below. This unit is a Troops choice.",
      "unlocks": [
       "codex/sisters_of_battle/roster/zealous_congregation"
      ]
@@ -1195,6 +1252,7 @@
     {
      "id": "redemptionists_unit",
      "printed": "You gain access to the Redemptionists unit below. This unit is an Elite choice.",
+     "printed_markup": "You gain access to the <bb>Redemptionists</bb> unit below. This unit is an Elite choice.",
      "unlocks": [
       "codex/sisters_of_battle/roster/redemptionists"
      ]
@@ -1202,6 +1260,7 @@
     {
      "id": "iron_crawler_unit",
      "printed": "You gain access to the Iron Crawler unit below. This unit is a Heavy Support choice.",
+     "printed_markup": "You gain access to the <bb>Iron Crawler</bb> unit below. This unit is a Heavy Support choice.",
      "unlocks": [
       "codex/sisters_of_battle/roster/iron_crawler"
      ]

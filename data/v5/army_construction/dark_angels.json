@@ -1,5 +1,5 @@
 {
- "data_version": "ac2dd7dfbd893c10",
+ "data_version": "11863612dac91a16",
  "format": 1,
  "faction": "dark_angels",
  "codex": {
@@ -541,12 +541,14 @@
     {
      "id": "no_allied_detachment",
      "printed": "A Dark Angels army may not include an Allied detachment.",
+     "printed_markup": "A <rb>Dark Angels</rb> army may not include an Allied detachment.",
      "scope": "detachment",
      "no_allied_detachment": true
     },
     {
      "id": "no_chapter_master",
      "printed": "Dark Angels Space Marine Captains may not purchase the Chapter Master Upgrade.",
+     "printed_markup": "<rb>Dark Angels</rb> <bb>Space Marine Captains</bb> may not purchase the Chapter Master Upgrade.",
      "scope": "detachment",
      "forbidden_options": {
       "choices": [
@@ -562,6 +564,7 @@
      "page": 6,
      "url": "https://longwarindex.app/special_rules/ravenwing_talon_master/",
      "printed": "The Captain becomes the Jetbike type (gaining all relevant benefits) and may not purchase Jump Packs, Terminator Armor or a Bike.",
+     "printed_markup": "The Captain becomes the <bb>Jetbike</bb> type (gaining all relevant benefits) and may not purchase Jump Packs, Terminator Armor or a Bike.",
      "scope": "detachment",
      "excluded_choices": {
       "conditions": [
@@ -601,6 +604,7 @@
     {
      "id": "veteran_deathwing",
      "printed": "Dark Angels Veteran units gain the Deathwing special rule (see rules Appendix).",
+     "printed_markup": "<rb>Dark Angels Veteran</rb> units gain the Deathwing special rule (see rules Appendix).",
      "rules": {
       "conditions": [
        {
@@ -622,6 +626,7 @@
     {
      "id": "mounted_ravenwing",
      "printed": "Dark Angels Bike, Jetbike, Aircraft, Cavalry gain the Ravenwing special rule (see rules appendix).",
+     "printed_markup": "<rb>Dark Angels</rb> <bb>Bike</bb>, <bb>Jetbike</bb>, <bb>Aircraft</bb>, <bb>Cavalry</bb> gain the Ravenwing special rule (see rules appendix).",
      "rules": {
       "conditions": [
        {
@@ -658,6 +663,10 @@
     "Dark Angels Infantry, Vehicles & Walker units always count as controlling an Objective regardless of how many enemy models are contesting it.",
     "In addition, during deployment randomly select 1 enemy unit in your opponent's army with the Character special rule. If that model is slain in the Combat Phase by wound inflicted by a Dark Angels unit, the Dark Angels player gains D3 Victory points. If the chosen unit is slain by any other means or is not slain during the battle, the Dark Angels player loses D3 Victory Points."
    ],
+   "game_time_markup": [
+    "<rb>Dark Angels</rb> <bb>Infantry</bb>, <bb>Vehicles</bb> & <bb>Walker</bb> units always count as controlling an Objective regardless of how many enemy models are contesting it.",
+    "In addition, during deployment randomly select 1 enemy unit in your opponent's army with the Character special rule. If that model is slain in the Combat Phase by wound inflicted by a Dark Angels unit, the Dark Angels player gains D3 Victory points. If the chosen unit is slain by any other means or is not slain during the battle, the Dark Angels player loses D3 Victory Points."
+   ],
    "unencoded": []
   }
  ],
@@ -671,10 +680,12 @@
     "allegiance": "codex/dark_angels/allegiances/allegiance_dark_angels"
    },
    "text": "Restrictions\n\n- All units in your army must have the Veteran keyword or the Inner Circle special rule.\n- Your Warlord must be a Space Marine Captain upgraded to a Deathwing Strike Master or Belial, Master of the Deathwing.\n\nBenefits\n\n- You may field Deathwing Terminators as Troops choices.\n- Deathwing Knights become Limited: 2 per detachment.\n- You gain access to the following units (see below):\n    - Deathwing Command Squad.",
+   "text_markup": "Restrictions\n\n- All units in your army must have the <rb>Veteran</rb> keyword or the Inner Circle special rule.\n- Your Warlord must be a <bb>Space Marine Captain</bb> upgraded to a <bb>Deathwing Strike Master</bb> or <bb>Belial, Master of the Deathwing</bb>.\n\nBenefits\n\n- You may field <bb>Deathwing Terminators</bb> as Troops choices.\n- <bb>Deathwing Knights</bb> become Limited: 2 per detachment.\n- You gain access to the following units (see below):\n    - <bb>Deathwing Command Squad</bb>.",
    "restrictions": [
     {
      "id": "veteran_or_inner_circle",
      "printed": "All units in your army must have the Veteran keyword or the Inner Circle special rule.",
+     "printed_markup": "All units in your army must have the <rb>Veteran</rb> keyword or the Inner Circle special rule.",
      "scope": "detachment",
      "every_unit": {
       "must": [
@@ -698,6 +709,7 @@
     {
      "id": "warlord_strike_master_or_belial",
      "printed": "Your Warlord must be a Space Marine Captain upgraded to a Deathwing Strike Master or Belial, Master of the Deathwing.",
+     "printed_markup": "Your Warlord must be a <bb>Space Marine Captain</bb> upgraded to a <bb>Deathwing Strike Master</bb> or <bb>Belial, Master of the Deathwing</bb>.",
      "scope": "detachment",
      "warlord": {
       "conditions": [
@@ -722,6 +734,7 @@
     {
      "id": "deathwing_terminators_troops",
      "printed": "You may field Deathwing Terminators as Troops choices.",
+     "printed_markup": "You may field <bb>Deathwing Terminators</bb> as Troops choices.",
      "role": {
       "conditions": [
        {
@@ -735,6 +748,7 @@
     {
      "id": "deathwing_knights_limit",
      "printed": "Deathwing Knights become Limited: 2 per detachment.",
+     "printed_markup": "<bb>Deathwing Knights</bb> become Limited: 2 per detachment.",
      "limit": {
       "conditions": [
        {
@@ -765,10 +779,12 @@
     "allegiance": "codex/dark_angels/allegiances/allegiance_dark_angels"
    },
    "text": "Restrictions\n\n- Your army may only include Bike, Jetbike, Cavalry and Aircraft units.\n- Your warlord must be a Space Marine Captain upgraded to a Ravenwing Talon Master or Sammael, Master of the Ravenwing.\n\nBenefits\n\n- You may field Biker Squads as Troops choices.\n- You may field Nephilim Jet Fighters as Heavy Support Choices.\n- You may field Storm Speeders as Heavy Support choices.\n- You gain access to the following units (see below):\n    - Ravenwing Command Squad.",
+   "text_markup": "Restrictions\n\n- Your army may only include <bb>Bike</bb>, <bb>Jetbike</bb>, <bb>Cavalry</bb> and <bb>Aircraft</bb> units.\n- Your warlord must be a <bb>Space Marine Captain</bb> upgraded to a <bb>Ravenwing Talon Master</bb> or <bb>Sammael, Master of the Ravenwing</bb>.\n\nBenefits\n\n- You may field <bb>Biker Squads</bb> as Troops choices.\n- You may field <bb>Nephilim Jet Fighters</bb> as Heavy Support Choices.\n- You may field <bb>Storm Speeders</bb> as Heavy Support choices.\n- You gain access to the following units (see below):\n    - <bb>Ravenwing Command Squad</bb>.",
    "restrictions": [
     {
      "id": "only_mounted_units",
      "printed": "Your army may only include Bike, Jetbike, Cavalry and Aircraft units.",
+     "printed_markup": "Your army may only include <bb>Bike</bb>, <bb>Jetbike</bb>, <bb>Cavalry</bb> and <bb>Aircraft</bb> units.",
      "scope": "detachment",
      "every_unit": {
       "must": [
@@ -794,6 +810,7 @@
     {
      "id": "warlord_talon_master_or_sammael",
      "printed": "Your warlord must be a Space Marine Captain upgraded to a Ravenwing Talon Master or Sammael, Master of the Ravenwing.",
+     "printed_markup": "Your warlord must be a <bb>Space Marine Captain</bb> upgraded to a <bb>Ravenwing Talon Master</bb> or <bb>Sammael, Master of the Ravenwing</bb>.",
      "scope": "detachment",
      "warlord": {
       "conditions": [
@@ -818,6 +835,7 @@
     {
      "id": "biker_squads_troops",
      "printed": "You may field Biker Squads as Troops choices.",
+     "printed_markup": "You may field <bb>Biker Squads</bb> as Troops choices.",
      "role": {
       "conditions": [
        {
@@ -831,6 +849,7 @@
     {
      "id": "nephilim_heavy_support",
      "printed": "You may field Nephilim Jet Fighters as Heavy Support Choices.",
+     "printed_markup": "You may field <bb>Nephilim Jet Fighters</bb> as Heavy Support Choices.",
      "role": {
       "conditions": [
        {
@@ -844,6 +863,7 @@
     {
      "id": "storm_speeders_heavy_support",
      "printed": "You may field Storm Speeders as Heavy Support choices.",
+     "printed_markup": "You may field <bb>Storm Speeders</bb> as Heavy Support choices.",
      "role": {
       "conditions": [
        {

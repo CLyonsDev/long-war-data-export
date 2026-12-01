@@ -1,5 +1,5 @@
 {
- "data_version": "dce1ae28be2bd1fc",
+ "data_version": "1405baae0a10139e",
  "format": 1,
  "faction": "orks",
  "special_rules": [
@@ -14,6 +14,7 @@
     "universal_special_rules/preferred_enemy"
    ],
    "text": "Ork units in your army with this special rule have the Monster Hunter and Preferred Enemy (Beast) special rules.",
+   "text_markup": "<rb>Ork</rb> units in your army with this special rule have the Monster Hunter and Preferred Enemy (Beast) special rules.",
    "effects": {
     "rules": [
      {
@@ -61,6 +62,7 @@
     "universal_special_rules/relentless"
    ],
    "text": "A model with this upgrade gains the Battle Smith (1) and Relentless special rules. They gain the Mek Keyword.\n\n- A model with this upgrade may take one of the following:\n    - A Kustom Force Field (+15pts)\n    - A Tellyporta Blaster (+20pts)\n    - A Shokk Attack Gun if it is not equipped with Mega Armour (+20pts)\n    - A Kustom Mega Kannon (+15pts)\n    - A Tracktor Kannon (+10pts)\n    - A Dakkarig (+50pts)\n- A Big Mek may take a Shokk-Boosta (+10pts)",
+   "text_markup": "A model with this upgrade gains the Battle Smith (1) and Relentless special rules. They gain the <rb>Mek</rb> Keyword.\n\n- A model with this upgrade may take one of the following:\n    - A Kustom Force Field (+15pts)\n    - A Tellyporta Blaster (+20pts)\n    - A Shokk Attack Gun if it is not equipped with Mega Armour (+20pts)\n    - A Kustom Mega Kannon (+15pts)\n    - A Tracktor Kannon (+10pts)\n    - A Dakkarig (+50pts)\n- A Big Mek may take a Shokk-Boosta (+10pts)",
    "effects": {
     "keywords": [
      "Mek"
@@ -212,7 +214,8 @@
    "references": [
     "special_rules/pinning"
    ],
-   "text": "When an Ork unit with this special rule or any attached special rule would fail a Pinning or Panic test, you can inflict D3 wounds on the unit that failed the test. Saves may be taken against these wounds as normal (Armour & Invulnerable saves only). The unit is then considered to have passed the test."
+   "text": "When an Ork unit with this special rule or any attached special rule would fail a Pinning or Panic test, you can inflict D3 wounds on the unit that failed the test. Saves may be taken against these wounds as normal (Armour & Invulnerable saves only). The unit is then considered to have passed the test.",
+   "text_markup": "When an <rb>Ork</rb> unit with this special rule or any attached special rule would fail a Pinning or Panic test, you can inflict D3 wounds on the unit that failed the test. Saves may be taken against these wounds as normal (Armour & Invulnerable saves only). The unit is then considered to have passed the test."
   },
   {
    "id": "codex/orks/special_rules/bubble",
@@ -229,6 +232,7 @@
    "page": 41,
    "url": "https://longwarindex.app/special_rules/buzzgobs_dread_heads/",
    "text": "If your army includes a model with this special rule, you may include one Killa Kan or Deff Dread unit in your army without taking up a Force Organization Slot.",
+   "text_markup": "If your army includes a model with this special rule, you may include one <bb>Killa Kan</bb> or <bb>Deff Dread</bb> unit in your army without taking up a Force Organization Slot.",
    "effects": {
     "list_building": {
      "unslotted": {
@@ -256,6 +260,7 @@
    "page": 6,
    "url": "https://longwarindex.app/special_rules/da_biggest_and_da_strongest/",
    "text": "Your army may only include 1 unit with the Big Boss keyword.",
+   "text_markup": "Your army may only include 1 unit with the <rb>Big Boss</rb> keyword.",
    "effects": {
     "list_building": {
      "max_units_per_army": 1
@@ -268,7 +273,8 @@
    "kind": "datasheet",
    "page": 33,
    "url": "https://longwarindex.app/special_rules/da_red_gobbo_shall_return/",
-   "text": "When Da Red Gobbo is slain, select a single Grot model in a friendly Gretchin Mob unit you control. The Selected model is slain and a new Da Red Gobbo model is placed within 1\" of the slain model before it is removed from play. The new Da Red Gobbo may be elected to be Attached to a nearby eligible unit."
+   "text": "When Da Red Gobbo is slain, select a single Grot model in a friendly Gretchin Mob unit you control. The Selected model is slain and a new Da Red Gobbo model is placed within 1\" of the slain model before it is removed from play. The new Da Red Gobbo may be elected to be Attached to a nearby eligible unit.",
+   "text_markup": "When <bb>Da Red Gobbo</bb> is slain, select a single Grot model in a friendly <bb>Gretchin Mob</bb> unit you control. The Selected model is slain and a new <bb>Da Red Gobbo</bb> model is placed within 1\" of the slain model before it is removed from play. The new <bb>Da Red Gobbo</bb> may be elected to be Attached to a nearby eligible unit."
   },
   {
    "id": "codex/orks/special_rules/dare_devil_leadership",
@@ -309,7 +315,8 @@
    "references": [
     "special_rules/master_crafted"
    ],
-   "text": "If this unit is Warlord, select a single Walker or Titan type unit in your army to be his latest custom job. The selected unit gains the Master-Crafted special rule on all weapons it is equipped with."
+   "text": "If this unit is Warlord, select a single Walker or Titan type unit in your army to be his latest custom job. The selected unit gains the Master-Crafted special rule on all weapons it is equipped with.",
+   "text_markup": "If this unit is Warlord, select a single <bb>Walker</bb> or <bb>Titan</bb> type unit in your army to be his latest custom job. The selected unit gains the Master-Crafted special rule on all weapons it is equipped with."
   },
   {
    "id": "codex/orks/special_rules/drill_boss",
@@ -322,6 +329,7 @@
     "universal_special_rules/stubborn"
    ],
    "text": "If this unit is Warlord, all Storm Boyz units in your primary Detachment gain the Sudden Strike and Stubborn special rules.",
+   "text_markup": "If this unit is Warlord, all <bb>Storm Boyz</bb> units in your primary Detachment gain the Sudden Strike and Stubborn special rules.",
    "effects": {
     "while_warlord": {
      "rule_grants": [
@@ -395,6 +403,7 @@
    "page": 86,
    "url": "https://longwarindex.app/special_rules/garrison_orks/",
    "text": "Up to 10 Infantry models may embark in this fortification. Embarked Infantry models in this fortification can shoot and Fight in the shooting Phase and Combat Phase while embarked in this fortification as normal. All measurement and line of sight is measured from the fortifications hull.",
+   "text_markup": "Up to 10 <bb>Infantry</bb> models may embark in this fortification. Embarked Infantry models in this fortification can shoot and Fight in the shooting Phase and Combat Phase while embarked in this fortification as normal. All measurement and line of sight is measured from the fortifications hull.",
    "effects": {
     "garrison_capacity": {
      "n": 10,
@@ -411,6 +420,7 @@
    "page": 46,
    "url": "https://longwarindex.app/special_rules/gretchin_elite/",
    "text": "If your army includes a model with this Warlord Trait, all Gretchin Mob, Killa Kan, Grot Tanks and Grot Mega Tank units in your army gain +1 to the Weapon Skill (WS) and Ballistic Skill (BS).",
+   "text_markup": "If your army includes a model with this Warlord Trait, all <bb>Gretchin Mob</bb>, <bb>Killa Kan</bb>, <bb>Grot Tanks</bb> and <bb>Grot Mega Tank</bb> units in your army gain +1 to the Weapon Skill (WS) and Ballistic Skill (BS).",
    "effects": {
     "while_warlord": {
      "stat_grants": [
@@ -541,7 +551,8 @@
    "kind": "warlord_trait",
    "page": 47,
    "url": "https://longwarindex.app/special_rules/intimidating_motivation/",
-   "text": "Once per turn, when an Ork unit fails a Pinning or Panic test, it can be selected as a target for this ability. The selected Ork unit immediately passes the test."
+   "text": "Once per turn, when an Ork unit fails a Pinning or Panic test, it can be selected as a target for this ability. The selected Ork unit immediately passes the test.",
+   "text_markup": "Once per turn, when an <rb>Ork</rb> unit fails a Pinning or Panic test, it can be selected as a target for this ability. The selected <rb>Ork</rb> unit immediately passes the test."
   },
   {
    "id": "codex/orks/special_rules/mob_leader",
@@ -552,7 +563,8 @@
    "references": [
     "universal_special_rules/character"
    ],
-   "text": "The Grot Tank Kommander may join other units of Grot Tanks as a Character even though the Grot Tank Kommander is a Vehicle type unit."
+   "text": "The Grot Tank Kommander may join other units of Grot Tanks as a Character even though the Grot Tank Kommander is a Vehicle type unit.",
+   "text_markup": "The Grot Tank Kommander may join other units of <bb>Grot Tanks</bb> as a Character even though the Grot Tank Kommander is a <bb>Vehicle</bb> type unit."
   },
   {
    "id": "codex/orks/special_rules/pain_boss",
@@ -606,7 +618,8 @@
    "kind": "warlord_trait",
    "page": 49,
    "url": "https://longwarindex.app/special_rules/prophet_of_gork_and_mork/",
-   "text": "Friendly Ork units that can draw visibility to this unit may use this units Leadership (LD) characteristic. While This unit is alive and, on the Battlefield, all Goff units in your army re-roll all to hit rolls in the Combat Phase."
+   "text": "Friendly Ork units that can draw visibility to this unit may use this units Leadership (LD) characteristic. While This unit is alive and, on the Battlefield, all Goff units in your army re-roll all to hit rolls in the Combat Phase.",
+   "text_markup": "Friendly <rb>Ork</rb> units that can draw visibility to this unit may use this units Leadership (LD) characteristic. While This unit is alive and, on the Battlefield, all <rb>Goff</rb> units in your army re-roll all to hit rolls in the Combat Phase."
   },
   {
    "id": "codex/orks/special_rules/red_skull_kommandos",
@@ -618,6 +631,7 @@
     "universal_special_rules/preferred_enemy"
    ],
    "text": "If this unit is your Warlord, all Kommando units in your primary Detachment gains the Preferred Enemy (Infantry) Special Rule.",
+   "text_markup": "If this unit is your Warlord, all <bb>Kommando</bb> units in your primary Detachment gains the Preferred Enemy (Infantry) Special Rule.",
    "effects": {
     "while_warlord": {
      "rule_grants": [
@@ -689,7 +703,8 @@
    "kind": "weapon",
    "page": 13,
    "url": "https://longwarindex.app/special_rules/trackta_beam/",
-   "text": "Instead of rolling to hit, after you have selected a target for this weapon, you may move that target unit anywhere on the board up to the target units Initiative (I) characteristic. After completing this move, the target must make a Dangerous Terrain test. Aircraft type units targeted by this weapon take an automatic Penetrating hit. The Penetrating hit is resolved with +2 to the dice roll on the vehicle damage chart."
+   "text": "Instead of rolling to hit, after you have selected a target for this weapon, you may move that target unit anywhere on the board up to the target units Initiative (I) characteristic. After completing this move, the target must make a Dangerous Terrain test. Aircraft type units targeted by this weapon take an automatic Penetrating hit. The Penetrating hit is resolved with +2 to the dice roll on the vehicle damage chart.",
+   "text_markup": "Instead of rolling to hit, after you have selected a target for this weapon, you may move that target unit anywhere on the board up to the target units Initiative (I) characteristic. After completing this move, the target must make a Dangerous Terrain test. <bb>Aircraft</bb> type units targeted by this weapon take an automatic Penetrating hit. The Penetrating hit is resolved with +2 to the dice roll on the vehicle damage chart."
   },
   {
    "id": "codex/orks/special_rules/transport_battlewagon",
@@ -699,6 +714,7 @@
    "page": 68,
    "url": "https://longwarindex.app/special_rules/transport_battlewagon/",
    "text": "This model can transport 22 Infantry models within it.",
+   "text_markup": "This model can transport 22 <bb>Infantry</bb> models within it.",
    "effects": {
     "transport_capacity": {
      "type": "shared",
@@ -717,6 +733,7 @@
    "page": 66,
    "url": "https://longwarindex.app/special_rules/transport_big_trukk/",
    "text": "This model can transport 16 Infantry models within it.",
+   "text_markup": "This model can transport 16 <bb>Infantry</bb> models within it.",
    "effects": {
     "transport_capacity": {
      "type": "shared",
@@ -735,6 +752,7 @@
    "page": 67,
    "url": "https://longwarindex.app/special_rules/transport_chinork/",
    "text": "This unit can transport 12 Infantry models.",
+   "text_markup": "This unit can transport 12 <bb>Infantry</bb> models.",
    "effects": {
     "transport_capacity": {
      "type": "shared",
@@ -753,6 +771,7 @@
    "page": 85,
    "url": "https://longwarindex.app/special_rules/transport_gargantuan_squiggoth/",
    "text": "This unit can transport 20 Infantry models.",
+   "text_markup": "This unit can transport 20 <bb>Infantry</bb> models.",
    "effects": {
     "transport_capacity": {
      "type": "shared",
@@ -771,6 +790,7 @@
    "page": 82,
    "url": "https://longwarindex.app/special_rules/transport_gork_morkanaut/",
    "text": "This unit can transport 6 Infantry models.",
+   "text_markup": "This unit can transport 6 <bb>Infantry</bb> models.",
    "effects": {
     "transport_capacity": {
      "type": "shared",
@@ -789,6 +809,7 @@
    "page": 80,
    "url": "https://longwarindex.app/special_rules/transport_hunta_rig/",
    "text": "This unit can transport 15 Infantry models.",
+   "text_markup": "This unit can transport 15 <bb>Infantry</bb> models.",
    "effects": {
     "transport_capacity": {
      "type": "shared",
@@ -807,6 +828,7 @@
    "page": 81,
    "url": "https://longwarindex.app/special_rules/transport_kill_rig/",
    "text": "This unit can transport 10 Infantry models.",
+   "text_markup": "This unit can transport 10 <bb>Infantry</bb> models.",
    "effects": {
     "transport_capacity": {
      "type": "shared",
@@ -825,6 +847,7 @@
    "page": 84,
    "url": "https://longwarindex.app/special_rules/transport_kill_tank/",
    "text": "This unit can transport 6 Infantry models.",
+   "text_markup": "This unit can transport 6 <bb>Infantry</bb> models.",
    "effects": {
     "transport_capacity": {
      "type": "shared",
@@ -843,6 +866,7 @@
    "page": 31,
    "url": "https://longwarindex.app/special_rules/transport_mek_stompa/",
    "text": "This unit can transport 15 Infantry models.",
+   "text_markup": "This unit can transport 15 <bb>Infantry</bb> models.",
    "effects": {
     "transport_capacity": {
      "type": "shared",
@@ -861,6 +885,7 @@
    "page": 59,
    "url": "https://longwarindex.app/special_rules/transport_mekboy_junka/",
    "text": "This model can transport 5 Infantry models within it.",
+   "text_markup": "This model can transport 5 <bb>Infantry</bb> models within it.",
    "effects": {
     "transport_capacity": {
      "type": "shared",
@@ -879,6 +904,7 @@
    "page": 79,
    "url": "https://longwarindex.app/special_rules/transport_squiggoth/",
    "text": "This unit can transport 12 Infantry models.",
+   "text_markup": "This unit can transport 12 <bb>Infantry</bb> models.",
    "effects": {
     "transport_capacity": {
      "type": "shared",
@@ -897,6 +923,7 @@
    "page": 30,
    "url": "https://longwarindex.app/special_rules/transport_stompa/",
    "text": "This unit can transport 15 Infantry models.",
+   "text_markup": "This unit can transport 15 <bb>Infantry</bb> models.",
    "effects": {
     "transport_capacity": {
      "type": "shared",
@@ -915,6 +942,7 @@
    "page": 65,
    "url": "https://longwarindex.app/special_rules/transport_trukk/",
    "text": "This model can transport 12 Infantry models within it.",
+   "text_markup": "This model can transport 12 <bb>Infantry</bb> models within it.",
    "effects": {
     "transport_capacity": {
      "type": "shared",
@@ -944,7 +972,8 @@
     "universal_special_rules/fleet",
     "universal_special_rules/furious_charge"
    ],
-   "text": "If this unit is your Warlord, you may declare a WAAAGH! Once per game at the start of your turn. This unit must be on the Battlefield or embarked on a Transport to activate this effect. Until the start of your next turn, all Ork [Klan] units gain the Stubborn, Fleet and Furious Charge special rules."
+   "text": "If this unit is your Warlord, you may declare a WAAAGH! Once per game at the start of your turn. This unit must be on the Battlefield or embarked on a Transport to activate this effect. Until the start of your next turn, all Ork [Klan] units gain the Stubborn, Fleet and Furious Charge special rules.",
+   "text_markup": "If this unit is your Warlord, you may declare a WAAAGH! Once per game at the start of your turn. This unit must be on the Battlefield or embarked on a Transport to activate this effect. Until the start of your next turn, all Ork <rb>[Klan]</rb> units gain the Stubborn, Fleet and Furious Charge special rules."
   },
   {
    "id": "codex/orks/special_rules/waaagh_banner_nob",
@@ -953,6 +982,7 @@
    "page": 39,
    "url": "https://longwarindex.app/special_rules/waaagh_banner_nob/",
    "text": "A model with this upgrade gains a Power Stabba. All friendly Ork units within 12\" count as inflicting 1 additional Wound for the purposes of determining who won Combat.",
+   "text_markup": "A model with this upgrade gains a Power Stabba. All friendly <rb>Ork</rb> units within 12\" count as inflicting 1 additional Wound for the purposes of determining who won Combat.",
    "effects": {
     "items": [
      {
@@ -968,7 +998,8 @@
    "kind": "datasheet",
    "page": 60,
    "url": "https://longwarindex.app/special_rules/weapon_platform/",
-   "text": "This unit may not Embark on Transports."
+   "text": "This unit may not Embark on Transports.",
+   "text_markup": "This unit may not Embark on <rb>Transports</rb>."
   },
   {
    "id": "codex/orks/special_rules/weird_boy",
@@ -1063,7 +1094,8 @@
    "references": [
     "special_rules/arcing"
    ],
-   "text": "All Ork units change their [Klan] keyword to Bad Moons. All units with the Bad Moons Keyword gain the Allegiance: Bad Moons special rule. The Allegiance: Bad Moons special rule consists of the following rules:\n\n- Armed to da Teef: All Bad Moons Infantry, Walker, Jetbike, Cavalry & Bike units gain the Arcing (6+) special rule in the Shooting Phase on all Shooting weapons they are equipped with while targeting an enemy within 12\".\n- Pretentchas Gitz: A Bad Moons army may not take any allied detachments."
+   "text": "All Ork units change their [Klan] keyword to Bad Moons. All units with the Bad Moons Keyword gain the Allegiance: Bad Moons special rule. The Allegiance: Bad Moons special rule consists of the following rules:\n\n- Armed to da Teef: All Bad Moons Infantry, Walker, Jetbike, Cavalry & Bike units gain the Arcing (6+) special rule in the Shooting Phase on all Shooting weapons they are equipped with while targeting an enemy within 12\".\n- Pretentchas Gitz: A Bad Moons army may not take any allied detachments.",
+   "text_markup": "All <rb>Ork</rb> units change their <rb>[Klan]</rb> keyword to <rb>Bad Moons</rb>. All units with the <rb>Bad Moons</rb> Keyword gain the Allegiance: Bad Moons special rule. The Allegiance: Bad Moons special rule consists of the following rules:\n\n- Armed to da Teef: All <rb>Bad Moons</rb> <bb>Infantry, Walker, Jetbike, Cavalry</bb> & <bb>Bike</bb> units gain the Arcing (6+) special rule in the Shooting Phase on all Shooting weapons they are equipped with while targeting an enemy within 12\".\n- Pretentchas Gitz: A <rb>Bad Moons</rb> army may not take any allied detachments."
   },
   {
    "id": "codex/orks/allegiances/blood_axes",
@@ -1074,7 +1106,8 @@
    "references": [
     "universal_special_rules/skirmisher"
    ],
-   "text": "All Ork units change their [Klan] keyword to Blood Axes. All units with the Blood Axes Keyword gain the Allegiance: Blood Axes special rule. The Allegiance: Blood Axes special rule consists of the following rules:\n\n- Smart Boyz: All Blood Axe Infantry, Jetbike, Cavalry & Bike units in your army gain the Skirmisher special rule.\n- Da Plan Ladz: Your army must include at least 1 unit of Kommandos for every 1000pts."
+   "text": "All Ork units change their [Klan] keyword to Blood Axes. All units with the Blood Axes Keyword gain the Allegiance: Blood Axes special rule. The Allegiance: Blood Axes special rule consists of the following rules:\n\n- Smart Boyz: All Blood Axe Infantry, Jetbike, Cavalry & Bike units in your army gain the Skirmisher special rule.\n- Da Plan Ladz: Your army must include at least 1 unit of Kommandos for every 1000pts.",
+   "text_markup": "All <rb>Ork</rb> units change their <rb>[Klan]</rb> keyword to <rb>Blood Axes</rb>. All units with the <rb>Blood Axes</rb> Keyword gain the Allegiance: Blood Axes special rule. The Allegiance: Blood Axes special rule consists of the following rules:\n\n- Smart Boyz: All <rb>Blood Axe</rb> <bb>Infantry, Jetbike, Cavalry</bb> & <bb>Bike</bb> units in your army gain the Skirmisher special rule.\n- Da Plan Ladz: Your army must include at least 1 unit of <bb>Kommandos</bb> for every 1000pts."
   },
   {
    "id": "codex/orks/allegiances/death_skullz",
@@ -1085,7 +1118,8 @@
    "references": [
     "special_rules/pinning"
    ],
-   "text": "All Ork units change their [Klan] keyword to Death Skullz. All units with the Death Skullz Keyword gain the Allegiance: Death Skullz special rule. The Allegiance: Death Skullz special rule consists of the following rules:\n\n- Lucky Blue Gitz: All Death Skullz Infantry, Walker, Jetbike, Cavalry & Bike units have a 6+ Invulnerable save.\n- Diz is ours! Zog off!: If a Death Skullz unit is contesting an objective. It may not make any 6.2 - Retreat moves. If the unit would Panic while within 6\" of an Objective marker, it instead does not, and is Pinned instead."
+   "text": "All Ork units change their [Klan] keyword to Death Skullz. All units with the Death Skullz Keyword gain the Allegiance: Death Skullz special rule. The Allegiance: Death Skullz special rule consists of the following rules:\n\n- Lucky Blue Gitz: All Death Skullz Infantry, Walker, Jetbike, Cavalry & Bike units have a 6+ Invulnerable save.\n- Diz is ours! Zog off!: If a Death Skullz unit is contesting an objective. It may not make any 6.2 - Retreat moves. If the unit would Panic while within 6\" of an Objective marker, it instead does not, and is Pinned instead.",
+   "text_markup": "All <rb>Ork</rb> units change their <rb>[Klan]</rb> keyword to <rb>Death Skullz</rb>. All units with the <rb>Death Skullz</rb> Keyword gain the Allegiance: Death Skullz special rule. The Allegiance: Death Skullz special rule consists of the following rules:\n\n- Lucky Blue Gitz: All <rb>Death Skullz</rb> <bb>Infantry, Walker, Jetbike, Cavalry</bb> & <bb>Bike</bb> units have a 6+ Invulnerable save.\n- Diz is ours! Zog off!: If a <rb>Death Skullz</rb> unit is contesting an objective. It may not make any 6.2 - Retreat moves. If the unit would Panic while within 6\" of an Objective marker, it instead does not, and is Pinned instead."
   },
   {
    "id": "codex/orks/allegiances/evil_sunz",
@@ -1097,7 +1131,8 @@
     "universal_special_rules/skilled_rider",
     "universal_special_rules/sprint"
    ],
-   "text": "All Ork units change their [Klan] keyword to Evil Sunz. All units with the Evil Sunz Keyword gain the Allegiance: Evil Sunz special rule. The Allegiance: Evil Sunz special rule consists of the following rules:\n\n- Stunt Driva's!: Evil Sunz units with the Vehicle, Aircraft, Jetbike, Bike or Cavalry type gain the Skilled Rider special rule. All other Evil Sunz units gain the Sprint (1) special rule.\n- Gotta go Fasta: Your army must include more Bikes and Vehicles type units than Infantry type units."
+   "text": "All Ork units change their [Klan] keyword to Evil Sunz. All units with the Evil Sunz Keyword gain the Allegiance: Evil Sunz special rule. The Allegiance: Evil Sunz special rule consists of the following rules:\n\n- Stunt Driva's!: Evil Sunz units with the Vehicle, Aircraft, Jetbike, Bike or Cavalry type gain the Skilled Rider special rule. All other Evil Sunz units gain the Sprint (1) special rule.\n- Gotta go Fasta: Your army must include more Bikes and Vehicles type units than Infantry type units.",
+   "text_markup": "All <rb>Ork</rb> units change their <rb>[Klan]</rb> keyword to <rb>Evil Sunz</rb>. All units with the <rb>Evil Sunz</rb> Keyword gain the Allegiance: Evil Sunz special rule. The Allegiance: Evil Sunz special rule consists of the following rules:\n\n- Stunt Driva's!: <rb>Evil Sunz</rb> units with the <bb>Vehicle, Aircraft, Jetbike, Bike</bb> or <bb>Cavalry</bb> type gain the Skilled Rider special rule. All other <rb>Evil Sunz</rb> units gain the Sprint (1) special rule.\n- Gotta go Fasta: Your army must include more <bb>Bikes</bb> and <bb>Vehicles</bb> type units than <bb>Infantry</bb> type units."
   },
   {
    "id": "codex/orks/allegiances/goffs",
@@ -1108,7 +1143,8 @@
    "references": [
     "universal_special_rules/hatred"
    ],
-   "text": "All Ork units change their [Klan] keyword to Goffs. All units with the Goffs Keyword gain the Allegiance: Goffs special rule. The Allegiance: Goffs special rule consists of the following rules:\n\n- Rowdy Fighters: Goff Infantry, Walker, Jetbike, Cavalry & Bike units gain the Hatred special rule.\n- No Muckin About!: Goff units may never set to 8.1.1 - Overwatch or 8.1.2 - Smoke."
+   "text": "All Ork units change their [Klan] keyword to Goffs. All units with the Goffs Keyword gain the Allegiance: Goffs special rule. The Allegiance: Goffs special rule consists of the following rules:\n\n- Rowdy Fighters: Goff Infantry, Walker, Jetbike, Cavalry & Bike units gain the Hatred special rule.\n- No Muckin About!: Goff units may never set to 8.1.1 - Overwatch or 8.1.2 - Smoke.",
+   "text_markup": "All <rb>Ork</rb> units change their <rb>[Klan]</rb> keyword to <rb>Goffs</rb>. All units with the <rb>Goffs</rb> Keyword gain the Allegiance: Goffs special rule. The Allegiance: Goffs special rule consists of the following rules:\n\n- Rowdy Fighters: <rb>Goff</rb> <bb>Infantry, Walker, Jetbike, Cavalry</bb> & <bb>Bike</bb> units gain the Hatred special rule.\n- No Muckin About!: <rb>Goff</rb> units may never set to 8.1.1 - Overwatch or 8.1.2 - Smoke."
   },
   {
    "id": "codex/orks/allegiances/snake_bites",
@@ -1119,7 +1155,8 @@
    "references": [
     "universal_special_rules/zealot"
    ],
-   "text": "All Ork units change their [Klan] keyword to Snake Bites. All units with the Snake Bites Keyword gain the Allegiance: Snake Bites special rule. The Allegiance: Snake Bites special rule consists of the following rules:\n\n- Savage Ferocity: Snake Bites Infantry, Jetbike, Cavalry & Bike units gain the Zealot special rule.\n- Da Old Ways: Enemy units have +1 to all rolls to Penetrate Snake Bites Vehicles, Aircraft, Knights and Titan type units."
+   "text": "All Ork units change their [Klan] keyword to Snake Bites. All units with the Snake Bites Keyword gain the Allegiance: Snake Bites special rule. The Allegiance: Snake Bites special rule consists of the following rules:\n\n- Savage Ferocity: Snake Bites Infantry, Jetbike, Cavalry & Bike units gain the Zealot special rule.\n- Da Old Ways: Enemy units have +1 to all rolls to Penetrate Snake Bites Vehicles, Aircraft, Knights and Titan type units.",
+   "text_markup": "All <rb>Ork</rb> units change their <rb>[Klan]</rb> keyword to <rb>Snake Bites</rb>. All units with the <rb>Snake Bites</rb> Keyword gain the Allegiance: Snake Bites special rule. The Allegiance: Snake Bites special rule consists of the following rules:\n\n- Savage Ferocity: <rb>Snake Bites</rb> <bb>Infantry, Jetbike, Cavalry</bb> & <bb>Bike</bb> units gain the Zealot special rule.\n- Da Old Ways: Enemy units have +1 to all rolls to Penetrate <rb>Snake Bites</rb> <bb>Vehicles, Aircraft, Knights</bb> and <bb>Titan</bb> type units."
   }
  ]
 }

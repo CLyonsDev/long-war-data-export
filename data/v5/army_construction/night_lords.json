@@ -1,5 +1,5 @@
 {
- "data_version": "b9f8065f7b9f63f1",
+ "data_version": "620ff1bdb5a925e6",
  "format": 1,
  "faction": "night_lords",
  "codex": {
@@ -399,6 +399,7 @@
     {
      "id": "no_marks_but_undivided",
      "printed": "Night Lords units in your army may not take Marks of Chaos unless it is Mark of Chaos Undivided.",
+     "printed_markup": "<rb>Night Lords</rb> units in your army may not take Marks of Chaos unless it is Mark of Chaos Undivided.",
      "scope": "detachment",
      "forbidden_options": {
       "items": [
@@ -441,10 +442,12 @@
     "allegiance": "codex/night_lords/allegiances/allegiance_night_lords"
    },
    "text": "Requirements\n\n- Your army must include at least 1 Chaos Lord.\n- Each Infantry unit in your army that does not have the Character special rule must include at least 10 models in each unit.\n- Your army must contain more Infantry units that Vehicle units.\n\nBenefits\n\n- Night Fighting is automatically in effect this battle, even if your Battle Pack does not include Night Fighting. You may determine if its Dawn or Dusk. If your opponent can also force Night Fighting, roll off to determine who will select the type of Night Fighting effect this battle.\n- You may field Night Raptors as Troops choices.\n- You may gain 1 additional Flyer Slot per 1,000pts.\n- Any Infantry unit in your army which contains 10 or more models may purchase Trophies of Judgement for 15pts.",
+   "text_markup": "Requirements\n\n- Your army must include at least 1 <bb>Chaos Lord</bb>.\n- Each <bb>Infantry</bb> unit in your army that does not have the Character special rule must include at least 10 models in each unit.\n- Your army must contain more <bb>Infantry</bb> units that <bb>Vehicle</bb> units.\n\nBenefits\n\n- Night Fighting is automatically in effect this battle, even if your Battle Pack does not include Night Fighting. You may determine if its Dawn or Dusk. If your opponent can also force Night Fighting, roll off to determine who will select the type of Night Fighting effect this battle.\n- You may field <bb>Night Raptors</bb> as Troops choices.\n- You may gain 1 additional Flyer Slot per 1,000pts.\n- Any <bb>Infantry</bb> unit in your army which contains 10 or more models may purchase Trophies of Judgement for 15pts.",
    "restrictions": [
     {
      "id": "chaos_lord_unit",
      "printed": "Your army must include at least 1 Chaos Lord.",
+     "printed_markup": "Your army must include at least 1 <bb>Chaos Lord</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -458,6 +461,7 @@
     {
      "id": "more_infantry_than_vehicles",
      "printed": "Your army must contain more Infantry units that Vehicle units.",
+     "printed_markup": "Your army must contain more <bb>Infantry</bb> units that <bb>Vehicle</bb> units.",
      "scope": "detachment",
      "compare": {
       "more": [
@@ -477,6 +481,7 @@
     {
      "id": "infantry_units_ten_models",
      "printed": "Each Infantry unit in your army that does not have the Character special rule must include at least 10 models in each unit.",
+     "printed_markup": "Each <bb>Infantry</bb> unit in your army that does not have the Character special rule must include at least 10 models in each unit.",
      "scope": "detachment",
      "every_unit": {
       "of": [
@@ -505,6 +510,7 @@
     {
      "id": "night_raptors_troops",
      "printed": "You may field Night Raptors as Troops choices.",
+     "printed_markup": "You may field <bb>Night Raptors</bb> as Troops choices.",
      "role": {
       "conditions": [
        {
@@ -530,6 +536,7 @@
     {
      "id": "infantry_trophies_of_judgement",
      "printed": "Any Infantry unit in your army which contains 10 or more models may purchase Trophies of Judgement for 15pts.",
+     "printed_markup": "Any <bb>Infantry</bb> unit in your army which contains 10 or more models may purchase Trophies of Judgement for 15pts.",
      "options": [
       {
        "book_options": "night_lords",
@@ -552,10 +559,12 @@
     "allegiance": "codex/night_lords/allegiances/allegiance_night_lords"
    },
    "text": "Requirements\n\n- Your army must include at least 1 Chaos Lord upgraded with Nostromo Nobility.\n- Your Warlord must have the Nostromo Nobility upgrade.\n- Your army may not include units with the Unique Keyword.\n- Your army must include at least 2 units of Contekar Terminators.\n\nBenefits\n\n- You may field Contekar Terminators as Troops choices.\n- Any unit in your army except for Inductii may purchase the Nostromo Nobility upgrade for 25pts.\n- Contemptor Dreadnoughts may purchase Trophies of Judgement for 15pts.",
+   "text_markup": "Requirements\n\n- Your army must include at least 1 <bb>Chaos Lord</bb> upgraded with Nostromo Nobility.\n- Your Warlord must have the Nostromo Nobility upgrade.\n- Your army may not include units with the <rb>Unique</rb> Keyword.\n- Your army must include at least 2 units of <bb>Contekar Terminators</bb>.\n\nBenefits\n\n- You may field <bb>Contekar Terminators</bb> as Troops choices.\n- Any unit in your army except for <bb>Inductii</bb> may purchase the Nostromo Nobility upgrade for 25pts.\n- <bb>Contemptor Dreadnoughts</bb> may purchase Trophies of Judgement for 15pts.",
    "restrictions": [
     {
      "id": "chaos_lord_nostromo_nobility",
      "printed": "Your army must include at least 1 Chaos Lord upgraded with Nostromo Nobility.",
+     "printed_markup": "Your army must include at least 1 <bb>Chaos Lord</bb> upgraded with Nostromo Nobility.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -590,6 +599,7 @@
     {
      "id": "no_unique_keyword",
      "printed": "Your army may not include units with the Unique Keyword.",
+     "printed_markup": "Your army may not include units with the <rb>Unique</rb> Keyword.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -603,6 +613,7 @@
     {
      "id": "contekar_terminators_units",
      "printed": "Your army must include at least 2 units of Contekar Terminators.",
+     "printed_markup": "Your army must include at least 2 units of <bb>Contekar Terminators</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -618,6 +629,7 @@
     {
      "id": "contekar_terminators_troops",
      "printed": "You may field Contekar Terminators as Troops choices.",
+     "printed_markup": "You may field <bb>Contekar Terminators</bb> as Troops choices.",
      "role": {
       "conditions": [
        {
@@ -631,6 +643,7 @@
     {
      "id": "nostromo_nobility_any_unit",
      "printed": "Any unit in your army except for Inductii may purchase the Nostromo Nobility upgrade for 25pts.",
+     "printed_markup": "Any unit in your army except for <bb>Inductii</bb> may purchase the Nostromo Nobility upgrade for 25pts.",
      "options": [
       {
        "book_options": "night_lords",
@@ -641,6 +654,7 @@
     {
      "id": "contemptor_dreadnoughts_trophies_of_judgement",
      "printed": "Contemptor Dreadnoughts may purchase Trophies of Judgement for 15pts.",
+     "printed_markup": "<bb>Contemptor Dreadnoughts</bb> may purchase Trophies of Judgement for 15pts.",
      "options": [
       {
        "book_options": "night_lords",
@@ -661,6 +675,7 @@
     "allegiance": "codex/night_lords/allegiances/allegiance_night_lords"
    },
    "text": "Requirements\n\n- Your army must include either:\n    - Vandred Anrathi, the Exalted.\n    - Or Talos Valcoran, The Soul Hunter.\n- Your army may not include Krieg Acerbus or Decimus, Prophet of the 8th Legion.\n- Your army must include at least 1 unit of Atramentar.\n\nBenefits\n\n- Units in your army with the Deep Strike special rule may re-roll the result when determining of they will arrive and scatter.\n- You may field Storm Eagle Gunships as a Dedicated Transport.\n- You may field 1 Atramentar unit without taking up a Force Organization Slot which does not count towards the Limit: 1 Per Detachment special rule of the unit.",
+   "text_markup": "Requirements\n\n- Your army must include either:\n    - <bb>Vandred Anrathi, the Exalted</bb>.\n    - Or <bb>Talos Valcoran, The Soul Hunter</bb>.\n- Your army may not include <bb>Krieg Acerbus</bb> or <bb>Decimus, Prophet of the 8th Legion</bb>.\n- Your army must include at least 1 unit of <bb>Atramentar</bb>.\n\nBenefits\n\n- Units in your army with the Deep Strike special rule may re-roll the result when determining of they will arrive and scatter.\n- You may field <bb>Storm Eagle Gunships</bb> as a Dedicated Transport.\n- You may field 1 <bb>Atramentar</bb> unit without taking up a Force Organization Slot which does not count towards the Limit: 1 Per Detachment special rule of the unit.",
    "restrictions": [
     {
      "id": "vandred_or_talos",
@@ -685,6 +700,7 @@
     {
      "id": "no_krieg_or_decimus",
      "printed": "Your army may not include Krieg Acerbus or Decimus, Prophet of the 8th Legion.",
+     "printed_markup": "Your army may not include <bb>Krieg Acerbus</bb> or <bb>Decimus, Prophet of the 8th Legion</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -705,6 +721,7 @@
     {
      "id": "atramentar_unit",
      "printed": "Your army must include at least 1 unit of Atramentar.",
+     "printed_markup": "Your army must include at least 1 unit of <bb>Atramentar</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -720,6 +737,7 @@
     {
      "id": "storm_eagle_dedicated_transport",
      "printed": "You may field Storm Eagle Gunships as a Dedicated Transport.",
+     "printed_markup": "You may field <bb>Storm Eagle Gunships</bb> as a Dedicated Transport.",
      "role": {
       "conditions": [
        {
@@ -733,6 +751,7 @@
     {
      "id": "atramentar_unslotted",
      "printed": "You may field 1 Atramentar unit without taking up a Force Organization Slot which does not count towards the Limit: 1 Per Detachment special rule of the unit.",
+     "printed_markup": "You may field 1 <bb>Atramentar</bb> unit without taking up a Force Organization Slot which does not count towards the Limit: 1 Per Detachment special rule of the unit.",
      "unslotted": {
       "conditions": [
        {

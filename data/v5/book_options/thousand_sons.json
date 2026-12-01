@@ -1,5 +1,5 @@
 {
- "data_version": "f184af15c6d73bbd",
+ "data_version": "8b31de29786175e5",
  "format": 1,
  "faction": "thousand_sons",
  "groups": [
@@ -188,7 +188,8 @@
       }
      ]
     }
-   ]
+   ],
+   "printed_markup": "One unit in your army with the Character & Psyker (x) special rule that does not have the <rb>Unique</rb> keyword and no other Relic Wargear may purchase this relic."
   },
   {
    "id": "warlord_traits",
@@ -286,13 +287,14 @@
       }
      ]
     }
-   ]
+   ],
+   "printed_markup": "Units with Allegiance: Thousand Sons have access to the Warlord traits in this supplement. One <rb>Thousand Sons</rb> unit in your army with the Character special rule may be selected as a warlord. A warlord may purchase a single Warlord Trait for free."
   },
   {
    "id": "arcana_psychic_powers",
    "kind": "psychic_powers",
-   "label": "All Thousand Sons units with the Psyker (x) special rule may purchase Psychic Powers from the following Discipline.",
-   "printed": "All Thousand Sons units with the Psyker (x) special rule may purchase Psychic Powers from the following Discipline.",
+   "label": "All Daemon Prince & Thousand Sons units in your army with the Psyker (x) special rule may purchase Psychic Powers from the following Discipline.",
+   "printed": "All Daemon Prince & Thousand Sons units in your army with the Psyker (x) special rule may purchase Psychic Powers from the following Discipline.",
    "name": "Arcana Psychic Discipline",
    "page": 6,
    "url": "https://longwarindex.app/codex/thousand_sons/powers/",
@@ -303,7 +305,14 @@
     "scope": "model",
     "conditions": [
      {
-      "keyword": "Thousand Sons"
+      "any_of": [
+       {
+        "keyword": "Daemon Prince"
+       },
+       {
+        "keyword": "Thousand Sons"
+       }
+      ]
      },
      {
       "rule": {
@@ -331,6 +340,7 @@
      "page": 6,
      "url": "https://longwarindex.app/powers/divine_shot/",
      "text": "When this power is successfully cast, the Psyker and any attached unit gain the Precision Hits special rule on all Shooting Weapons they are equipped with until the start of your next Shooting Phase.",
+     "text_markup": "When this power is successfully cast, the <rb>Psyker</rb> and any attached unit gain the Precision Hits special rule on all Shooting Weapons they are equipped with until the start of your next Shooting Phase.",
      "points": 25,
      "pricing": "flat"
     },
@@ -340,6 +350,7 @@
      "page": 6,
      "url": "https://longwarindex.app/powers/hallucination/",
      "text": "When this power is successfully cast, select a single enemy unit within 12\" of the Psyker. The target unit immediately Panics and performs a Fall Back Move. If the unit is still on the battlefield at the start of your next Shooting Phase, the target unit automatically rallies. The target of this Psychic Power cannot flee off the board and if their movement would take them off the board, they instead stop 1\" away from the battlefield edge and rally.",
+     "text_markup": "When this power is successfully cast, select a single enemy unit within 12\" of the <rb>Psyker</rb>. The target unit immediately Panics and performs a Fall Back Move. If the unit is still on the battlefield at the start of your next Shooting Phase, the target unit automatically rallies. The target of this Psychic Power cannot flee off the board and if their movement would take them off the board, they instead stop 1\" away from the battlefield edge and rally.",
      "points": 20,
      "pricing": "flat"
     },
@@ -349,6 +360,7 @@
      "page": 6,
      "url": "https://longwarindex.app/powers/levitation/",
      "text": "When this power is successfully cast, the Psyker and any attached unit gain the Fly special rule until the start of your next Shooting Phase.",
+     "text_markup": "When this power is successfully cast, the <rb>Psyker</rb> and any attached unit gain the Fly special rule until the start of your next Shooting Phase.",
      "points": 0,
      "pricing": "flat"
     },
@@ -358,6 +370,7 @@
      "page": 6,
      "url": "https://longwarindex.app/powers/tainted_battlefield/",
      "text": "When this power is successfully cast, all enemy units within 12\" of the Psyker and any attached unit treat all terrain, including open terrain as Difficult Terrain and Dangerous Terrain.",
+     "text_markup": "When this power is successfully cast, all enemy units within 12\" of the <rb>Psyker</rb> and any attached unit treat all terrain, including open terrain as Difficult Terrain and Dangerous Terrain.",
      "points": 10,
      "pricing": "flat"
     },
@@ -382,6 +395,7 @@
      "page": 6,
      "url": "https://longwarindex.app/powers/temporal_manipulation/",
      "text": "When this power is successfully cast, all enemy units within 3\" of the Psyker and any attached unit suffer -1 to their Initiative (I) characteristic until the start of your next Shooting Phase.",
+     "text_markup": "When this power is successfully cast, all enemy units within 3\" of the <rb>Psyker</rb> and any attached unit suffer -1 to their Initiative (I) characteristic until the start of your next Shooting Phase.",
      "points": 5,
      "pricing": "flat"
     },
@@ -391,10 +405,12 @@
      "page": 6,
      "url": "https://longwarindex.app/powers/twist_of_fate/",
      "text": "When this power is successfully cast, target 1 enemy unit within 18\" of the Psyker. The target unit must re-roll all successful Save rolls (Armor, Cover, Invulnerable) until the start of your next Shooting Phase.",
+     "text_markup": "When this power is successfully cast, target 1 enemy unit within 18\" of the <rb>Psyker</rb>. The target unit must re-roll all successful Save rolls (Armor, Cover, Invulnerable) until the start of your next Shooting Phase.",
      "points": 15,
      "pricing": "flat"
     }
-   ]
+   ],
+   "printed_markup": "All <rb>Daemon Prince</rb> & <rb>Thousand Sons</rb> units in your army with the Psyker (x) special rule may purchase Psychic Powers from the following Discipline."
   },
   {
    "id": "character_wargear",
@@ -479,7 +495,8 @@
      ],
      "max": 1
     }
-   ]
+   ],
+   "printed_markup": "Any <rb>Thousand Sons</rb> unit with the Character special rule may purchase:"
   },
   {
    "id": "force_kopesh",
@@ -542,7 +559,8 @@
       }
      ]
     }
-   ]
+   ],
+   "printed_markup": "Any <rb>Thousand Sons</rb> <bb>Chaos Lord</bb> or <bb>Chaos Champion</bb> may:"
   },
   {
    "id": "inferno_bolt_weapons",
@@ -612,7 +630,8 @@
       }
      ]
     }
-   ]
+   ],
+   "printed_markup": "Any <rb>Thousand Sons</rb> model may:"
   },
   {
    "id": "sekhmet_terminators",
@@ -651,7 +670,8 @@
       }
      ]
     }
-   ]
+   ],
+   "printed_markup": "You may select 1 <bb>Scarab Occult</bb> unit in your army to become Sekhmet Terminators. The chosen unit gains +1 to their Weapon Skill (WS) characteristic."
   },
   {
    "id": "scroll_of_magic_powers",
@@ -681,6 +701,7 @@
      "page": 24,
      "url": "https://longwarindex.app/powers/baleful_devolution_chaos_space_marines/",
      "text": "When this power is cast, target 1 enemy unit within 18\" of the Psyker. The target unit takes 2D6, Strength 4, AP4 Automatic Hits. If any models are slain in the target unit as a result of wounds inflicted by this Psychic Power, immediately summon a Chaos Spawn more than 3\" away from the targeted enemy unit.",
+     "text_markup": "When this power is cast, target 1 enemy unit within 18\" of the <rb>Psyker</rb>. The target unit takes 2D6, Strength 4, AP4 Automatic Hits. If any models are slain in the target unit as a result of wounds inflicted by this Psychic Power, immediately summon a <bb>Chaos Spawn</bb> more than 3\" away from the targeted enemy unit.",
      "points": 30,
      "pricing": "flat",
      "reference_cards": [
@@ -709,6 +730,7 @@
      "page": 24,
      "url": "https://longwarindex.app/powers/boon_of_change_chaos_space_marines/",
      "text": "When this power is cast, the Psyker and their attached unit must pick to gain one of the following until the start of your next Shooting Phase:\n\n- +1 to its Attack (A) characteristic.\n- +1 to its Strength (S) characteristic.\n- +1 to its Initiative (I) characteristic.\n\nThis power may be cast any number of times by a Psyker in the Shooting Phase if they can cast multiple times.",
+     "text_markup": "When this power is cast, the <rb>Psyker</rb> and their attached unit must pick to gain one of the following until the start of your next Shooting Phase:\n\n- +1 to its Attack (A) characteristic.\n- +1 to its Strength (S) characteristic.\n- +1 to its Initiative (I) characteristic.\n\nThis power may be cast any number of times by a <rb>Psyker</rb> in the Shooting Phase if they can cast multiple times.",
      "points": 10,
      "pricing": "flat"
     },
@@ -718,6 +740,7 @@
      "page": 24,
      "url": "https://longwarindex.app/powers/siphon_magic_chaos_space_marines/",
      "text": "When this power is cast, select 1 enemy unit with the Psyker (x) special rule within 18\" of the Psyker. The target unit may not cast any make any Psychic tests to cast Psychic Powers or Psychic Weapons until the start of your next Shooting Phase. In addition, if the target unit has any Psychic Powers or Psychic Weapons in effect, including Force, that effect is negated.",
+     "text_markup": "When this power is cast, select 1 enemy unit with the Psyker (x) special rule within 18\" of the <rb>Psyker</rb>. The target unit may not cast any make any Psychic tests to cast Psychic Powers or Psychic Weapons until the start of your next Shooting Phase. In addition, if the target unit has any Psychic Powers or Psychic Weapons in effect, including Force, that effect is negated.",
      "points": 0,
      "pricing": "flat"
     },
@@ -727,6 +750,7 @@
      "page": 24,
      "url": "https://longwarindex.app/powers/treason_of_tzeentch_chaos_space_marines/",
      "text": "When this Power is cast, select 1 enemy unit within 24\" of the Psyker that is not an Automata or Drone Type. Immediately make a single Shooting Attack with the targeted unit as if it were your own. The unit is treated as your own for the purposes of determining friendly and enemy targets. The Shooting Attack by the controlled target unit are resolved as Snap Shots. The target unit is treated as an enemy unit immediately after its Shooting Attack is resolved.",
+     "text_markup": "When this Power is cast, select 1 enemy unit within 24\" of the <rb>Psyker</rb> that is not an <bb>Automata</bb> or <bb>Drone</bb> Type. Immediately make a single Shooting Attack with the targeted unit as if it were your own. The unit is treated as your own for the purposes of determining friendly and enemy targets. The Shooting Attack by the controlled target unit are resolved as Snap Shots. The target unit is treated as an enemy unit immediately after its Shooting Attack is resolved.",
      "points": 10,
      "pricing": "flat"
     },
@@ -736,6 +760,7 @@
      "page": 22,
      "url": "https://longwarindex.app/powers/blades_of_putrefaction_chaos_space_marines/",
      "text": "When this power is cast, the Psyker and any attached unit gain the Poison (4+) special rule on all Melee weapons they are equipped with until the start of your next Shooting Phase. If an effected model is equipped with a Melee type weapon with the Poison (x) special rule, it becomes Poison (2+) instead.",
+     "text_markup": "When this power is cast, the <rb>Psyker</rb> and any attached unit gain the Poison (4+) special rule on all Melee weapons they are equipped with until the start of your next Shooting Phase. If an effected model is equipped with a Melee type weapon with the Poison (x) special rule, it becomes Poison (2+) instead.",
      "points": 15,
      "pricing": "flat"
     },
@@ -745,6 +770,7 @@
      "page": 22,
      "url": "https://longwarindex.app/powers/curse_of_the_leper_chaos_space_marines/",
      "text": "When this power is cast, target 1 enemy unit within 18\" of the Psyker. The target unit suffers -1 to its Strength (S) & Toughness (T) characteristic until the start of your next Shooting Phase.",
+     "text_markup": "When this power is cast, target 1 enemy unit within 18\" of the <rb>Psyker</rb>. The target unit suffers -1 to its Strength (S) & Toughness (T) characteristic until the start of your next Shooting Phase.",
      "points": 20,
      "pricing": "flat"
     },
@@ -754,6 +780,7 @@
      "page": 22,
      "url": "https://longwarindex.app/powers/fleshy_abundance_chaos_space_marines/",
      "text": "When this power is cast, the Psyker or 1 friendly model within 24\" Heals 1 lost Wound.",
+     "text_markup": "When this power is cast, the <rb>Psyker</rb> or 1 friendly model within 24\" Heals 1 lost Wound.",
      "points": 15,
      "pricing": "flat"
     },
@@ -763,6 +790,7 @@
      "page": 22,
      "url": "https://longwarindex.app/powers/nurgles_rot_chaos_space_marines/",
      "text": "When this power is cast, target 1 enemy unit within 12\" of the Psyker. The target unit takes 2D6, Strength 2, AP-, automatic hits.",
+     "text_markup": "When this power is cast, target 1 enemy unit within 12\" of the <rb>Psyker</rb>. The target unit takes 2D6, Strength 2, AP-, automatic hits.",
      "points": 0,
      "pricing": "flat"
     },
@@ -788,6 +816,7 @@
      "page": 23,
      "url": "https://longwarindex.app/powers/delightful_agonies_chaos_space_marines/",
      "text": "When this power is cast, the Psyker and any attached unit gain the Feel no Pain (5+) special rule until the start of your next Shooting Phase.",
+     "text_markup": "When this power is cast, the <rb>Psyker</rb> and any attached unit gain the Feel no Pain (5+) special rule until the start of your next Shooting Phase.",
      "points": 15,
      "pricing": "flat"
     },
@@ -797,6 +826,7 @@
      "page": 23,
      "url": "https://longwarindex.app/powers/hysterical_frenzy_chaos_space_marines/",
      "text": "When this power is cast, the Psyker and any attached unit gain the Arcing (6+) special rule on all melee weapons they are equipped with until the start of your next Shooting Phase. If the unit already has Arcing (x), improve Arcing (x) by 1 to a max of 3+.",
+     "text_markup": "When this power is cast, the <rb>Psyker</rb> and any attached unit gain the Arcing (6+) special rule on all melee weapons they are equipped with until the start of your next Shooting Phase. If the unit already has Arcing (x), improve Arcing (x) by 1 to a max of 3+.",
      "points": 0,
      "pricing": "flat"
     },
@@ -838,6 +868,7 @@
      "page": 23,
      "url": "https://longwarindex.app/powers/symphony_of_pain_chaos_space_marines/",
      "text": "When this power is cast, target 1 enemy unit within 18\" of the Psyker. The target unit suffers -1 to their Weapon Skill (WS) and Ballistic Skill (BS) characteristic until the start of your next Shooting Phase.",
+     "text_markup": "When this power is cast, target 1 enemy unit within 18\" of the <rb>Psyker</rb>. The target unit suffers -1 to their Weapon Skill (WS) and Ballistic Skill (BS) characteristic until the start of your next Shooting Phase.",
      "points": 20,
      "pricing": "flat"
     }

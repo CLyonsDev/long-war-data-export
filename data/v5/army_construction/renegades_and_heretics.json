@@ -1,5 +1,5 @@
 {
- "data_version": "31089ef2ba5ad9d1",
+ "data_version": "fb04e19a1326ee47",
  "format": 1,
  "faction": "renegades_and_heretics",
  "codex": {
@@ -416,10 +416,12 @@
     "codex": "renegades_and_heretics"
    },
    "text": "Restrictions\n\n- Your army must include at least 1 Dark Master.\n- Your army must include at least 2 Cultist Mobs.\n- Your army must include more Infantry than Vehicle units.\n\nBenefit\n\n- At the start of the battle, during the deployment step, you can select 1 Cultist Mob unit to be Marked for Sacrifice. When the last model in the unit would be slain and removed from play, summon 1 Bloodletter, Daemonette, Plaguebearer or Pink Horror unit within 12\" of the marked unit, more than 3\" away from any enemy models. After the chosen unit is slain, you may select another unit to be Marked for sacrifice.\n- Cultist Mob units in your army may purchase:\n    - Blasting Charges for 10pts for the whole unit.\n    - Frag Grenades for 5pts for the whole unit.\n- You may field 1 Accursed Cultist unit in your army without taking a Force Organization Slot for each Cultist Mob unit in your army.",
+   "text_markup": "Restrictions\n\n- Your army must include at least 1 <bb>Dark Master</bb>.\n- Your army must include at least 2 <bb>Cultist Mob</bb>s.\n- Your army must include more Infantry than Vehicle units.\n\nBenefit\n\n- At the start of the battle, during the deployment step, you can select 1 <bb>Cultist Mob</bb> unit to be Marked for Sacrifice. When the last model in the unit would be slain and removed from play, summon 1 <bb>Bloodletter</bb>, <bb>Daemonette</bb>, <bb>Plaguebearer</bb> or <bb>Pink Horror</bb> unit within 12\" of the marked unit, more than 3\" away from any enemy models. After the chosen unit is slain, you may select another unit to be Marked for sacrifice.\n- <bb>Cultist Mob</bb> units in your army may purchase:\n    - Blasting Charges for 10pts for the whole unit.\n    - Frag Grenades for 5pts for the whole unit.\n- You may field 1 <bb>Accursed Cultist</bb> unit in your army without taking a Force Organization Slot for each <bb>Cultist Mob</bb> unit in your army.",
    "restrictions": [
     {
      "id": "dark_master_min",
      "printed": "Your army must include at least 1 Dark Master.",
+     "printed_markup": "Your army must include at least 1 <bb>Dark Master</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -433,6 +435,7 @@
     {
      "id": "cultist_mob_min",
      "printed": "Your army must include at least 2 Cultist Mobs.",
+     "printed_markup": "Your army must include at least 2 <bb>Cultist Mob</bb>s.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -477,6 +480,7 @@
     {
      "id": "accursed_cultists_unslotted",
      "printed": "You may field 1 Accursed Cultist unit in your army without taking a Force Organization Slot for each Cultist Mob unit in your army.",
+     "printed_markup": "You may field 1 <bb>Accursed Cultist</bb> unit in your army without taking a Force Organization Slot for each <bb>Cultist Mob</bb> unit in your army.",
      "unslotted": {
       "conditions": [
        {
@@ -497,6 +501,11 @@
     "When the last model in the unit would be slain and removed from play, summon 1 Bloodletter, Daemonette, Plaguebearer or Pink Horror unit within 12\" of the marked unit, more than 3\" away from any enemy models.",
     "After the chosen unit is slain, you may select another unit to be Marked for sacrifice."
    ],
+   "game_time_markup": [
+    "At the start of the battle, during the deployment step, you can select 1 <bb>Cultist Mob</bb> unit to be Marked for Sacrifice.",
+    "When the last model in the unit would be slain and removed from play, summon 1 <bb>Bloodletter</bb>, <bb>Daemonette</bb>, <bb>Plaguebearer</bb> or <bb>Pink Horror</bb> unit within 12\" of the marked unit, more than 3\" away from any enemy models.",
+    "After the chosen unit is slain, you may select another unit to be Marked for sacrifice."
+   ],
    "unencoded": []
   },
   {
@@ -508,10 +517,12 @@
     "codex": "renegades_and_heretics"
    },
    "text": "Restrictions\n\n- If your army includes Vashtorr the Arkifane, he must be your Warlord.\n- You may not include any units with Marks of Chaos except for the Mark of Chaos Undivided.\n- Your army may not include more Vehicle type units than it does Infantry type units.\n\nBenefit\n\n- You may include Fiend Packs from Codex – Chaos Space Marines as Elites choices in your primary detachment.\n- You may field Soul Grinders as Troops choices. These may not be your compulsory units.\n- You gain access to Vashtorr the Arkifane (see below).",
+   "text_markup": "Restrictions\n\n- If your army includes <bb>Vashtorr the Arkifane</bb>, he must be your Warlord.\n- You may not include any units with Marks of Chaos except for the Mark of Chaos Undivided.\n- Your army may not include more Vehicle type units than it does Infantry type units.\n\nBenefit\n\n- You may include <bb>Fiend Pack</bb>s from Codex – Chaos Space Marines as Elites choices in your primary detachment.\n- You may field <bb>Soul Grinder</bb>s as Troops choices. These may not be your compulsory units.\n- You gain access to <bb>Vashtorr the Arkifane</bb> (see below).",
    "restrictions": [
     {
      "id": "vashtorr_warlord",
      "printed": "If your army includes Vashtorr the Arkifane, he must be your Warlord.",
+     "printed_markup": "If your army includes <bb>Vashtorr the Arkifane</bb>, he must be your Warlord.",
      "scope": "detachment",
      "warlord": {
       "conditions": [
@@ -593,6 +604,7 @@
     {
      "id": "fiend_pack_elites",
      "printed": "You may include Fiend Packs from Codex – Chaos Space Marines as Elites choices in your primary detachment.",
+     "printed_markup": "You may include <bb>Fiend Pack</bb>s from Codex – Chaos Space Marines as Elites choices in your primary detachment.",
      "opens": [
       {
        "faction": "chaos_space_marines",
@@ -606,6 +618,7 @@
     {
      "id": "soul_grinder_troops",
      "printed": "You may field Soul Grinders as Troops choices.",
+     "printed_markup": "You may field <bb>Soul Grinder</bb>s as Troops choices.",
      "role": {
       "conditions": [
        {
@@ -620,6 +633,7 @@
     {
      "id": "vashtorr_access",
      "printed": "You gain access to Vashtorr the Arkifane (see below).",
+     "printed_markup": "You gain access to <bb>Vashtorr the Arkifane</bb> (see below).",
      "unlocks": [
       "codex/renegades_and_heretics/roster/vashtorr_the_arkifane"
      ]
@@ -637,10 +651,12 @@
     "codex": "renegades_and_heretics"
    },
    "text": "Restrictions\n\n- Your army must include at least 2 Renegade Guardsmen Squads for every 1000pts.\n- Your army may not include the following:\n    - Torments.\n    - Beastmen.\n    - Tzaangors.\n    - Tzaangor Enlightened.\n    - Slaangors.\n    - Negavolt Cultists.\n\nBenefit\n\n- You gain access to Renegade Command Squad (see below).\n- You gain access to the Renegade Malcador Command Tank (see below).\n- Renegade Guardsmen Squads and Renegade Command Squads in your army gains the Squad Tactics special rule (see below).\n\nSquad Tactics\n\nAt the start of each of your turns, each unit in your army may select one of the following Squad Tactics to implement that round. The unit gains the benefit of the chosen Squad Tactic until the start of your next turn.\n\n- Las Overcharge: An Infantry unit may adopt this Squad Tactic. A unit which adopts this Squad Tactic treats all Lasguns they are equipped with as being Heavy 1. However, the Lasguns are treated as being Strength 4, AP4 with the Gets Hot! special rule.\n- Grenade Volley: A unit which adopts this Squad Tactic gains the Barrage (x) special rule on all Grenade type weapons they are equipped with where (x) is equal to the number of models in the unit.\n- Breaching Move: A unit which adopts this Squad Tactic gains the Move Through Cover and Siege Attackers special rules.\n- Bayonet Wall: A unit which adopts this Squad Tactic gains the Counter Attack special rule. In addition, all Charges against a unit adopting this Squad Tactic are resolved as a Disordered Charges.\n- Suppressive Fire: Any unit may adopt this Squad Tactic. A unit which adopts this Squad Tactic gains the Pinning Special rule on all Shooting weapons they are equipped with.",
+   "text_markup": "Restrictions\n\n- Your army must include at least 2 <bb>Renegade Guardsmen</bb> Squads for every 1000pts.\n- Your army may not include the following:\n    - <bb>Torments</bb>.\n    - <bb>Beastmen</bb>.\n    - <bb>Tzaangors</bb>.\n    - <bb>Tzaangor Enlightened</bb>.\n    - <bb>Slaangors</bb>.\n    - <bb>Negavolt Cultists</bb>.\n\nBenefit\n\n- You gain access to <bb>Renegade Command Squad</bb> (see below).\n- You gain access to the <bb>Renegade Malcador Command Tank</bb> (see below).\n- <bb>Renegade Guardsmen</bb> Squads and <bb>Renegade Command Squads</bb> in your army gains the Squad Tactics special rule (see below).\n\nSquad Tactics\n\nAt the start of each of your turns, each unit in your army may select one of the following Squad Tactics to implement that round. The unit gains the benefit of the chosen Squad Tactic until the start of your next turn.\n\n- Las Overcharge: An Infantry unit may adopt this Squad Tactic. A unit which adopts this Squad Tactic treats all Lasguns they are equipped with as being Heavy 1. However, the Lasguns are treated as being Strength 4, AP4 with the Gets Hot! special rule.\n- Grenade Volley: A unit which adopts this Squad Tactic gains the Barrage (x) special rule on all Grenade type weapons they are equipped with where (x) is equal to the number of models in the unit.\n- Breaching Move: A unit which adopts this Squad Tactic gains the Move Through Cover and Siege Attackers special rules.\n- Bayonet Wall: A unit which adopts this Squad Tactic gains the Counter Attack special rule. In addition, all Charges against a unit adopting this Squad Tactic are resolved as a Disordered Charges.\n- Suppressive Fire: Any unit may adopt this Squad Tactic. A unit which adopts this Squad Tactic gains the Pinning Special rule on all Shooting weapons they are equipped with.",
    "restrictions": [
     {
      "id": "renegade_guardsmen_min",
      "printed": "Your army must include at least 2 Renegade Guardsmen Squads for every 1000pts.",
+     "printed_markup": "Your army must include at least 2 <bb>Renegade Guardsmen</bb> Squads for every 1000pts.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -692,6 +708,7 @@
     {
      "id": "renegade_command_squad_access",
      "printed": "You gain access to Renegade Command Squad (see below).",
+     "printed_markup": "You gain access to <bb>Renegade Command Squad</bb> (see below).",
      "unlocks": [
       "codex/renegades_and_heretics/roster/renegade_command_squad"
      ]
@@ -699,6 +716,7 @@
     {
      "id": "renegade_malcador_command_tank_access",
      "printed": "You gain access to the Renegade Malcador Command Tank (see below).",
+     "printed_markup": "You gain access to the <bb>Renegade Malcador Command Tank</bb> (see below).",
      "unlocks": [
       "codex/renegades_and_heretics/roster/renegade_malcador_command_tank"
      ]
@@ -706,6 +724,16 @@
    ],
    "game_time": [
     "Renegade Guardsmen Squads and Renegade Command Squads in your army gains the Squad Tactics special rule (see below).",
+    "At the start of each of your turns, each unit in your army may select one of the following Squad Tactics to implement that round.",
+    "The unit gains the benefit of the chosen Squad Tactic until the start of your next turn.",
+    "Las Overcharge: An Infantry unit may adopt this Squad Tactic. A unit which adopts this Squad Tactic treats all Lasguns they are equipped with as being Heavy 1. However, the Lasguns are treated as being Strength 4, AP4 with the Gets Hot! special rule.",
+    "Grenade Volley: A unit which adopts this Squad Tactic gains the Barrage (x) special rule on all Grenade type weapons they are equipped with where (x) is equal to the number of models in the unit.",
+    "Breaching Move: A unit which adopts this Squad Tactic gains the Move Through Cover and Siege Attackers special rules.",
+    "Bayonet Wall: A unit which adopts this Squad Tactic gains the Counter Attack special rule. In addition, all Charges against a unit adopting this Squad Tactic are resolved as a Disordered Charges.",
+    "Suppressive Fire: Any unit may adopt this Squad Tactic. A unit which adopts this Squad Tactic gains the Pinning Special rule on all Shooting weapons they are equipped with."
+   ],
+   "game_time_markup": [
+    "<bb>Renegade Guardsmen</bb> Squads and <bb>Renegade Command Squads</bb> in your army gains the Squad Tactics special rule (see below).",
     "At the start of each of your turns, each unit in your army may select one of the following Squad Tactics to implement that round.",
     "The unit gains the benefit of the chosen Squad Tactic until the start of your next turn.",
     "Las Overcharge: An Infantry unit may adopt this Squad Tactic. A unit which adopts this Squad Tactic treats all Lasguns they are equipped with as being Heavy 1. However, the Lasguns are treated as being Strength 4, AP4 with the Gets Hot! special rule.",
@@ -725,6 +753,7 @@
     "codex": "renegades_and_heretics"
    },
    "text": "Restrictions\n\n- Your army must include at least 1 Psyker unit per 1,000pts.\n- Your Warlord must be a Psyker.\n- You may not take any Marks of Chaos.\n- Your army may not include units with the Daemon keyword.\n\nBenefit\n\n- You gain access to the Enslaver (see below).\n- You gain access to the Enslaver Behemoth (see below).\n- You gain access to the Enslaver Psychic Discipline (see below).\n\nDrain Will (Psychic Power)\n\nWhen this power is cast, select 1 enemy unit within 24\" of the Psyker. The target halves its Leadership (LD) characteristic until the end of the phase.\n\nPsychic Shock (Psychic Weapon)\n\nA unit with this Psychic Power is equipped with the following Psychic Weapon:\n\n- Psychic Shock",
+   "text_markup": "Restrictions\n\n- Your army must include at least 1 Psyker unit per 1,000pts.\n- Your Warlord must be a Psyker.\n- You may not take any Marks of Chaos.\n- Your army may not include units with the <rb>Daemon</rb> keyword.\n\nBenefit\n\n- You gain access to the <bb>Enslaver</bb> (see below).\n- You gain access to the <bb>Enslaver Behemoth</bb> (see below).\n- You gain access to the Enslaver Psychic Discipline (see below).\n\nDrain Will (Psychic Power)\n\nWhen this power is cast, select 1 enemy unit within 24\" of the <rb>Psyker</rb>. The target halves its Leadership (LD) characteristic until the end of the phase.\n\nPsychic Shock (Psychic Weapon)\n\nA unit with this Psychic Power is equipped with the following Psychic Weapon:\n\n- Psychic Shock",
    "restrictions": [
     {
      "id": "psyker_per_1000",
@@ -797,6 +826,7 @@
     {
      "id": "no_daemon_units",
      "printed": "Your army may not include units with the Daemon keyword.",
+     "printed_markup": "Your army may not include units with the <rb>Daemon</rb> keyword.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -812,6 +842,7 @@
     {
      "id": "enslaver_access",
      "printed": "You gain access to the Enslaver (see below).",
+     "printed_markup": "You gain access to the <bb>Enslaver</bb> (see below).",
      "unlocks": [
       "codex/renegades_and_heretics/roster/enslaver"
      ]
@@ -819,6 +850,7 @@
     {
      "id": "enslaver_behemoth_access",
      "printed": "You gain access to the Enslaver Behemoth (see below).",
+     "printed_markup": "You gain access to the <bb>Enslaver Behemoth</bb> (see below).",
      "unlocks": [
       "codex/renegades_and_heretics/roster/enslaver_behemoth"
      ]
@@ -846,10 +878,12 @@
     "codex": "renegades_and_heretics"
    },
    "text": "Restrictions\n\n- Your army must contain at least 2 Knight type unit.\n- Your Warlord must be a Knight type model.\n- Your Warlord may only select Traits from the Chaos Knights Warlord Traits.\n\nBenefit\n\n- You gain access to Knight War Dogs (see Below).\n- You gain access to Knight Tyrants (see below).\n- You gain access to the Knight Cerastus (see below).\n- You gain access to the Knight Acastus (see below).\n- You may field Knight Despoilers as Heavy Support Choices or HQ choices.\n- You gain access to the Warlord traits below.\n\nChaos Knight Warlord Traits\n\n- Aura of Dread\n- Infernal Quest\n- Warp-Haunted Hull",
+   "text_markup": "Restrictions\n\n- Your army must contain at least 2 <bb>Knight</bb> type unit.\n- Your Warlord must be a <bb>Knight</bb> type model.\n- Your Warlord may only select Traits from the Chaos Knights Warlord Traits.\n\nBenefit\n\n- You gain access to <bb>Knight War Dogs</bb> (see Below).\n- You gain access to <bb>Knight Tyrants</bb> (see below).\n- You gain access to the <bb>Knight Cerastus</bb> (see below).\n- You gain access to the <bb>Knight Acastus</bb> (see below).\n- You may field <bb>Knight Despoiler</bb>s as Heavy Support Choices or HQ choices.\n- You gain access to the Warlord traits below.\n\nChaos Knight Warlord Traits\n\n- Aura of Dread\n- Infernal Quest\n- Warp-Haunted Hull",
    "restrictions": [
     {
      "id": "knight_min",
      "printed": "Your army must contain at least 2 Knight type unit.",
+     "printed_markup": "Your army must contain at least 2 <bb>Knight</bb> type unit.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -863,6 +897,7 @@
     {
      "id": "warlord_knight",
      "printed": "Your Warlord must be a Knight type model.",
+     "printed_markup": "Your Warlord must be a <bb>Knight</bb> type model.",
      "scope": "detachment",
      "warlord": {
       "conditions": [
@@ -890,6 +925,7 @@
     {
      "id": "knight_war_dog_access",
      "printed": "You gain access to Knight War Dogs (see Below).",
+     "printed_markup": "You gain access to <bb>Knight War Dogs</bb> (see Below).",
      "unlocks": [
       "codex/renegades_and_heretics/roster/knight_war_dog"
      ]
@@ -897,6 +933,7 @@
     {
      "id": "knight_tyrant_access",
      "printed": "You gain access to Knight Tyrants (see below).",
+     "printed_markup": "You gain access to <bb>Knight Tyrants</bb> (see below).",
      "unlocks": [
       "codex/renegades_and_heretics/roster/knight_tyrant"
      ]
@@ -904,6 +941,7 @@
     {
      "id": "knight_cerastus_access",
      "printed": "You gain access to the Knight Cerastus (see below).",
+     "printed_markup": "You gain access to the <bb>Knight Cerastus</bb> (see below).",
      "unlocks": [
       "codex/renegades_and_heretics/roster/knight_cerastus"
      ]
@@ -911,6 +949,7 @@
     {
      "id": "knight_acastus_access",
      "printed": "You gain access to the Knight Acastus (see below).",
+     "printed_markup": "You gain access to the <bb>Knight Acastus</bb> (see below).",
      "unlocks": [
       "codex/renegades_and_heretics/roster/knight_acastus"
      ]
@@ -918,6 +957,7 @@
     {
      "id": "knight_despoiler_heavy_support",
      "printed": "You may field Knight Despoilers as Heavy Support Choices or HQ choices.",
+     "printed_markup": "You may field <bb>Knight Despoiler</bb>s as Heavy Support Choices or HQ choices.",
      "role": {
       "conditions": [
        {
@@ -941,6 +981,7 @@
     {
      "id": "knight_despoiler_hq",
      "printed": "You may field Knight Despoilers as Heavy Support Choices or HQ choices.",
+     "printed_markup": "You may field <bb>Knight Despoiler</bb>s as Heavy Support Choices or HQ choices.",
      "role": {
       "conditions": [
        {
@@ -964,10 +1005,12 @@
     "codex": "renegades_and_heretics"
    },
    "text": "Restrictions\n\n- Your army must include at least 1 Titan type unit.\n- Your army must include at least 2 Cultist Mob units.\n\nBenefit\n\n- You gain access to the Reaver Battle Titan (see below).\n- You gain access to the Warhound Scout Titan (see below).\n- 1 Titan in your army may be selected to gain the Character special rule.",
+   "text_markup": "Restrictions\n\n- Your army must include at least 1 <bb>Titan</bb> type unit.\n- Your army must include at least 2 <bb>Cultist Mob</bb> units.\n\nBenefit\n\n- You gain access to the <bb>Reaver Battle Titan</bb> (see below).\n- You gain access to the <bb>Warhound Scout Titan</bb> (see below).\n- 1 <bb>Titan</bb> in your army may be selected to gain the Character special rule.",
    "restrictions": [
     {
      "id": "titan_min",
      "printed": "Your army must include at least 1 Titan type unit.",
+     "printed_markup": "Your army must include at least 1 <bb>Titan</bb> type unit.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -981,6 +1024,7 @@
     {
      "id": "cultist_mob_min",
      "printed": "Your army must include at least 2 Cultist Mob units.",
+     "printed_markup": "Your army must include at least 2 <bb>Cultist Mob</bb> units.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -996,6 +1040,7 @@
     {
      "id": "reaver_battle_titan_access",
      "printed": "You gain access to the Reaver Battle Titan (see below).",
+     "printed_markup": "You gain access to the <bb>Reaver Battle Titan</bb> (see below).",
      "unlocks": [
       "codex/renegades_and_heretics/roster/reaver_battle_titan"
      ]
@@ -1003,6 +1048,7 @@
     {
      "id": "warhound_scout_titan_access",
      "printed": "You gain access to the Warhound Scout Titan (see below).",
+     "printed_markup": "You gain access to the <bb>Warhound Scout Titan</bb> (see below).",
      "unlocks": [
       "codex/renegades_and_heretics/roster/warhound_scout_titan"
      ]
@@ -1010,6 +1056,7 @@
     {
      "id": "titan_character",
      "printed": "1 Titan in your army may be selected to gain the Character special rule.",
+     "printed_markup": "1 <bb>Titan</bb> in your army may be selected to gain the Character special rule.",
      "options": [
       {
        "book_options": "renegades_and_heretics",

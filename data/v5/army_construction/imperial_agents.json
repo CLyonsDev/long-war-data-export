@@ -1,5 +1,5 @@
 {
- "data_version": "43ea072d5867e5e5",
+ "data_version": "3589f9b8a8a5da97",
  "format": 1,
  "faction": "imperial_agents",
  "codex": {
@@ -422,6 +422,7 @@
     {
      "id": "ordo_hereticus_cult_ministorum",
      "printed": "Your army must include at least 1 unit with the Cult Ministorum Keyword.",
+     "printed_markup": "Your army must include at least 1 unit with the <rb>Cult Ministorum</rb> Keyword.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -437,6 +438,7 @@
     {
      "id": "the_enemy_within",
      "printed": "All Ordo Hereticus units in your army gain the Zealot special rule.",
+     "printed_markup": "All <rb>Ordo Hereticus</rb> units in your army gain the Zealot special rule.",
      "rules": {
       "conditions": [
        {
@@ -479,6 +481,7 @@
     {
      "id": "ordo_malleus_no_allies",
      "printed": "If your army is Ordo Malleus you may not take any Allied Detachments or allied units in your army.",
+     "printed_markup": "If your army is <rb>Ordo Malleus</rb> you may not take any Allied Detachments or allied units in your army.",
      "scope": "detachment",
      "no_allied_detachment": true
     }
@@ -487,6 +490,7 @@
     {
      "id": "the_enemy_beyond",
      "printed": "All Ordo Malleus units gain the Preferred Enemy (Chaos) special rule.",
+     "printed_markup": "All <rb>Ordo Malleus</rb> units gain the Preferred Enemy (Chaos) special rule.",
      "rules": {
       "conditions": [
        {
@@ -530,6 +534,7 @@
     {
      "id": "ordo_xenos_deathwatch_infantry",
      "printed": "Your army must include at least 1 Infantry unit with the Deathwatch Keyword.",
+     "printed_markup": "Your army must include at least 1 <bb>Infantry</bb> unit with the <rb>Deathwatch</rb> Keyword.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -548,6 +553,7 @@
     {
      "id": "the_enemy_without",
      "printed": "All Ordo Xenos units in your army gain the Preferred Enemy (Tyranid, Eldar, T'au, Necron, Votann, Orks) special rule.",
+     "printed_markup": "All <rb>Ordo Xenos</rb> units in your army gain the Preferred Enemy (Tyranid, Eldar, T'au, Necron, Votann, Orks) special rule.",
      "rules": {
       "conditions": [
        {
@@ -579,10 +585,12 @@
     "codex": "imperial_agents"
    },
    "text": "Restrictions\n\n- Your army must include at least 3 Deathwatch Kill Team unit.\n- Your army must include at least 1 Watch Captain unit.\n- Your army must be Allegiance: Ordo Xenos.\n\nBenefit\n\n- Ignore the Support Squad special rule on Deathwatch Kill Team units in your army.\n- Ignore the Support Squad special rule on Watch Captain units in your army.\n- You gain access to the below Warlord Traits instead of the standard Imperial Agents Warlord traits.\n- You gain access to the below Relic Wargear.\n- You gain access to the following units (see below):\n    - Watch Captain Artemis.\n\nRelic Wargear\n\n- The Spear of the First Vigil\n\nWarlord Traits\n\n- Castellan of the Black Vault\n- Paragon of their Chapter\n- The Ties that Bind",
+   "text_markup": "Restrictions\n\n- Your army must include at least 3 <bb>Deathwatch Kill Team</bb> unit.\n- Your army must include at least 1 <bb>Watch Captain</bb> unit.\n- Your army must be Allegiance: Ordo Xenos.\n\nBenefit\n\n- Ignore the Support Squad special rule on <bb>Deathwatch Kill Team</bb> units in your army.\n- Ignore the Support Squad special rule on <bb>Watch Captain</bb> units in your army.\n- You gain access to the below Warlord Traits instead of the standard Imperial Agents Warlord traits.\n- You gain access to the below Relic Wargear.\n- You gain access to the following units (see below):\n    - <bb>Watch Captain Artemis</bb>.\n\nRelic Wargear\n\n- The Spear of the First Vigil\n\nWarlord Traits\n\n- Castellan of the Black Vault\n- Paragon of their Chapter\n- The Ties that Bind",
    "restrictions": [
     {
      "id": "deathwatch_kill_force_kill_team_min",
      "printed": "Your army must include at least 3 Deathwatch Kill Team unit.",
+     "printed_markup": "Your army must include at least 3 <bb>Deathwatch Kill Team</bb> unit.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -596,6 +604,7 @@
     {
      "id": "deathwatch_kill_force_watch_captain_min",
      "printed": "Your army must include at least 1 Watch Captain unit.",
+     "printed_markup": "Your army must include at least 1 <bb>Watch Captain</bb> unit.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -643,6 +652,7 @@
     {
      "id": "deathwatch_kill_force_ignore_support_squad_kill_team",
      "printed": "Ignore the Support Squad special rule on Deathwatch Kill Team units in your army.",
+     "printed_markup": "Ignore the Support Squad special rule on <bb>Deathwatch Kill Team</bb> units in your army.",
      "suppress_rules": {
       "conditions": [
        {
@@ -661,6 +671,7 @@
     {
      "id": "deathwatch_kill_force_ignore_support_squad_watch_captain",
      "printed": "Ignore the Support Squad special rule on Watch Captain units in your army.",
+     "printed_markup": "Ignore the Support Squad special rule on <bb>Watch Captain</bb> units in your army.",
      "suppress_rules": {
       "conditions": [
        {
@@ -716,10 +727,12 @@
     "codex": "imperial_agents"
    },
    "text": "Restrictions\n\n- Your army must include at least 2 Grey Knight Strike Squad units.\n- Your army must include a Brother Captain unit.\n- Your army must be Allegiance: Ordo Malleus.\n\nBenefit\n\n- Ignore the Support Squad special rule on Grey Knight Strike Squad units in your army.\n- Ignore the Support Squad special rule on Brother Captain units in your army.\n- You may field Grey Knight Terminators as Troops choices in your army but they gain the Support Squad special rule.\n- You gain access to the below Warlord Traits instead of the standard Imperial Agents Warlord traits.\n- You gain access to the below Relic Wargear.\n- You gain access to the following units (see below):\n    - Grand Master Voldus.\n    - Castellan Crowe.\n    - Brother Captain Stern.\n    - Kaldor Draigo.\n\nRelic Wargear\n\n- The Sanctic Shard\n\nWarlord Traits\n\n- Daemon Slayer\n- Nemesis Lord\n- Psychic Epitome",
+   "text_markup": "Restrictions\n\n- Your army must include at least 2 <bb>Grey Knight Strike Squad</bb> units.\n- Your army must include a <bb>Brother Captain</bb> unit.\n- Your army must be Allegiance: Ordo Malleus.\n\nBenefit\n\n- Ignore the Support Squad special rule on <bb>Grey Knight Strike Squad</bb> units in your army.\n- Ignore the Support Squad special rule on <bb>Brother Captain</bb> units in your army.\n- You may field <bb>Grey Knight Terminators</bb> as Troops choices in your army but they gain the Support Squad special rule.\n- You gain access to the below Warlord Traits instead of the standard Imperial Agents Warlord traits.\n- You gain access to the below Relic Wargear.\n- You gain access to the following units (see below):\n    - <bb>Grand Master Voldus</bb>.\n    - <bb>Castellan Crowe</bb>.\n    - <bb>Brother Captain Stern</bb>.\n    - <bb>Kaldor Draigo</bb>.\n\nRelic Wargear\n\n- The Sanctic Shard\n\nWarlord Traits\n\n- Daemon Slayer\n- Nemesis Lord\n- Psychic Epitome",
    "restrictions": [
     {
      "id": "grey_knights_strike_force_strike_squad_min",
      "printed": "Your army must include at least 2 Grey Knight Strike Squad units.",
+     "printed_markup": "Your army must include at least 2 <bb>Grey Knight Strike Squad</bb> units.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -733,6 +746,7 @@
     {
      "id": "grey_knights_strike_force_brother_captain_min",
      "printed": "Your army must include a Brother Captain unit.",
+     "printed_markup": "Your army must include a <bb>Brother Captain</bb> unit.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -773,6 +787,7 @@
     {
      "id": "grey_knights_strike_force_ignore_support_squad_strike_squad",
      "printed": "Ignore the Support Squad special rule on Grey Knight Strike Squad units in your army.",
+     "printed_markup": "Ignore the Support Squad special rule on <bb>Grey Knight Strike Squad</bb> units in your army.",
      "suppress_rules": {
       "conditions": [
        {
@@ -791,6 +806,7 @@
     {
      "id": "grey_knights_strike_force_ignore_support_squad_brother_captain",
      "printed": "Ignore the Support Squad special rule on Brother Captain units in your army.",
+     "printed_markup": "Ignore the Support Squad special rule on <bb>Brother Captain</bb> units in your army.",
      "suppress_rules": {
       "conditions": [
        {
@@ -809,6 +825,7 @@
     {
      "id": "grey_knights_strike_force_terminators_troops",
      "printed": "You may field Grey Knight Terminators as Troops choices in your army but they gain the Support Squad special rule.",
+     "printed_markup": "You may field <bb>Grey Knight Terminators</bb> as Troops choices in your army but they gain the Support Squad special rule.",
      "role": {
       "conditions": [
        {
@@ -822,6 +839,7 @@
     {
      "id": "grey_knights_strike_force_terminators_support_squad",
      "printed": "You may field Grey Knight Terminators as Troops choices in your army but they gain the Support Squad special rule.",
+     "printed_markup": "You may field <bb>Grey Knight Terminators</bb> as Troops choices in your army but they gain the Support Squad special rule.",
      "rules": {
       "conditions": [
        {
@@ -883,10 +901,12 @@
     "codex": "imperial_agents"
    },
    "text": "Restrictions\n\n- Your army must contain at least 2 Knight type unit.\n- Your Warlord must be a Knight type model.\n- Your Army may not include:\n    - Interrogator Prime.\n    - Inquisitorial Acolytes.\n    - Tempestus Scion Squads.\n    - Tempestus Aquilon squads.\n    - Voidsmen-At-Arms.\n    - Navy Breachers.\n    - Arbite Enforcers.\n    - Taurox Prime Armoured Car.\n    - Stormraven Gunship.\n    - Land Raider.\n    - Land Raider Redeemer.\n    - Land Raider Crusader.\n\nBenefit\n\n- You gain access to Knight House Guard (see Below).\n- You gain access to Knight Armiger (see Below).\n- You gain access to Knight Dominus (see below).\n- You gain access to the Knight Cerastus (see below).\n- You gain access to the Knight Acastus (see below).\n- You gain access to the Knight Bellatus (see below).\n- You may field Knight Questoris as Heavy Support Choices or HQ choices.\n- You gain access to the below Warlord Traits instead of the standard Imperial Agents Warlord traits.\n\nWarlord Traits\n\n- Crown of Kings\n- Slayer of the Darkness\n- Throne of Ancestors",
+   "text_markup": "Restrictions\n\n- Your army must contain at least 2 <bb>Knight</bb> type unit.\n- Your Warlord must be a <bb>Knight</bb> type model.\n- Your Army may not include:\n    - <bb>Interrogator Prime</bb>.\n    - <bb>Inquisitorial Acolytes</bb>.\n    - <bb>Tempestus Scion Squads</bb>.\n    - <bb>Tempestus Aquilon squads</bb>.\n    - <bb>Voidsmen-At-Arms</bb>.\n    - <bb>Navy Breachers</bb>.\n    - <bb>Arbite Enforcers</bb>.\n    - <bb>Taurox Prime Armoured Car</bb>.\n    - <bb>Stormraven Gunship</bb>.\n    - <bb>Land Raider</bb>.\n    - <bb>Land Raider Redeemer</bb>.\n    - <bb>Land Raider Crusader</bb>.\n\nBenefit\n\n- You gain access to <bb>Knight House Guard</bb> (see Below).\n- You gain access to <bb>Knight Armiger</bb> (see Below).\n- You gain access to <bb>Knight Dominus</bb> (see below).\n- You gain access to the <bb>Knight Cerastus</bb> (see below).\n- You gain access to the <bb>Knight Acastus</bb> (see below).\n- You gain access to the <bb>Knight Bellatus</bb> (see below).\n- You may field <bb>Knight Questoris</bb> as Heavy Support Choices or HQ choices.\n- You gain access to the below Warlord Traits instead of the standard Imperial Agents Warlord traits.\n\nWarlord Traits\n\n- Crown of Kings\n- Slayer of the Darkness\n- Throne of Ancestors",
    "restrictions": [
     {
      "id": "imperial_knight_household_knight_min",
      "printed": "Your army must contain at least 2 Knight type unit.",
+     "printed_markup": "Your army must contain at least 2 <bb>Knight</bb> type unit.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -900,6 +920,7 @@
     {
      "id": "imperial_knight_household_warlord_knight",
      "printed": "Your Warlord must be a Knight type model.",
+     "printed_markup": "Your Warlord must be a <bb>Knight</bb> type model.",
      "scope": "detachment",
      "warlord": {
       "conditions": [
@@ -972,6 +993,7 @@
     {
      "id": "imperial_knight_household_knight_house_guard",
      "printed": "You gain access to Knight House Guard (see Below).",
+     "printed_markup": "You gain access to <bb>Knight House Guard</bb> (see Below).",
      "unlocks": [
       "codex/imperial_agents/roster/knight_house_guard"
      ]
@@ -979,6 +1001,7 @@
     {
      "id": "imperial_knight_household_knight_armiger",
      "printed": "You gain access to Knight Armiger (see Below).",
+     "printed_markup": "You gain access to <bb>Knight Armiger</bb> (see Below).",
      "unlocks": [
       "codex/imperial_agents/roster/knight_armiger"
      ]
@@ -986,6 +1009,7 @@
     {
      "id": "imperial_knight_household_knight_dominus",
      "printed": "You gain access to Knight Dominus (see below).",
+     "printed_markup": "You gain access to <bb>Knight Dominus</bb> (see below).",
      "unlocks": [
       "codex/imperial_agents/roster/knight_dominus"
      ]
@@ -993,6 +1017,7 @@
     {
      "id": "imperial_knight_household_knight_cerastus",
      "printed": "You gain access to the Knight Cerastus (see below).",
+     "printed_markup": "You gain access to the <bb>Knight Cerastus</bb> (see below).",
      "unlocks": [
       "codex/imperial_agents/roster/knight_cerastus"
      ]
@@ -1000,6 +1025,7 @@
     {
      "id": "imperial_knight_household_knight_acastus",
      "printed": "You gain access to the Knight Acastus (see below).",
+     "printed_markup": "You gain access to the <bb>Knight Acastus</bb> (see below).",
      "unlocks": [
       "codex/imperial_agents/roster/knight_acastus"
      ]
@@ -1007,6 +1033,7 @@
     {
      "id": "imperial_knight_household_knight_bellatus",
      "printed": "You gain access to the Knight Bellatus (see below).",
+     "printed_markup": "You gain access to the <bb>Knight Bellatus</bb> (see below).",
      "unlocks": [
       "codex/imperial_agents/roster/knight_bellatus"
      ]
@@ -1014,6 +1041,7 @@
     {
      "id": "imperial_knight_household_knight_questoris_heavy_support",
      "printed": "You may field Knight Questoris as Heavy Support Choices or HQ choices.",
+     "printed_markup": "You may field <bb>Knight Questoris</bb> as Heavy Support Choices or HQ choices.",
      "role": {
       "conditions": [
        {
@@ -1027,6 +1055,7 @@
     {
      "id": "imperial_knight_household_knight_questoris_hq",
      "printed": "You may field Knight Questoris as Heavy Support Choices or HQ choices.",
+     "printed_markup": "You may field <bb>Knight Questoris</bb> as Heavy Support Choices or HQ choices.",
      "role": {
       "conditions": [
        {
@@ -1060,10 +1089,12 @@
     "codex": "imperial_agents"
    },
    "text": "Restrictions\n\n- Your army must include at least 3 Celestians units.\n- Your army must include at least 1 Interrogator Prime unit.\n- Your army must be Allegiance: Ordo Hereticus.\n\nBenefit\n\n- Ignore the Support Squad special rule on Celestians units in your army.\n- You gain access to the Zealous Congregation unit below.\n- You gain Access to the Redemptionists unit below.\n- You gain access to the below Relic Wargear.\n\nRelic Wargear\n\n- The Book of Emperor Ascendant",
+   "text_markup": "Restrictions\n\n- Your army must include at least 3 <bb>Celestians</bb> units.\n- Your army must include at least 1 <bb>Interrogator Prime</bb> unit.\n- Your army must be Allegiance: Ordo Hereticus.\n\nBenefit\n\n- Ignore the Support Squad special rule on <bb>Celestians</bb> units in your army.\n- You gain access to the <bb>Zealous Congregation</bb> unit below.\n- You gain Access to the <bb>Redemptionists</bb> unit below.\n- You gain access to the below Relic Wargear.\n\nRelic Wargear\n\n- The Book of Emperor Ascendant",
    "restrictions": [
     {
      "id": "witch_hunter_convent_celestians_min",
      "printed": "Your army must include at least 3 Celestians units.",
+     "printed_markup": "Your army must include at least 3 <bb>Celestians</bb> units.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -1077,6 +1108,7 @@
     {
      "id": "witch_hunter_convent_interrogator_prime_min",
      "printed": "Your army must include at least 1 Interrogator Prime unit.",
+     "printed_markup": "Your army must include at least 1 <bb>Interrogator Prime</bb> unit.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -1104,6 +1136,7 @@
     {
      "id": "witch_hunter_convent_ignore_support_squad_celestians",
      "printed": "Ignore the Support Squad special rule on Celestians units in your army.",
+     "printed_markup": "Ignore the Support Squad special rule on <bb>Celestians</bb> units in your army.",
      "suppress_rules": {
       "conditions": [
        {
@@ -1122,6 +1155,7 @@
     {
      "id": "witch_hunter_convent_zealous_congregation",
      "printed": "You gain access to the Zealous Congregation unit below.",
+     "printed_markup": "You gain access to the <bb>Zealous Congregation</bb> unit below.",
      "unlocks": [
       "codex/imperial_agents/roster/zealous_congregation"
      ]
@@ -1129,6 +1163,7 @@
     {
      "id": "witch_hunter_convent_redemptionists",
      "printed": "You gain Access to the Redemptionists unit below.",
+     "printed_markup": "You gain Access to the <bb>Redemptionists</bb> unit below.",
      "unlocks": [
       "codex/imperial_agents/roster/redemptionists"
      ]

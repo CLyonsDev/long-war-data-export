@@ -1,5 +1,5 @@
 {
- "data_version": "978310f650055d94",
+ "data_version": "f7116891c1b4ca99",
  "format": 1,
  "faction": "imperial_fists",
  "codex": {
@@ -541,6 +541,11 @@
     "All Imperial Fists army must re-roll successful Feel No Pain rolls made using the Feel No Pain Special rule.",
     "If your opponent is Iron Warriors, you must play 1 additional Battle Round of the battle regardless of the battlepack rules."
    ],
+   "game_time_markup": [
+    "Imperial Fists units re-roll all to hit rolls of 1 with Bolt Pistol, Boltguns, Heavy Boltguns, Heavy Bolters, Linked Boltguns, Linked Heavy Bolters, Gatebreaker Boltguns and Chainswords.",
+    "All Imperial Fists army must re-roll successful Feel No Pain rolls made using the Feel No Pain Special rule.",
+    "If your opponent is <rb>Iron Warriors</rb>, you must play 1 additional Battle Round of the battle regardless of the battlepack rules."
+   ],
    "unencoded": []
   }
  ],
@@ -554,10 +559,12 @@
     "allegiance": "codex/imperial_fists/allegiances/allegiance_imperial_fists"
    },
    "text": "Restrictions:\n\n- Your army must include at least 1 Tactical Squads unit.\n- Your army must include at least 1 Vindicator Tank.\n- Your army must include at least 1 Centurion unit.\n\nBenefits:\n\n- You may field Centurion units as Troops choices, but they gain the Support Squad special rule.\n- You may field Vindicator Tanks as Elites choices.\n- Units in your army may re-roll all to Hit rolls with Melta Bombs.",
+   "text_markup": "Restrictions:\n\n- Your army must include at least 1 <bb>Tactical Squads</bb> unit.\n- Your army must include at least 1 <bb>Vindicator Tank</bb>.\n- Your army must include at least 1 <bb>Centurion</bb> unit.\n\nBenefits:\n\n- You may field <bb>Centurion</bb> units as Troops choices, but they gain the Support Squad special rule.\n- You may field <bb>Vindicator Tanks</bb> as Elites choices.\n- Units in your army may re-roll all to Hit rolls with Melta Bombs.",
    "restrictions": [
     {
      "id": "tactical_squad_unit",
      "printed": "Your army must include at least 1 Tactical Squads unit.",
+     "printed_markup": "Your army must include at least 1 <bb>Tactical Squads</bb> unit.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -571,6 +578,7 @@
     {
      "id": "vindicator_tank_unit",
      "printed": "Your army must include at least 1 Vindicator Tank.",
+     "printed_markup": "Your army must include at least 1 <bb>Vindicator Tank</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -584,6 +592,7 @@
     {
      "id": "centurion_unit",
      "printed": "Your army must include at least 1 Centurion unit.",
+     "printed_markup": "Your army must include at least 1 <bb>Centurion</bb> unit.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -599,6 +608,7 @@
     {
      "id": "centurions_troops",
      "printed": "You may field Centurion units as Troops choices, but they gain the Support Squad special rule.",
+     "printed_markup": "You may field <bb>Centurion</bb> units as Troops choices, but they gain the Support Squad special rule.",
      "role": {
       "conditions": [
        {
@@ -612,6 +622,7 @@
     {
      "id": "centurions_support_squad",
      "printed": "You may field Centurion units as Troops choices, but they gain the Support Squad special rule.",
+     "printed_markup": "You may field <bb>Centurion</bb> units as Troops choices, but they gain the Support Squad special rule.",
      "rules": {
       "conditions": [
        {
@@ -633,6 +644,7 @@
     {
      "id": "vindicator_tanks_elites",
      "printed": "You may field Vindicator Tanks as Elites choices.",
+     "printed_markup": "You may field <bb>Vindicator Tanks</bb> as Elites choices.",
      "role": {
       "conditions": [
        {

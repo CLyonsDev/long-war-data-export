@@ -1,5 +1,5 @@
 {
- "data_version": "e4ab1901c577d34a",
+ "data_version": "825e3ccccc7f038d",
  "format": 1,
  "faction": "orks",
  "codex": {
@@ -48,6 +48,7 @@
     "page": 6,
     "url": "https://longwarindex.app/special_rules/da_biggest_and_da_strongest/",
     "printed": "Your army may only include 1 unit with the Big Boss keyword.",
+    "printed_markup": "Your army may only include 1 unit with the <rb>Big Boss</rb> keyword.",
     "scope": "army",
     "units": {
      "conditions": [
@@ -401,6 +402,7 @@
     {
      "id": "goffs_rowdy_fighters",
      "printed": "Goff Infantry, Walker, Jetbike, Cavalry & Bike units gain the Hatred special rule.",
+     "printed_markup": "<rb>Goff</rb> <bb>Infantry, Walker, Jetbike, Cavalry</bb> & <bb>Bike</bb> units gain the Hatred special rule.",
      "rules": {
       "conditions": [
        {
@@ -439,6 +441,9 @@
    "game_time": [
     "No Muckin About!: Goff units may never set to 8.1.1 - Overwatch or 8.1.2 - Smoke."
    ],
+   "game_time_markup": [
+    "No Muckin About!: <rb>Goff</rb> units may never set to 8.1.1 - Overwatch or 8.1.2 - Smoke."
+   ],
    "unencoded": []
   },
   {
@@ -464,6 +469,7 @@
     {
      "id": "bad_moons_pretentchas_gitz",
      "printed": "A Bad Moons army may not take any allied detachments.",
+     "printed_markup": "A <rb>Bad Moons</rb> army may not take any allied detachments.",
      "scope": "army",
      "no_allied_detachment": true
     }
@@ -471,6 +477,9 @@
    "benefits": [],
    "game_time": [
     "Armed to da Teef: All Bad Moons Infantry, Walker, Jetbike, Cavalry & Bike units gain the Arcing (6+) special rule in the Shooting Phase on all Shooting weapons they are equipped with while targeting an enemy within 12\"."
+   ],
+   "game_time_markup": [
+    "Armed to da Teef: All <rb>Bad Moons</rb> <bb>Infantry, Walker, Jetbike, Cavalry</bb> & <bb>Bike</bb> units gain the Arcing (6+) special rule in the Shooting Phase on all Shooting weapons they are equipped with while targeting an enemy within 12\"."
    ],
    "unencoded": []
   },
@@ -497,6 +506,7 @@
     {
      "id": "evil_sunz_gotta_go_fasta",
      "printed": "Your army must include more Bikes and Vehicles type units than Infantry type units.",
+     "printed_markup": "Your army must include more <bb>Bikes</bb> and <bb>Vehicles</bb> type units than <bb>Infantry</bb> type units.",
      "scope": "detachment",
      "compare": {
       "more": [
@@ -525,6 +535,7 @@
     {
      "id": "evil_sunz_stunt_drivas_mobile",
      "printed": "Evil Sunz units with the Vehicle, Aircraft, Jetbike, Bike or Cavalry type gain the Skilled Rider special rule. All other Evil Sunz units gain the Sprint (1) special rule.",
+     "printed_markup": "<rb>Evil Sunz</rb> units with the <bb>Vehicle, Aircraft, Jetbike, Bike</bb> or <bb>Cavalry</bb> type gain the Skilled Rider special rule. All other <rb>Evil Sunz</rb> units gain the Sprint (1) special rule.",
      "rules": {
       "conditions": [
        {
@@ -562,6 +573,7 @@
     {
      "id": "evil_sunz_stunt_drivas_other",
      "printed": "Evil Sunz units with the Vehicle, Aircraft, Jetbike, Bike or Cavalry type gain the Skilled Rider special rule. All other Evil Sunz units gain the Sprint (1) special rule.",
+     "printed_markup": "<rb>Evil Sunz</rb> units with the <bb>Vehicle, Aircraft, Jetbike, Bike</bb> or <bb>Cavalry</bb> type gain the Skilled Rider special rule. All other <rb>Evil Sunz</rb> units gain the Sprint (1) special rule.",
      "rules": {
       "conditions": [
        {
@@ -627,6 +639,7 @@
     {
      "id": "death_skullz_lucky_blue_gitz",
      "printed": "All Death Skullz Infantry, Walker, Jetbike, Cavalry & Bike units have a 6+ Invulnerable save.",
+     "printed_markup": "All <rb>Death Skullz</rb> <bb>Infantry, Walker, Jetbike, Cavalry</bb> & <bb>Bike</bb> units have a 6+ Invulnerable save.",
      "invulnerable_save": {
       "conditions": [
        {
@@ -659,6 +672,9 @@
    "game_time": [
     "Diz is ours! Zog off!: If a Death Skullz unit is contesting an objective. It may not make any 6.2 - Retreat moves. If the unit would Panic while within 6\" of an Objective marker, it instead does not, and is Pinned instead."
    ],
+   "game_time_markup": [
+    "Diz is ours! Zog off!: If a <rb>Death Skullz</rb> unit is contesting an objective. It may not make any 6.2 - Retreat moves. If the unit would Panic while within 6\" of an Objective marker, it instead does not, and is Pinned instead."
+   ],
    "unencoded": []
   },
   {
@@ -685,6 +701,7 @@
     {
      "id": "snake_bites_savage_ferocity",
      "printed": "Snake Bites Infantry, Jetbike, Cavalry & Bike units gain the Zealot special rule.",
+     "printed_markup": "<rb>Snake Bites</rb> <bb>Infantry, Jetbike, Cavalry</bb> & <bb>Bike</bb> units gain the Zealot special rule.",
      "rules": {
       "conditions": [
        {
@@ -720,6 +737,9 @@
    "game_time": [
     "Da Old Ways: Enemy units have +1 to all rolls to Penetrate Snake Bites Vehicles, Aircraft, Knights and Titan type units."
    ],
+   "game_time_markup": [
+    "Da Old Ways: Enemy units have +1 to all rolls to Penetrate <rb>Snake Bites</rb> <bb>Vehicles, Aircraft, Knights</bb> and <bb>Titan</bb> type units."
+   ],
    "unencoded": []
   },
   {
@@ -745,6 +765,7 @@
     {
      "id": "blood_axes_da_plan_ladz",
      "printed": "Your army must include at least 1 unit of Kommandos for every 1000pts.",
+     "printed_markup": "Your army must include at least 1 unit of <bb>Kommandos</bb> for every 1000pts.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -764,6 +785,7 @@
     {
      "id": "blood_axes_smart_boyz",
      "printed": "All Blood Axe Infantry, Jetbike, Cavalry & Bike units in your army gain the Skirmisher special rule.",
+     "printed_markup": "All <rb>Blood Axe</rb> <bb>Infantry, Jetbike, Cavalry</bb> & <bb>Bike</bb> units in your army gain the Skirmisher special rule.",
      "rules": {
       "conditions": [
        {
@@ -810,10 +832,12 @@
     "codex": "orks"
    },
    "text": "Requirements\n\n- Your army must include at least 2 units of Killa Kans.\n- Your Warlord must have the Mek keyword.\n- Your army may only include Walker, Knight or Titan type units.\n\nBenefits\n\n- You may field Killa Kans & Deff Dreads as Troops choices instead of Elites choices.\n- You may field Gork/Morkanauts as Heavy Support choices instead of Lords of War choices.\n- You gain access to the Meka Dread unit (see below)",
+   "text_markup": "Requirements\n\n- Your army must include at least 2 units of <bb>Killa Kans</bb>.\n- Your Warlord must have the <rb>Mek</rb> keyword.\n- Your army may only include <bb>Walker</bb>, <bb>Knight</bb> or <bb>Titan</bb> type units.\n\nBenefits\n\n- You may field <bb>Killa Kans</bb> & <bb>Deff Dreads</bb> as Troops choices instead of Elites choices.\n- You may field <bb>Gork/Morkanauts</bb> as Heavy Support choices instead of Lords of War choices.\n- You gain access to the <bb>Meka Dread</bb> unit (see below)",
    "restrictions": [
     {
      "id": "dread_waaagh_killa_kans",
      "printed": "Your army must include at least 2 units of Killa Kans.",
+     "printed_markup": "Your army must include at least 2 units of <bb>Killa Kans</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -827,6 +851,7 @@
     {
      "id": "dread_waaagh_warlord_mek",
      "printed": "Your Warlord must have the Mek keyword.",
+     "printed_markup": "Your Warlord must have the <rb>Mek</rb> keyword.",
      "scope": "detachment",
      "warlord": {
       "conditions": [
@@ -853,6 +878,7 @@
     {
      "id": "dread_waaagh_walker_only",
      "printed": "Your army may only include Walker, Knight or Titan type units.",
+     "printed_markup": "Your army may only include <bb>Walker</bb>, <bb>Knight</bb> or <bb>Titan</bb> type units.",
      "scope": "detachment",
      "every_unit": {
       "must": [
@@ -877,6 +903,7 @@
     {
      "id": "dread_waaagh_killa_kans_troops",
      "printed": "You may field Killa Kans & Deff Dreads as Troops choices instead of Elites choices.",
+     "printed_markup": "You may field <bb>Killa Kans</bb> & <bb>Deff Dreads</bb> as Troops choices instead of Elites choices.",
      "role": {
       "conditions": [
        {
@@ -890,6 +917,7 @@
     {
      "id": "dread_waaagh_deff_dread_troops",
      "printed": "You may field Killa Kans & Deff Dreads as Troops choices instead of Elites choices.",
+     "printed_markup": "You may field <bb>Killa Kans</bb> & <bb>Deff Dreads</bb> as Troops choices instead of Elites choices.",
      "role": {
       "conditions": [
        {
@@ -903,6 +931,7 @@
     {
      "id": "dread_waaagh_gorkmorkanauts_heavy_support",
      "printed": "You may field Gork/Morkanauts as Heavy Support choices instead of Lords of War choices.",
+     "printed_markup": "You may field <bb>Gork/Morkanauts</bb> as Heavy Support choices instead of Lords of War choices.",
      "role": {
       "conditions": [
        {
@@ -916,6 +945,7 @@
     {
      "id": "dread_waaagh_meka_dread_access",
      "printed": "You gain access to the Meka Dread unit (see below)",
+     "printed_markup": "You gain access to the <bb>Meka Dread</bb> unit (see below)",
      "unlocks": [
       "codex/orks/roster/meka_dread"
      ]
@@ -932,11 +962,13 @@
    "offered_by": {
     "codex": "orks"
    },
-   "text": "Requirements\n\n- Your army must include at least 2 units of Kommandos.\n- Your Warlord must have the Kunnin but Brutal Warlord trait.\n- Your army must include at least 2 Fast Attack choices.\n\nBenefits\n\n- You may field Kommandos as Troops choices instead of Elites choices.\n- Gretchin Mob units in your army gain the Infiltrate special rule.\n- While your Warlord is alive and, on the Battlefield, you may re-roll the result when determining if an Ork unit in your army will arrive via Outflank.",
+   "text": "Requirements\n\n- Your army must include at least 2 units of Kommandos.\n- Your Warlord must have the Kunnin but Brutal Warlord trait unless they are Boss Snikrot.\n- Your army must include at least 2 Fast Attack choices.\n\nBenefits\n\n- You may field Kommandos as Troops choices instead of Elites choices.\n- Gretchin Mob units in your army gain the Infiltrate special rule.\n- While your Warlord is alive and, on the Battlefield, you may re-roll the result when determining if an Ork unit in your army will arrive via Outflank.",
+   "text_markup": "Requirements\n\n- Your army must include at least 2 units of <bb>Kommandos</bb>.\n- Your Warlord must have the Kunnin but Brutal Warlord trait unless they are <bb>Boss Snikrot</bb>.\n- Your army must include at least 2 Fast Attack choices.\n\nBenefits\n\n- You may field <bb>Kommandos</bb> as Troops choices instead of Elites choices.\n- <bb>Gretchin Mob</bb> units in your army gain the Infiltrate special rule.\n- While your Warlord is alive and, on the Battlefield, you may re-roll the result when determining if an <rb>Ork</rb> unit in your army will arrive via Outflank.",
    "restrictions": [
     {
      "id": "sneaky_gitz_mob_kommandos",
      "printed": "Your army must include at least 2 units of Kommandos.",
+     "printed_markup": "Your army must include at least 2 units of <bb>Kommandos</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -949,16 +981,24 @@
     },
     {
      "id": "sneaky_gitz_mob_warlord_trait",
-     "printed": "Your Warlord must have the Kunnin but Brutal Warlord trait.",
+     "printed": "Your Warlord must have the Kunnin but Brutal Warlord trait unless they are Boss Snikrot.",
+     "printed_markup": "Your Warlord must have the Kunnin but Brutal Warlord trait unless they are <bb>Boss Snikrot</bb>.",
      "scope": "detachment",
      "warlord": {
       "conditions": [
        {
-        "rule": {
-         "rule": "codex/orks/warlord_traits/kunnin_but_brutal",
-         "name": "Kunnin But Brutal",
-         "url": "https://longwarindex.app/warlord_traits/kunnin_but_brutal/"
-        }
+        "any_of": [
+         {
+          "rule": {
+           "rule": "codex/orks/warlord_traits/kunnin_but_brutal",
+           "name": "Kunnin But Brutal",
+           "url": "https://longwarindex.app/warlord_traits/kunnin_but_brutal/"
+          }
+         },
+         {
+          "datasheet": "codex/orks/roster/boss_snikrot"
+         }
+        ]
        }
       ]
      }
@@ -981,6 +1021,7 @@
     {
      "id": "sneaky_gitz_mob_kommandos_troops",
      "printed": "You may field Kommandos as Troops choices instead of Elites choices.",
+     "printed_markup": "You may field <bb>Kommandos</bb> as Troops choices instead of Elites choices.",
      "role": {
       "conditions": [
        {
@@ -994,6 +1035,7 @@
     {
      "id": "sneaky_gitz_mob_gretchin_mob_infiltrate",
      "printed": "Gretchin Mob units in your army gain the Infiltrate special rule.",
+     "printed_markup": "<bb>Gretchin Mob</bb> units in your army gain the Infiltrate special rule.",
      "rules": {
       "conditions": [
        {
@@ -1013,6 +1055,9 @@
    "game_time": [
     "While your Warlord is alive and, on the Battlefield, you may re-roll the result when determining if an Ork unit in your army will arrive via Outflank."
    ],
+   "game_time_markup": [
+    "While your Warlord is alive and, on the Battlefield, you may re-roll the result when determining if an <rb>Ork</rb> unit in your army will arrive via Outflank."
+   ],
    "unencoded": []
   },
   {
@@ -1023,11 +1068,13 @@
    "offered_by": {
     "codex": "orks"
    },
-   "text": "Requirements\n\n- Your army must include at least 2 units of War Bikers.\n- Your Warlord must be the Bike type.\n- Your army may not include more Fast Attack choices than it does Heavy Support choices.\n\nBenefits\n\n- You may field War Bikers as Troops choices instead of Fast Attack choices.\n- You may field Ork Buggies as Elites choices instead of Fast Attack choices.\n- You gain access to the Nob War Bikers unit (see below).",
+   "text": "Requirements\n\n- Your army must include at least 2 units of War Bikers.\n- Your Warlord must be the Bike type.\n- Your army must include more Fast Attack choices than it does Heavy Support choices.\n\nBenefits\n\n- You may field War Bikers as Troops choices instead of Fast Attack choices.\n- You may field Ork Buggies as Elites choices instead of Fast Attack choices.\n- You gain access to the Nob War Bikers unit (see below).",
+   "text_markup": "Requirements\n\n- Your army must include at least 2 units of <bb>War Bikers</bb>.\n- Your Warlord must be the <bb>Bike</bb> type.\n- Your army must include more Fast Attack choices than it does Heavy Support choices.\n\nBenefits\n\n- You may field <bb>War Bikers</bb> as Troops choices instead of Fast Attack choices.\n- You may field <bb>Ork Buggies</bb> as Elites choices instead of Fast Attack choices.\n- You gain access to the <bb>Nob War Bikers</bb> unit (see below).",
    "restrictions": [
     {
      "id": "kult_of_speed_war_bikers",
      "printed": "Your army must include at least 2 units of War Bikers.",
+     "printed_markup": "Your army must include at least 2 units of <bb>War Bikers</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -1041,6 +1088,7 @@
     {
      "id": "kult_of_speed_warlord_bike",
      "printed": "Your Warlord must be the Bike type.",
+     "printed_markup": "Your Warlord must be the <bb>Bike</bb> type.",
      "scope": "detachment",
      "warlord": {
       "conditions": [
@@ -1051,23 +1099,22 @@
      }
     },
     {
-     "id": "kult_of_speed_fast_attack_not_more_than_heavy_support",
-     "printed": "Your army may not include more Fast Attack choices than it does Heavy Support choices.",
+     "id": "kult_of_speed_more_fast_attack_than_heavy_support",
+     "printed": "Your army must include more Fast Attack choices than it does Heavy Support choices.",
      "scope": "detachment",
      "compare": {
       "more": [
        {
-        "role": "Heavy Support"
+        "role": "Fast Attack"
        }
       ],
       "than": [
        [
         {
-         "role": "Fast Attack"
+         "role": "Heavy Support"
         }
        ]
-      ],
-      "or_equal": true
+      ]
      }
     }
    ],
@@ -1075,6 +1122,7 @@
     {
      "id": "kult_of_speed_war_bikers_troops",
      "printed": "You may field War Bikers as Troops choices instead of Fast Attack choices.",
+     "printed_markup": "You may field <bb>War Bikers</bb> as Troops choices instead of Fast Attack choices.",
      "role": {
       "conditions": [
        {
@@ -1088,6 +1136,7 @@
     {
      "id": "kult_of_speed_ork_buggies_elites",
      "printed": "You may field Ork Buggies as Elites choices instead of Fast Attack choices.",
+     "printed_markup": "You may field <bb>Ork Buggies</bb> as Elites choices instead of Fast Attack choices.",
      "role": {
       "conditions": [
        {
@@ -1101,6 +1150,7 @@
     {
      "id": "kult_of_speed_nob_war_bikers_access",
      "printed": "You gain access to the Nob War Bikers unit (see below).",
+     "printed_markup": "You gain access to the <bb>Nob War Bikers</bb> unit (see below).",
      "unlocks": [
       "codex/orks/roster/nob_war_bikers"
      ]
@@ -1118,10 +1168,12 @@
     "codex": "orks"
    },
    "text": "Requirements\n\n- Your army must include at least 2 units of Squig Hog Boyz.\n- Your Warlord must have the Cavalry type.\n- Your army may not include Vehicle, Bike, Aircraft or Jetbike type units.\n\nBenefits\n\n- You may field Squig Hog Boyz as Troops choices instead of Fast Attack choices.\n- You may field Hunta Rigs as Dedicated Transport choices instead of Heavy Support choices.\n- You gain access to the Squig Mob unit (see below).",
+   "text_markup": "Requirements\n\n- Your army must include at least 2 units of <bb>Squig Hog Boyz</bb>.\n- Your Warlord must have the <bb>Cavalry</bb> type.\n- Your army may not include <bb>Vehicle, Bike, Aircraft</bb> or <bb>Jetbike</bb> type units.\n\nBenefits\n\n- You may field <bb>Squig Hog Boyz</bb> as Troops choices instead of Fast Attack choices.\n- You may field <bb>Hunta Rigs</bb> as Dedicated Transport choices instead of Heavy Support choices.\n- You gain access to the <bb>Squig Mob</bb> unit (see below).",
    "restrictions": [
     {
      "id": "squigpede_squig_hog_boyz",
      "printed": "Your army must include at least 2 units of Squig Hog Boyz.",
+     "printed_markup": "Your army must include at least 2 units of <bb>Squig Hog Boyz</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -1135,6 +1187,7 @@
     {
      "id": "squigpede_warlord_cavalry",
      "printed": "Your Warlord must have the Cavalry type.",
+     "printed_markup": "Your Warlord must have the <bb>Cavalry</bb> type.",
      "scope": "detachment",
      "warlord": {
       "conditions": [
@@ -1147,6 +1200,7 @@
     {
      "id": "squigpede_no_vehicle_bike_aircraft_jetbike",
      "printed": "Your army may not include Vehicle, Bike, Aircraft or Jetbike type units.",
+     "printed_markup": "Your army may not include <bb>Vehicle, Bike, Aircraft</bb> or <bb>Jetbike</bb> type units.",
      "scope": "detachment",
      "forbidden_units": {
       "conditions": [
@@ -1174,6 +1228,7 @@
     {
      "id": "squigpede_squig_hog_boyz_troops",
      "printed": "You may field Squig Hog Boyz as Troops choices instead of Fast Attack choices.",
+     "printed_markup": "You may field <bb>Squig Hog Boyz</bb> as Troops choices instead of Fast Attack choices.",
      "role": {
       "conditions": [
        {
@@ -1187,6 +1242,7 @@
     {
      "id": "squigpede_hunta_rigs_dedicated_transport",
      "printed": "You may field Hunta Rigs as Dedicated Transport choices instead of Heavy Support choices.",
+     "printed_markup": "You may field <bb>Hunta Rigs</bb> as Dedicated Transport choices instead of Heavy Support choices.",
      "role": {
       "conditions": [
        {
@@ -1200,6 +1256,7 @@
     {
      "id": "squigpede_squig_mob_access",
      "printed": "You gain access to the Squig Mob unit (see below).",
+     "printed_markup": "You gain access to the <bb>Squig Mob</bb> unit (see below).",
      "unlocks": [
       "codex/orks/roster/squig_mob"
      ]
@@ -1217,10 +1274,12 @@
     "codex": "orks"
    },
    "text": "Requirements\n\n- Your army must include at least 2 units of Mekboy Junka.\n- You must include at least 1 Battlewagon unit in your army.\n- All Infantry units in your army must begin the game in a Transport or in reserves.\n\nBenefits\n\n- You may field Mekboy Junkas as Troops choices instead of Fast Attack choices.\n- You may field Looted Tanks as Elites choices instead of Heavy Support choices.\n- You may field Battlewagons as Heavy Support choices instead of Dedicated Transport choices.",
+   "text_markup": "Requirements\n\n- Your army must include at least 2 units of <bb>Mekboy Junka</bb>.\n- You must include at least 1 <bb>Battlewagon</bb> unit in your army.\n- All <bb>Infantry</bb> units in your army must begin the game in a Transport or in reserves.\n\nBenefits\n\n- You may field <bb>Mekboy Junkas</bb> as Troops choices instead of Fast Attack choices.\n- You may field <bb>Looted Tanks</bb> as Elites choices instead of Heavy Support choices.\n- You may field <bb>Battlewagons</bb> as Heavy Support choices instead of Dedicated Transport choices.",
    "restrictions": [
     {
      "id": "blitz_brigade_mekboy_junka",
      "printed": "Your army must include at least 2 units of Mekboy Junka.",
+     "printed_markup": "Your army must include at least 2 units of <bb>Mekboy Junka</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -1234,6 +1293,7 @@
     {
      "id": "blitz_brigade_battlewagon",
      "printed": "You must include at least 1 Battlewagon unit in your army.",
+     "printed_markup": "You must include at least 1 <bb>Battlewagon</bb> unit in your army.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -1249,6 +1309,7 @@
     {
      "id": "blitz_brigade_mekboy_junka_troops",
      "printed": "You may field Mekboy Junkas as Troops choices instead of Fast Attack choices.",
+     "printed_markup": "You may field <bb>Mekboy Junkas</bb> as Troops choices instead of Fast Attack choices.",
      "role": {
       "conditions": [
        {
@@ -1262,6 +1323,7 @@
     {
      "id": "blitz_brigade_looted_tanks_elites",
      "printed": "You may field Looted Tanks as Elites choices instead of Heavy Support choices.",
+     "printed_markup": "You may field <bb>Looted Tanks</bb> as Elites choices instead of Heavy Support choices.",
      "role": {
       "conditions": [
        {
@@ -1275,6 +1337,7 @@
     {
      "id": "blitz_brigade_battlewagons_heavy_support",
      "printed": "You may field Battlewagons as Heavy Support choices instead of Dedicated Transport choices.",
+     "printed_markup": "You may field <bb>Battlewagons</bb> as Heavy Support choices instead of Dedicated Transport choices.",
      "role": {
       "conditions": [
        {
@@ -1289,6 +1352,9 @@
    "game_time": [
     "All Infantry units in your army must begin the game in a Transport or in reserves."
    ],
+   "game_time_markup": [
+    "All <bb>Infantry</bb> units in your army must begin the game in a Transport or in reserves."
+   ],
    "unencoded": []
   },
   {
@@ -1300,10 +1366,12 @@
     "codex": "orks"
    },
    "text": "Requirements\n\n- Your army must include at least 2 units of Flash Gitz.\n- You must include at least 1 Warboss or Kaptain Badrukk unit in your army.\n- Ork units in your army lose the Klan keyword and you may not select an Allegiance.\n\nBenefits\n\n- You may field Flash Gitz as Troops choices instead of Elites choices.\n- All Ork units in your army gain the Stubborn special rule while within 6\" of an Objective.\n- You can access to Kaptain Badrukk (see below)",
+   "text_markup": "Requirements\n\n- Your army must include at least 2 units of <bb>Flash Gitz</bb>.\n- You must include at least 1 <bb>Warboss</bb> or <bb>Kaptain Badrukk</bb> unit in your army.\n- <rb>Ork</rb> units in your army lose the <rb>Klan</rb> keyword and you may not select an Allegiance.\n\nBenefits\n\n- You may field <bb>Flash Gitz</bb> as Troops choices instead of Elites choices.\n- All <rb>Ork</rb> units in your army gain the Stubborn special rule while within 6\" of an Objective.\n- You can access to <bb>Kaptain Badrukk</bb> (see below)",
    "restrictions": [
     {
      "id": "freebooter_krew_flash_gitz",
      "printed": "Your army must include at least 2 units of Flash Gitz.",
+     "printed_markup": "Your army must include at least 2 units of <bb>Flash Gitz</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -1317,6 +1385,7 @@
     {
      "id": "freebooter_krew_warboss_or_kaptain_badrukk",
      "printed": "You must include at least 1 Warboss or Kaptain Badrukk unit in your army.",
+     "printed_markup": "You must include at least 1 <bb>Warboss</bb> or <bb>Kaptain Badrukk</bb> unit in your army.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -1337,6 +1406,7 @@
     {
      "id": "freebooter_krew_no_allegiance",
      "printed": "Ork units in your army lose the Klan keyword and you may not select an Allegiance.",
+     "printed_markup": "<rb>Ork</rb> units in your army lose the <rb>Klan</rb> keyword and you may not select an Allegiance.",
      "scope": "army",
      "no_allegiance": true
     }
@@ -1345,6 +1415,7 @@
     {
      "id": "freebooter_krew_flash_gitz_troops",
      "printed": "You may field Flash Gitz as Troops choices instead of Elites choices.",
+     "printed_markup": "You may field <bb>Flash Gitz</bb> as Troops choices instead of Elites choices.",
      "role": {
       "conditions": [
        {
@@ -1358,6 +1429,7 @@
     {
      "id": "freebooter_krew_kaptain_badrukk_access",
      "printed": "You can access to Kaptain Badrukk (see below)",
+     "printed_markup": "You can access to <bb>Kaptain Badrukk</bb> (see below)",
      "unlocks": [
       "codex/orks/roster/kaptain_badrukk"
      ]
@@ -1365,6 +1437,9 @@
    ],
    "game_time": [
     "All Ork units in your army gain the Stubborn special rule while within 6\" of an Objective."
+   ],
+   "game_time_markup": [
+    "All <rb>Ork</rb> units in your army gain the Stubborn special rule while within 6\" of an Objective."
    ],
    "unencoded": [],
    "keyword_templates": [
@@ -1384,10 +1459,12 @@
     "codex": "orks"
    },
    "text": "Requirements\n\n- Your army must include a Stompa.\n- Your army must include at least 2 Morkanaut or Gorkanauts.\n- Your army may not include any Lord of War choices that are not a Stompa or Mek Stompa.\n\nBenefits\n\n- You may field Gork/Morkanauts as Heavy Support choices instead of Lords of War choices.\n- You can access to the Stompa unit (see below).\n- You can access to the Mek Stompa unit (see below).",
+   "text_markup": "Requirements\n\n- Your army must include a <bb>Stompa</bb>.\n- Your army must include at least 2 <bb>Morkanaut</bb> or <bb>Gorkanauts</bb>.\n- Your army may not include any Lord of War choices that are not a <bb>Stompa</bb> or <bb>Mek Stompa.</bb>\n\nBenefits\n\n- You may field <bb>Gork/Morkanauts</bb> as Heavy Support choices instead of Lords of War choices.\n- You can access to the <bb>Stompa</bb> unit (see below).\n- You can access to the <bb>Mek Stompa</bb> unit (see below).",
    "restrictions": [
     {
      "id": "stompa_mob_stompa",
      "printed": "Your army must include a Stompa.",
+     "printed_markup": "Your army must include a <bb>Stompa</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -1401,6 +1478,7 @@
     {
      "id": "stompa_mob_gorkanauts_morkanauts",
      "printed": "Your army must include at least 2 Morkanaut or Gorkanauts.",
+     "printed_markup": "Your army must include at least 2 <bb>Morkanaut</bb> or <bb>Gorkanauts</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -1414,6 +1492,7 @@
     {
      "id": "stompa_mob_lords_of_war_stompa_or_mek_stompa",
      "printed": "Your army may not include any Lord of War choices that are not a Stompa or Mek Stompa.",
+     "printed_markup": "Your army may not include any Lord of War choices that are not a <bb>Stompa</bb> or <bb>Mek Stompa.</bb>",
      "scope": "detachment",
      "every_unit": {
       "of": [
@@ -1440,6 +1519,7 @@
     {
      "id": "stompa_mob_gorkmorkanauts_heavy_support",
      "printed": "You may field Gork/Morkanauts as Heavy Support choices instead of Lords of War choices.",
+     "printed_markup": "You may field <bb>Gork/Morkanauts</bb> as Heavy Support choices instead of Lords of War choices.",
      "role": {
       "conditions": [
        {
@@ -1453,6 +1533,7 @@
     {
      "id": "stompa_mob_stompa_access",
      "printed": "You can access to the Stompa unit (see below).",
+     "printed_markup": "You can access to the <bb>Stompa</bb> unit (see below).",
      "unlocks": [
       "codex/orks/roster/stompa"
      ]
@@ -1460,6 +1541,7 @@
     {
      "id": "stompa_mob_mek_stompa_access",
      "printed": "You can access to the Mek Stompa unit (see below).",
+     "printed_markup": "You can access to the <bb>Mek Stompa</bb> unit (see below).",
      "unlocks": [
       "codex/orks/roster/mek_stompa"
      ]
@@ -1477,10 +1559,12 @@
     "codex": "orks"
    },
    "text": "Requirements\n\n- Your army must include at least 1 Grot Tank Kommander in your army.\n- You must include at least 2 Grot Tank Units in your army.\n- Your army must include at least 1 Grot Mega Tank.\n- Your Army may not contain any units with the Klan Keyword.\n\nBenefits\n\n- You may field Grot Tanks as Troops choices instead of Elite choices.\n- The Grot Tank Kommander ignores the Support Squad special rule.\n- Once per game, you may summon Da Red Gobbo (see below). Da Red Gobbo arrives via Deep Strike and is considered to always arrive on target.",
+   "text_markup": "Requirements\n\n- Your army must include at least 1 <bb>Grot Tank Kommander</bb> in your army.\n- You must include at least 2 <bb>Grot Tank</bb> Units in your army.\n- Your army must include at least 1 <bb>Grot Mega Tank</bb>.\n- Your Army may not contain any units with the <rb>Klan</rb> Keyword.\n\nBenefits\n\n- You may field <bb>Grot Tanks</bb> as Troops choices instead of Elite choices.\n- The <bb>Grot Tank Kommander</bb> ignores the Support Squad special rule.\n- Once per game, you may summon <bb>Da Red Gobbo</bb> (see below). <bb>Da Red Gobbo</bb> arrives via Deep Strike and is considered to always arrive on target.",
    "restrictions": [
     {
      "id": "grotzkrieg_grot_tank_kommander",
      "printed": "Your army must include at least 1 Grot Tank Kommander in your army.",
+     "printed_markup": "Your army must include at least 1 <bb>Grot Tank Kommander</bb> in your army.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -1494,6 +1578,7 @@
     {
      "id": "grotzkrieg_grot_tanks",
      "printed": "You must include at least 2 Grot Tank Units in your army.",
+     "printed_markup": "You must include at least 2 <bb>Grot Tank</bb> Units in your army.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -1507,6 +1592,7 @@
     {
      "id": "grotzkrieg_grot_mega_tank",
      "printed": "Your army must include at least 1 Grot Mega Tank.",
+     "printed_markup": "Your army must include at least 1 <bb>Grot Mega Tank</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -1520,6 +1606,7 @@
     {
      "id": "grotzkrieg_no_klan_keyword",
      "printed": "Your Army may not contain any units with the Klan Keyword.",
+     "printed_markup": "Your Army may not contain any units with the <rb>Klan</rb> Keyword.",
      "scope": "detachment",
      "forbidden_units": {
       "conditions": [
@@ -1534,6 +1621,7 @@
     {
      "id": "grotzkrieg_grot_tanks_troops",
      "printed": "You may field Grot Tanks as Troops choices instead of Elite choices.",
+     "printed_markup": "You may field <bb>Grot Tanks</bb> as Troops choices instead of Elite choices.",
      "role": {
       "conditions": [
        {
@@ -1547,6 +1635,7 @@
     {
      "id": "grotzkrieg_grot_tank_kommander_support_squad",
      "printed": "The Grot Tank Kommander ignores the Support Squad special rule.",
+     "printed_markup": "The <bb>Grot Tank Kommander</bb> ignores the Support Squad special rule.",
      "suppress_rules": {
       "conditions": [
        {
@@ -1565,6 +1654,7 @@
     {
      "id": "grotzkrieg_da_red_gobbo_access",
      "printed": "Once per game, you may summon Da Red Gobbo (see below).",
+     "printed_markup": "Once per game, you may summon <bb>Da Red Gobbo</bb> (see below).",
      "unlocks": [
       "codex/orks/roster/da_red_gobbo"
      ]
@@ -1572,6 +1662,9 @@
    ],
    "game_time": [
     "Da Red Gobbo arrives via Deep Strike and is considered to always arrive on target."
+   ],
+   "game_time_markup": [
+    "<bb>Da Red Gobbo</bb> arrives via Deep Strike and is considered to always arrive on target."
    ],
    "unencoded": []
   }

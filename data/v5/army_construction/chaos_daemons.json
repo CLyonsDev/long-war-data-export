@@ -1,5 +1,5 @@
 {
- "data_version": "9c344a197d5afbe6",
+ "data_version": "9997bf73ff0e02b8",
  "format": 1,
  "faction": "chaos_daemons",
  "codex": {
@@ -309,10 +309,12 @@
     "codex": "chaos_daemons"
    },
    "text": "Restrictions\n\n- Your army must include at least 1 Herald unit.\n- Your army must include at least 1 Greater Daemon unit.\n- Either a Greater Daemon, Daemon Prince or a Herald must be your Warlord.\n\nBenefit\n\n- Place on the board 3 Warp Portal Markers during deployment. Daemon units that arrive via Deep Strike wholly within 12\" of a Warp Portal Marker never scatter.\n- You may include 1 additional HQ, Troops, Fast Attack, Elites and Heavy Support choice for every 1000pts.\n- You may field Daemon Brutes as Troops choices.",
+   "text_markup": "Restrictions\n\n- Your army must include at least 1 <rb>Herald</rb> unit.\n- Your army must include at least 1 <rb>Greater Daemon</rb> unit.\n- Either a <rb>Greater Daemon</rb>, <rb>Daemon Prince</rb> or a <rb>Herald</rb> must be your Warlord.\n\nBenefit\n\n- Place on the board 3 Warp Portal Markers during deployment. <rb>Daemon</rb> units that arrive via Deep Strike wholly within 12\" of a Warp Portal Marker never scatter.\n- You may include 1 additional HQ, Troops, Fast Attack, Elites and Heavy Support choice for every 1000pts.\n- You may field <bb>Daemon Brutes</bb> as Troops choices.",
    "restrictions": [
     {
      "id": "herald_unit",
      "printed": "Your army must include at least 1 Herald unit.",
+     "printed_markup": "Your army must include at least 1 <rb>Herald</rb> unit.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -339,6 +341,7 @@
     {
      "id": "greater_daemon_unit",
      "printed": "Your army must include at least 1 Greater Daemon unit.",
+     "printed_markup": "Your army must include at least 1 <rb>Greater Daemon</rb> unit.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -352,6 +355,7 @@
     {
      "id": "warlord_choice",
      "printed": "Either a Greater Daemon, Daemon Prince or a Herald must be your Warlord.",
+     "printed_markup": "Either a <rb>Greater Daemon</rb>, <rb>Daemon Prince</rb> or a <rb>Herald</rb> must be your Warlord.",
      "scope": "detachment",
      "warlord": {
       "conditions": [
@@ -449,6 +453,7 @@
     {
      "id": "daemon_brutes_troops",
      "printed": "You may field Daemon Brutes as Troops choices.",
+     "printed_markup": "You may field <bb>Daemon Brutes</bb> as Troops choices.",
      "role": {
       "conditions": [
        {
@@ -463,6 +468,9 @@
    "game_time": [
     "Place on the board 3 Warp Portal Markers during deployment. Daemon units that arrive via Deep Strike wholly within 12\" of a Warp Portal Marker never scatter."
    ],
+   "game_time_markup": [
+    "Place on the board 3 Warp Portal Markers during deployment. <rb>Daemon</rb> units that arrive via Deep Strike wholly within 12\" of a Warp Portal Marker never scatter."
+   ],
    "unencoded": []
   },
   {
@@ -474,10 +482,12 @@
     "codex": "chaos_daemons"
    },
    "text": "Restrictions\n\n- Your army may only include units with the Khorne keyword.\n- Your army must include at least 1 unit of Bloodcrushers.\n- Your army must include at least 1 Herald or Greater Daemon.\n\nBenefit\n\n- You may field Bloodcrushers as Troops choices.\n- Bloodthirsters are now Limit: 3 per Detachment instead of 1.\n- You may include 1 additional Troops, Fast Attack, and Elite slot per 1000pts.",
+   "text_markup": "Restrictions\n\n- Your army may only include units with the <rb>Khorne</rb> keyword.\n- Your army must include at least 1 unit of <bb>Bloodcrushers</bb>.\n- Your army must include at least 1 <rb>Herald</rb> or <rb>Greater Daemon</rb>.\n\nBenefit\n\n- You may field <bb>Bloodcrushers</bb> as Troops choices.\n- <bb>Bloodthirsters</bb> are now Limit: 3 per Detachment instead of 1.\n- You may include 1 additional Troops, Fast Attack, and Elite slot per 1000pts.",
    "restrictions": [
     {
      "id": "only_khorne",
      "printed": "Your army may only include units with the Khorne keyword.",
+     "printed_markup": "Your army may only include units with the <rb>Khorne</rb> keyword.",
      "scope": "detachment",
      "every_unit": {
       "must": [
@@ -490,6 +500,7 @@
     {
      "id": "bloodcrushers_min",
      "printed": "Your army must include at least 1 unit of Bloodcrushers.",
+     "printed_markup": "Your army must include at least 1 unit of <bb>Bloodcrushers</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -503,6 +514,7 @@
     {
      "id": "herald_or_greater_daemon",
      "printed": "Your army must include at least 1 Herald or Greater Daemon.",
+     "printed_markup": "Your army must include at least 1 <rb>Herald</rb> or <rb>Greater Daemon</rb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -534,6 +546,7 @@
     {
      "id": "bloodcrushers_troops",
      "printed": "You may field Bloodcrushers as Troops choices.",
+     "printed_markup": "You may field <bb>Bloodcrushers</bb> as Troops choices.",
      "role": {
       "conditions": [
        {
@@ -547,6 +560,7 @@
     {
      "id": "bloodthirsters_limit",
      "printed": "Bloodthirsters are now Limit: 3 per Detachment instead of 1.",
+     "printed_markup": "<bb>Bloodthirsters</bb> are now Limit: 3 per Detachment instead of 1.",
      "limit": {
       "conditions": [
        {
@@ -606,10 +620,12 @@
     "codex": "chaos_daemons"
    },
    "text": "Restrictions\n\n- Your army may only include units with the Nurgle Keyword.\n- Your army must include either Epidemius or a Spoilpox Scrivener.\n- Your army must include at least 1 Herald or Greater Daemon.\n\nBenefit\n\n- You may field Plague Drones as Troops choices.\n- Great Unclean Ones are Limited: 3 per detachment instead of 1.\n- You may include 1 additional Troops, Fast Attack and Elites slot per 1000pts.",
+   "text_markup": "Restrictions\n\n- Your army may only include units with the <rb>Nurgle</rb> Keyword.\n- Your army must include either <bb>Epidemius</bb> or a <bb>Spoilpox Scrivener</bb>.\n- Your army must include at least 1 <rb>Herald</rb> or <rb>Greater Daemon</rb>.\n\nBenefit\n\n- You may field <bb>Plague Drones</bb> as Troops choices.\n- <bb>Great Unclean Ones</bb> are Limited: 3 per detachment instead of 1.\n- You may include 1 additional Troops, Fast Attack and Elites slot per 1000pts.",
    "restrictions": [
     {
      "id": "only_nurgle",
      "printed": "Your army may only include units with the Nurgle Keyword.",
+     "printed_markup": "Your army may only include units with the <rb>Nurgle</rb> Keyword.",
      "scope": "detachment",
      "every_unit": {
       "must": [
@@ -622,6 +638,7 @@
     {
      "id": "epidemius_or_spoilpox",
      "printed": "Your army must include either Epidemius or a Spoilpox Scrivener.",
+     "printed_markup": "Your army must include either <bb>Epidemius</bb> or a <bb>Spoilpox Scrivener</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -646,6 +663,7 @@
     {
      "id": "herald_or_greater_daemon",
      "printed": "Your army must include at least 1 Herald or Greater Daemon.",
+     "printed_markup": "Your army must include at least 1 <rb>Herald</rb> or <rb>Greater Daemon</rb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -677,6 +695,7 @@
     {
      "id": "plague_drones_troops",
      "printed": "You may field Plague Drones as Troops choices.",
+     "printed_markup": "You may field <bb>Plague Drones</bb> as Troops choices.",
      "role": {
       "conditions": [
        {
@@ -690,6 +709,7 @@
     {
      "id": "great_unclean_ones_limit",
      "printed": "Great Unclean Ones are Limited: 3 per detachment instead of 1.",
+     "printed_markup": "<bb>Great Unclean Ones</bb> are Limited: 3 per detachment instead of 1.",
      "limit": {
       "conditions": [
        {
@@ -749,10 +769,12 @@
     "codex": "chaos_daemons"
    },
    "text": "Restrictions\n\n- Your army may only include units with the Slaanesh Keyword.\n- Your army must include at least 1 Greater Daemon.\n- Your army must not include Soul Grinders or Chaos Spawn.\n\nBenefit\n\n- You may field Hellflayer Chariots units as Heavy Support choices.\n- Keepers of Secrets are now Limited: 3 instead of 1.\n- You may field Seekers as Troop choices.",
+   "text_markup": "Restrictions\n\n- Your army may only include units with the <rb>Slaanesh</rb> Keyword.\n- Your army must include at least 1 <rb>Greater Daemon</rb>.\n- Your army must not include <bb>Soul Grinders</bb> or <bb>Chaos Spawn</bb>.\n\nBenefit\n\n- You may field <bb>Hellflayer Chariots</bb> units as Heavy Support choices.\n- <bb>Keepers of Secrets</bb> are now Limited: 3 instead of 1.\n- You may field <bb>Seekers</bb> as Troop choices.",
    "restrictions": [
     {
      "id": "only_slaanesh",
      "printed": "Your army may only include units with the Slaanesh Keyword.",
+     "printed_markup": "Your army may only include units with the <rb>Slaanesh</rb> Keyword.",
      "scope": "detachment",
      "every_unit": {
       "must": [
@@ -765,6 +787,7 @@
     {
      "id": "greater_daemon_min",
      "printed": "Your army must include at least 1 Greater Daemon.",
+     "printed_markup": "Your army must include at least 1 <rb>Greater Daemon</rb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -778,6 +801,7 @@
     {
      "id": "no_soul_grinders_or_chaos_spawn",
      "printed": "Your army must not include Soul Grinders or Chaos Spawn.",
+     "printed_markup": "Your army must not include <bb>Soul Grinders</bb> or <bb>Chaos Spawn</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -800,6 +824,7 @@
     {
      "id": "hellflayer_chariots_heavy_support",
      "printed": "You may field Hellflayer Chariots units as Heavy Support choices.",
+     "printed_markup": "You may field <bb>Hellflayer Chariots</bb> units as Heavy Support choices.",
      "role": {
       "conditions": [
        {
@@ -813,6 +838,7 @@
     {
      "id": "keepers_of_secrets_limit",
      "printed": "Keepers of Secrets are now Limited: 3 instead of 1.",
+     "printed_markup": "<bb>Keepers of Secrets</bb> are now Limited: 3 instead of 1.",
      "limit": {
       "conditions": [
        {
@@ -826,6 +852,7 @@
     {
      "id": "seekers_troops",
      "printed": "You may field Seekers as Troop choices.",
+     "printed_markup": "You may field <bb>Seekers</bb> as Troop choices.",
      "role": {
       "conditions": [
        {
@@ -849,10 +876,12 @@
     "codex": "chaos_daemons"
    },
    "text": "Restrictions\n\n- Your army may only include units with the Tzeentch Keyword.\n- Your army must include at least 2 units of Pink Horrors.\n- Your army must include at least 1 unit of Screamers of Tzeentch.\n\nBenefit\n\n- You may field Screamers of Tzeentch as Troops choices.\n- Lord of Change are now Limited: 3 per detachment instead of 1.\n- You may include 1 additional Troopers, Fast Attack and Elites slot in your army per 1000pts.",
+   "text_markup": "Restrictions\n\n- Your army may only include units with the <rb>Tzeentch</rb> Keyword.\n- Your army must include at least 2 units of <bb>Pink Horrors</bb>.\n- Your army must include at least 1 unit of <bb>Screamers of Tzeentch</bb>.\n\nBenefit\n\n- You may field <bb>Screamers of Tzeentch</bb> as Troops choices.\n- <bb>Lord of Change</bb> are now Limited: 3 per detachment instead of 1.\n- You may include 1 additional Troopers, Fast Attack and Elites slot in your army per 1000pts.",
    "restrictions": [
     {
      "id": "only_tzeentch",
      "printed": "Your army may only include units with the Tzeentch Keyword.",
+     "printed_markup": "Your army may only include units with the <rb>Tzeentch</rb> Keyword.",
      "scope": "detachment",
      "every_unit": {
       "must": [
@@ -865,6 +894,7 @@
     {
      "id": "pink_horrors_min",
      "printed": "Your army must include at least 2 units of Pink Horrors.",
+     "printed_markup": "Your army must include at least 2 units of <bb>Pink Horrors</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -878,6 +908,7 @@
     {
      "id": "screamers_min",
      "printed": "Your army must include at least 1 unit of Screamers of Tzeentch.",
+     "printed_markup": "Your army must include at least 1 unit of <bb>Screamers of Tzeentch</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -893,6 +924,7 @@
     {
      "id": "screamers_troops",
      "printed": "You may field Screamers of Tzeentch as Troops choices.",
+     "printed_markup": "You may field <bb>Screamers of Tzeentch</bb> as Troops choices.",
      "role": {
       "conditions": [
        {
@@ -906,6 +938,7 @@
     {
      "id": "lord_of_change_limit",
      "printed": "Lord of Change are now Limited: 3 per detachment instead of 1.",
+     "printed_markup": "<bb>Lord of Change</bb> are now Limited: 3 per detachment instead of 1.",
      "limit": {
       "conditions": [
        {

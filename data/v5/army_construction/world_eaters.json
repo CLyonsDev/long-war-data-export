@@ -1,5 +1,5 @@
 {
- "data_version": "19783c2a7fd2b075",
+ "data_version": "b27cd6d70568d832",
  "format": 1,
  "faction": "world_eaters",
  "codex": {
@@ -442,6 +442,7 @@
     {
      "id": "mark_of_khorne_or_keyword",
      "printed": "All of your units must have the Mark of Khorne or Khorne Keyword.",
+     "printed_markup": "All of your units must have the Mark of Khorne or <rb>Khorne</rb> Keyword.",
      "scope": "detachment",
      "every_unit": {
       "must": [
@@ -467,6 +468,7 @@
     {
      "id": "allies_khorne_keyword",
      "printed": "You may only include allied units from Codex Chaos Daemons and Codex Renegades & Heretics that have the Khorne Keyword.",
+     "printed_markup": "You may only include allied units from Codex Chaos Daemons and Codex Renegades & Heretics that have the <rb>Khorne</rb> Keyword.",
      "scope": "detachment",
      "allies": {
       "factions": [
@@ -492,6 +494,7 @@
     {
      "id": "no_psyker_any_detachment",
      "printed": "Your army may not include units with the Psyker keyword in any detachment.",
+     "printed_markup": "Your army may not include units with the <rb>Psyker</rb> keyword in any detachment.",
      "scope": "army",
      "units": {
       "conditions": [
@@ -520,6 +523,10 @@
     "World Eaters units do not take Panic Tests in the Combat Phase.",
     "All Panic tests taken in the Combat Phase are assumed to have automatically been passed."
    ],
+   "game_time_markup": [
+    "<rb>World Eaters</rb> units do not take Panic Tests in the Combat Phase.",
+    "All Panic tests taken in the Combat Phase are assumed to have automatically been passed."
+   ],
    "unencoded": []
   }
  ],
@@ -533,10 +540,12 @@
     "allegiance": "codex/world_eaters/allegiances/allegiance_world_eaters"
    },
    "text": "Requirements\n\n- Your army must include at least 1 Khorne Berzerker unit.\n- Your army must include at least 1 Eightbound unit.\n- You may not include an Allied Detachment in your Army.\n- Your army may not include Bike, Cavalry, Aircraft or Vehicle type units that do not have the Transport special rule.\n\nBenefits\n\n- Khorne Berzerker units in your army gain the Blood Hungry special rule.\n- You may field Red Butchers at Troops Choices but they gain the Support Squad special rule.\n- Eightbound become Limited: 3 per Detachment.",
+   "text_markup": "Requirements\n\n- Your army must include at least 1 <bb>Khorne Berzerker</bb> unit.\n- Your army must include at least 1 <bb>Eightbound</bb> unit.\n- You may not include an Allied Detachment in your Army.\n- Your army may not include <bb>Bike</bb>, <bb>Cavalry</bb>, <bb>Aircraft</bb> or <bb>Vehicle</bb> type units that do not have the Transport special rule.\n\nBenefits\n\n- <bb>Khorne Berzerker</bb> units in your army gain the Blood Hungry special rule.\n- You may field <bb>Red Butchers</bb> at Troops Choices but they gain the Support Squad special rule.\n- <bb>Eightbound</bb> become Limited: 3 per Detachment.",
    "restrictions": [
     {
      "id": "khorne_berzerker_unit",
      "printed": "Your army must include at least 1 Khorne Berzerker unit.",
+     "printed_markup": "Your army must include at least 1 <bb>Khorne Berzerker</bb> unit.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -550,6 +559,7 @@
     {
      "id": "eightbound_unit",
      "printed": "Your army must include at least 1 Eightbound unit.",
+     "printed_markup": "Your army must include at least 1 <bb>Eightbound</bb> unit.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -569,6 +579,7 @@
     {
      "id": "no_non_transport_bikes_etc",
      "printed": "Your army may not include Bike, Cavalry, Aircraft or Vehicle type units that do not have the Transport special rule.",
+     "printed_markup": "Your army may not include <bb>Bike</bb>, <bb>Cavalry</bb>, <bb>Aircraft</bb> or <bb>Vehicle</bb> type units that do not have the Transport special rule.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -602,6 +613,7 @@
     {
      "id": "khorne_berzerkers_blood_hungry",
      "printed": "Khorne Berzerker units in your army gain the Blood Hungry special rule.",
+     "printed_markup": "<bb>Khorne Berzerker</bb> units in your army gain the Blood Hungry special rule.",
      "rules": {
       "conditions": [
        {
@@ -620,6 +632,7 @@
     {
      "id": "red_butchers_troops",
      "printed": "You may field Red Butchers at Troops Choices but they gain the Support Squad special rule.",
+     "printed_markup": "You may field <bb>Red Butchers</bb> at Troops Choices but they gain the Support Squad special rule.",
      "role": {
       "conditions": [
        {
@@ -633,6 +646,7 @@
     {
      "id": "red_butchers_troops_support_squad",
      "printed": "You may field Red Butchers at Troops Choices but they gain the Support Squad special rule.",
+     "printed_markup": "You may field <bb>Red Butchers</bb> at Troops Choices but they gain the Support Squad special rule.",
      "rules": {
       "conditions": [
        {
@@ -654,6 +668,7 @@
     {
      "id": "eightbound_limit",
      "printed": "Eightbound become Limited: 3 per Detachment.",
+     "printed_markup": "<bb>Eightbound</bb> become Limited: 3 per Detachment.",
      "limit": {
       "conditions": [
        {
@@ -677,6 +692,7 @@
     "allegiance": "codex/world_eaters/allegiances/allegiance_world_eaters"
    },
    "text": "Requirements\n\n- Your army must include at least 1 unit with the Daemon special rule for every 1000pts.\n- Your army must include a Bloodthirster or Daemon Prince unit.\n- Your army must include at least 1 Cultist Mob.\n\nBenefits\n\n- You may field units from Codex – Chaos Daemons in your Primary Detachment that have the Mark of Khorne.\n- You may field units from Codex – Renegades & Heretics in your Primary Detachment so long as they have the Mark of Khorne.\n- Once per game, select a single enemy unit to be smashed by meteors/flaming skulls. The target unit takes D3+1, Strength 8, AP- Automatic hits. Roll wounds and saves as normal. Cover Saves may not be taken against these hits.",
+   "text_markup": "Requirements\n\n- Your army must include at least 1 unit with the Daemon special rule for every 1000pts.\n- Your army must include a <bb>Bloodthirster</bb> or <rb>Daemon Prince</rb> unit.\n- Your army must include at least 1 <bb>Cultist Mob</bb>.\n\nBenefits\n\n- You may field units from Codex – Chaos Daemons in your Primary Detachment that have the Mark of Khorne.\n- You may field units from Codex – Renegades & Heretics in your Primary Detachment so long as they have the Mark of Khorne.\n- Once per game, select a single enemy unit to be smashed by meteors/flaming skulls. The target unit takes D3+1, Strength 8, AP- Automatic hits. Roll wounds and saves as normal. Cover Saves may not be taken against these hits.",
    "restrictions": [
     {
      "id": "daemon_rule_per_points",
@@ -713,6 +729,7 @@
     {
      "id": "bloodthirster_or_daemon_prince",
      "printed": "Your army must include a Bloodthirster or Daemon Prince unit.",
+     "printed_markup": "Your army must include a <bb>Bloodthirster</bb> or <rb>Daemon Prince</rb> unit.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -722,7 +739,7 @@
           "datasheet": "codex/chaos_daemons/roster/bloodthirster"
          },
          {
-          "datasheet": "codex/chaos_space_marines/roster/daemon_prince"
+          "keyword": "Daemon Prince"
          }
         ]
        }
@@ -733,6 +750,7 @@
     {
      "id": "cultist_mob",
      "printed": "Your army must include at least 1 Cultist Mob.",
+     "printed_markup": "Your army must include at least 1 <bb>Cultist Mob</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [

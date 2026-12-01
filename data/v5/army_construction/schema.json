@@ -329,12 +329,26 @@
      },
      "description": "Each sentence that acts in play, as text."
     },
+    "game_time_markup": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "description": "Each sentence of game_time, at the same position, with the colour tags of the page: <rb>...</rb> marks a red keyword and <bb>...</bb> a blue unit name. A sentence with no mark is as in game_time. Without the tags each item is equal to the item of game_time, character for character. No tag contains another tag, and no tag continues past a line break. Absent if the page marks no word of the sentences."
+    },
     "unencoded": {
      "type": "array",
      "items": {
       "type": "string"
      },
      "description": "Each list-building or display sentence that the format cannot hold."
+    },
+    "unencoded_markup": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "description": "Each sentence of unencoded, at the same position, with the colour tags of the page: <rb>...</rb> marks a red keyword and <bb>...</bb> a blue unit name. A sentence with no mark is as in unencoded. Without the tags each item is equal to the item of unencoded, character for character. No tag contains another tag, and no tag continues past a line break. Absent if the page marks no word of the sentences."
     },
     "print_defect": {
      "type": "string"
@@ -489,6 +503,13 @@
      },
      "description": "Each sentence that acts in play, as text."
     },
+    "game_time_markup": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "description": "Each sentence of game_time, at the same position, with the colour tags of the page: <rb>...</rb> marks a red keyword and <bb>...</bb> a blue unit name. A sentence with no mark is as in game_time. Without the tags each item is equal to the item of game_time, character for character. No tag contains another tag, and no tag continues past a line break. Absent if the page marks no word of the sentences."
+    },
     "unencoded": {
      "type": "array",
      "items": {
@@ -496,11 +517,22 @@
      },
      "description": "Each list-building or display sentence that the format cannot hold."
     },
+    "unencoded_markup": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "description": "Each sentence of unencoded, at the same position, with the colour tags of the page: <rb>...</rb> marks a red keyword and <bb>...</bb> a blue unit name. A sentence with no mark is as in unencoded. Without the tags each item is equal to the item of unencoded, character for character. No tag contains another tag, and no tag continues past a line break. Absent if the page marks no word of the sentences."
+    },
     "print_defect": {
      "type": "string"
     },
     "text": {
      "type": "string"
+    },
+    "text_markup": {
+     "type": "string",
+     "description": "The rules text with the colour tags of the page: <rb>...</rb> marks a red keyword and <bb>...</bb> a blue unit name. Without these tags it is equal to text, character for character. No tag contains another tag, and no tag continues past a line break. Absent if the page marks no word of the text."
     },
     "keyword_templates": {
      "type": "array",
@@ -570,6 +602,10 @@
     },
     "printed": {
      "type": "string"
+    },
+    "printed_markup": {
+     "type": "string",
+     "description": "printed with the colour tags of the page: <rb>...</rb> marks a red keyword and <bb>...</bb> a blue unit name. Without these tags it is equal to printed, character for character. No tag contains another tag, and no tag continues past a line break. Absent if the page marks no word of the sentence."
     },
     "page": {
      "type": "integer"
@@ -1082,6 +1118,10 @@
     },
     "printed": {
      "type": "string"
+    },
+    "printed_markup": {
+     "type": "string",
+     "description": "printed with the colour tags of the page: <rb>...</rb> marks a red keyword and <bb>...</bb> a blue unit name. Without these tags it is equal to printed, character for character. No tag contains another tag, and no tag continues past a line break. Absent if the page marks no word of the sentence."
     },
     "page": {
      "type": "integer"

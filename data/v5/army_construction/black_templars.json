@@ -1,5 +1,5 @@
 {
- "data_version": "5db0a8f203c8ce1f",
+ "data_version": "4e91d4d9f4d4a799",
  "format": 1,
  "faction": "black_templars",
  "codex": {
@@ -427,6 +427,7 @@
      "page": 3,
      "url": "https://longwarindex.app/codex/black_templars/",
      "printed": "Your army may not include any units with the Psyker keyword except as part of an Allied detachment.",
+     "printed_markup": "Your army may not include any units with the <rb>Psyker</rb> keyword except as part of an Allied detachment.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -495,6 +496,7 @@
     {
      "id": "crusader_squad_minimum",
      "printed": "A Black Templars army must contain at least 1 unit of Crusader Squad for every 1000pts.",
+     "printed_markup": "A <rb>Black Templars</rb> army must contain at least 1 unit of <bb>Crusader Squad</bb> for every 1000pts.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -511,6 +513,7 @@
     {
      "id": "lieutenant_no_librarian",
      "printed": "Black Templars Space Marines Lieutenant may not purchase the Librarian option and no Black Templar unit in your army may have the Psyker (x) special rule.",
+     "printed_markup": "<rb>Black Templars</rb> <bb>Space Marines Lieutenant</bb> may not purchase the Librarian option and no <rb>Black Templar</rb> unit in your army may have the Psyker (x) special rule.",
      "scope": "detachment",
      "forbidden_options": {
       "choices": [
@@ -524,6 +527,7 @@
     {
      "id": "no_chapter_master",
      "printed": "Black Templars Space Marines Captains may not purchase the Chapter Master option.",
+     "printed_markup": "<rb>Black Templars</rb> <bb>Space Marines Captains</bb> may not purchase the Chapter Master option.",
      "scope": "detachment",
      "forbidden_options": {
       "choices": [
@@ -544,6 +548,14 @@
     "\"Accept any challenge, no matter the odds\": All Black Templars gain the Zealot special rule.",
     "Black Templars units may never voluntarily Go to Ground."
    ],
+   "game_time_markup": [
+    "A Black Templars army must select 2 of the following Vows at the beginning of the Game, after deployment but before the first turn begins:",
+    "\"Suffer not the Unclean to live\": All <rb>Black Templars</rb> gain the Crusader special rule.",
+    "\"Uphold the honour of the Emperor\": All <rb>Black Templars</rb> gain the Stubborn special rule.",
+    "\"Abhor the Witch, Deny the Witch\": All <rb>Black Templars</rb> gain the Indomitable Spirit (5+) special rule.",
+    "\"Accept any challenge, no matter the odds\": All <rb>Black Templars</rb> gain the Zealot special rule.",
+    "<rb>Black Templars</rb> units may never voluntarily Go to Ground."
+   ],
    "unencoded": []
   }
  ],
@@ -557,10 +569,12 @@
     "allegiance": "codex/black_templars/allegiances/allegiance_black_templars"
    },
    "text": "Restrictions\n\n- Your army must include at least 1 The Emperor's Champion unit.\n- A Captain must be your Warlord.\n- Your army must include at least 2 Crusader squads.\n\nBenefits\n\n- Once per game, at the start of your Movement Phase, you can swap 1 Vow which you selected during Deployment to be active for a different Vow you did not select during Deployment.\n- You may field 1 Sword Brethren unit as a Troops Choices with the Support Squad special rule.\n- The Emperor's Champion does not take up a Force Organization Slot.",
+   "text_markup": "Restrictions\n\n- Your army must include at least 1 <bb>The Emperor's Champion</bb> unit.\n- A <rb>Captain</rb> must be your Warlord.\n- Your army must include at least 2 <bb>Crusader squads</bb>.\n\nBenefits\n\n- Once per game, at the start of your Movement Phase, you can swap 1 Vow which you selected during Deployment to be active for a different Vow you did not select during Deployment.\n- You may field 1 <bb>Sword Brethren</bb> unit as a Troops Choices with the Support Squad special rule.\n- <bb>The Emperor's Champion</bb> does not take up a Force Organization Slot.",
    "restrictions": [
     {
      "id": "emperors_champion_unit",
      "printed": "Your army must include at least 1 The Emperor's Champion unit.",
+     "printed_markup": "Your army must include at least 1 <bb>The Emperor's Champion</bb> unit.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -574,6 +588,7 @@
     {
      "id": "captain_warlord",
      "printed": "A Captain must be your Warlord.",
+     "printed_markup": "A <rb>Captain</rb> must be your Warlord.",
      "scope": "detachment",
      "warlord": {
       "conditions": [
@@ -586,6 +601,7 @@
     {
      "id": "crusader_squad_minimum",
      "printed": "Your army must include at least 2 Crusader squads.",
+     "printed_markup": "Your army must include at least 2 <bb>Crusader squads</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -601,6 +617,7 @@
     {
      "id": "sword_brethren_troops",
      "printed": "You may field 1 Sword Brethren unit as a Troops Choices with the Support Squad special rule.",
+     "printed_markup": "You may field 1 <bb>Sword Brethren</bb> unit as a Troops Choices with the Support Squad special rule.",
      "role": {
       "conditions": [
        {
@@ -615,6 +632,7 @@
     {
      "id": "sword_brethren_support_squad",
      "printed": "You may field 1 Sword Brethren unit as a Troops Choices with the Support Squad special rule.",
+     "printed_markup": "You may field 1 <bb>Sword Brethren</bb> unit as a Troops Choices with the Support Squad special rule.",
      "rules": {
       "conditions": [
        {
@@ -636,6 +654,7 @@
     {
      "id": "emperors_champion_no_slot",
      "printed": "The Emperor's Champion does not take up a Force Organization Slot.",
+     "printed_markup": "<bb>The Emperor's Champion</bb> does not take up a Force Organization Slot.",
      "unslotted": {
       "conditions": [
        {
@@ -660,10 +679,12 @@
     "allegiance": "codex/black_templars/allegiances/allegiance_black_templars"
    },
    "text": "Restrictions\n\n- Your Army must include Chaplain Grimaldus.\n- Chaplain Grimaldus must be your Warlord.\n- Your army may not include a Space Marine Captain.\n- Your army must include 1 Space Marine Command Squad.\n\nBenefits\n\n- All Black Templars units in your army gain the Last Stand special rule.\n- You may field Space Marine Command Squads without taking up a Force Organization Slot.\n- You may field Sword Brethren as Troops choices.",
+   "text_markup": "Restrictions\n\n- Your Army must include <bb>Chaplain Grimaldus</bb>.\n- <bb>Chaplain Grimaldus</bb> must be your Warlord.\n- Your army may not include a <bb>Space Marine Captain</bb>.\n- Your army must include 1 <bb>Space Marine Command Squad</bb>.\n\nBenefits\n\n- All <rb>Black Templars</rb> units in your army gain the Last Stand special rule.\n- You may field <bb>Space Marine Command Squads</bb> without taking up a Force Organization Slot.\n- You may field <bb>Sword Brethren</bb> as Troops choices.",
    "restrictions": [
     {
      "id": "chaplain_grimaldus_unit",
      "printed": "Your Army must include Chaplain Grimaldus.",
+     "printed_markup": "Your Army must include <bb>Chaplain Grimaldus</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -677,6 +698,7 @@
     {
      "id": "chaplain_grimaldus_warlord",
      "printed": "Chaplain Grimaldus must be your Warlord.",
+     "printed_markup": "<bb>Chaplain Grimaldus</bb> must be your Warlord.",
      "scope": "detachment",
      "warlord": {
       "conditions": [
@@ -689,6 +711,7 @@
     {
      "id": "no_space_marine_captain",
      "printed": "Your army may not include a Space Marine Captain.",
+     "printed_markup": "Your army may not include a <bb>Space Marine Captain</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -702,6 +725,7 @@
     {
      "id": "command_squad_minimum",
      "printed": "Your army must include 1 Space Marine Command Squad.",
+     "printed_markup": "Your army must include 1 <bb>Space Marine Command Squad</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -717,6 +741,7 @@
     {
      "id": "last_stand_grant",
      "printed": "All Black Templars units in your army gain the Last Stand special rule.",
+     "printed_markup": "All <rb>Black Templars</rb> units in your army gain the Last Stand special rule.",
      "rules": {
       "conditions": [
        {
@@ -735,6 +760,7 @@
     {
      "id": "command_squad_no_slot",
      "printed": "You may field Space Marine Command Squads without taking up a Force Organization Slot.",
+     "printed_markup": "You may field <bb>Space Marine Command Squads</bb> without taking up a Force Organization Slot.",
      "unslotted": {
       "conditions": [
        {
@@ -746,6 +772,7 @@
     {
      "id": "sword_brethren_troops",
      "printed": "You may field Sword Brethren as Troops choices.",
+     "printed_markup": "You may field <bb>Sword Brethren</bb> as Troops choices.",
      "role": {
       "conditions": [
        {

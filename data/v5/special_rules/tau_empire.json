@@ -1,5 +1,5 @@
 {
- "data_version": "710f75a9a134cf2d",
+ "data_version": "78c2812fc2625ca8",
  "format": 1,
  "faction": "tau_empire",
  "special_rules": [
@@ -25,7 +25,8 @@
    "kind": "datasheet",
    "page": 30,
    "url": "https://longwarindex.app/special_rules/crisis_suit_bodyguards/",
-   "text": "This unit can only join units of Crisis Suit Teams."
+   "text": "This unit can only join units of Crisis Suit Teams.",
+   "text_markup": "This unit can only join units of <rb>Crisis Suit Teams</rb>."
   },
   {
    "id": "codex/tau_empire/special_rules/deploy_anchors",
@@ -72,6 +73,7 @@
     "universal_special_rules/assault_vehicle"
    ],
    "text": "A unit with this special rule gains the following:\n\n- It may transport 2 Drone type models as if it were a Transport. Any Drones in this unit start docked during deployment.\n- Embarked Drone models in this transport can shoot and Fight in the shooting Phase and Combat Phase while embarked in this model as if the model had the Assault Vehicle special rule.\n- Drones purchased as part of a unit with this special rule may disembark but are part of the unit it was purchased with and must maintain coherency with the model with this special rule. If the Model with the Drone Port is destroyed, the Drones become their own unit.\n- When the model with this special rule is destroyed, the Drone models must perform an emergency disembarkation following the standard rules for doing so found in the core rules. If the embarked Drones were purchased as part of the unit which had this special rule, any surviving Drones after performing emergency disembarkation become their own unit and may not embark on another unit with this special rule.",
+   "text_markup": "A unit with this special rule gains the following:\n\n- It may transport 2 <bb>Drone</bb> type models as if it were a <rb>Transport</rb>. Any <bb>Drones</bb> in this unit start docked during deployment.\n- Embarked <bb>Drone</bb> models in this transport can shoot and Fight in the shooting Phase and Combat Phase while embarked in this model as if the model had the Assault Vehicle special rule.\n- <bb>Drones</bb> purchased as part of a unit with this special rule may disembark but are part of the unit it was purchased with and must maintain coherency with the model with this special rule. If the Model with the Drone Port is destroyed, the <bb>Drones</bb> become their own unit.\n- When the model with this special rule is destroyed, the <bb>Drone</bb> models must perform an emergency disembarkation following the standard rules for doing so found in the core rules. If the embarked <bb>Drones</bb> were purchased as part of the unit which had this special rule, any surviving <bb>Drones</bb> after performing emergency disembarkation become their own unit and may not embark on another unit with this special rule.",
    "effects": {
     "transport_capacity": {
      "type": "shared",
@@ -88,7 +90,8 @@
    "kind": "datasheet",
    "page": 32,
    "url": "https://longwarindex.app/special_rules/fire_warrior_bodyguards/",
-   "text": "This unit can only join Fire Warrior Teams."
+   "text": "This unit can only join Fire Warrior Teams.",
+   "text_markup": "This unit can only join <bb>Fire Warrior Teams</bb>."
   },
   {
    "id": "codex/tau_empire/special_rules/fire_warrior_leader",
@@ -96,7 +99,8 @@
    "kind": "datasheet",
    "page": 33,
    "url": "https://longwarindex.app/special_rules/fire_warrior_leader/",
-   "text": "This unit can only join Fire Warrior Teams or Pathfinder teams."
+   "text": "This unit can only join Fire Warrior Teams or Pathfinder teams.",
+   "text_markup": "This unit can only join <bb>Fire Warrior Teams</bb> or <bb>Pathfinder teams</bb>."
   },
   {
    "id": "codex/tau_empire/special_rules/flesh_shaper",
@@ -104,7 +108,8 @@
    "kind": "datasheet",
    "page": 34,
    "url": "https://longwarindex.app/special_rules/flesh_shaper/",
-   "text": "If your army includes a unit with this upgrade, during deployment, select a single enemy unit in your opponent's army which is not a Vehicle, Aircraft, Automata, Fortification, Knight or Titan type. All Kroot units in your army can re-roll all to hit and wound rolls against the selected unit."
+   "text": "If your army includes a unit with this upgrade, during deployment, select a single enemy unit in your opponent's army which is not a Vehicle, Aircraft, Automata, Fortification, Knight or Titan type. All Kroot units in your army can re-roll all to hit and wound rolls against the selected unit.",
+   "text_markup": "If your army includes a unit with this upgrade, during deployment, select a single enemy unit in your opponent's army which is not a <bb>Vehicle</bb>, <bb>Aircraft</bb>, <bb>Automata</bb>, <bb>Fortification</bb>, <bb>Knight</bb> or <bb>Titan</bb> type. All <rb>Kroot</rb> units in your army can re-roll all to hit and wound rolls against the selected unit."
   },
   {
    "id": "codex/tau_empire/special_rules/garrison",
@@ -113,6 +118,7 @@
    "page": 80,
    "url": "https://longwarindex.app/special_rules/garrison_tau_empire/",
    "text": "Up to 10 Infantry models may embark in this fortification. Embarked Infantry models in this fortification can shoot and Fight in the shooting Phase and Combat Phase while embarked in this fortification as normal. All measurement and line of sight is measured from the fortifications hull.",
+   "text_markup": "Up to 10 <bb>Infantry</bb> models may embark in this fortification. Embarked Infantry models in this fortification can shoot and Fight in the shooting Phase and Combat Phase while embarked in this fortification as normal. All measurement and line of sight is measured from the fortifications hull.",
    "effects": {
     "garrison_capacity": {
      "n": 10,
@@ -126,9 +132,19 @@
    "id": "codex/tau_empire/special_rules/hazard_strike",
    "name": "Hazard Strike",
    "kind": "datasheet",
-   "page": 42,
+   "page": 63,
    "url": "https://longwarindex.app/special_rules/hazard_strike/",
    "text": "This units ranged weapons gain the Melee type and Range while within 3\" of an enemy unit in the Combat Phase."
+  },
+  {
+   "id": "codex/tau_empire/special_rules/hazard_strike_shaso_ralai",
+   "name": "Hazard Strike",
+   "datasheet": "Shas'o R'alai",
+   "kind": "datasheet",
+   "page": 42,
+   "url": "https://longwarindex.app/special_rules/hazard_strike_shaso_ralai/",
+   "text": "This units ranged weapons gain the Melee type and Range while within 3\" of an enemy unit in the Combat Phase. This unit can join XV-9 Hazard Battlesuit as well as Crisis Suit Teams.",
+   "text_markup": "This units ranged weapons gain the Melee type and Range while within 3\" of an enemy unit in the Combat Phase. This unit can join <rb>XV-9 Hazard Battlesuit</rb> as well as <rb>Crisis Suit Teams</rb>."
   },
   {
    "id": "codex/tau_empire/special_rules/helpless",
@@ -155,7 +171,8 @@
    "references": [
     "universal_special_rules/stubborn"
    ],
-   "text": "Friendly T'au units that do not have the Auxiliary keyword that can draw visibility to this unit gain the Stubborn Special Rule."
+   "text": "Friendly T'au units that do not have the Auxiliary keyword that can draw visibility to this unit gain the Stubborn Special Rule.",
+   "text_markup": "Friendly <rb>T'au</rb> units that do not have the <rb>Auxiliary</rb> keyword that can draw visibility to this unit gain the Stubborn Special Rule."
   },
   {
    "id": "codex/tau_empire/special_rules/markerlight",
@@ -163,7 +180,10 @@
    "kind": "weapon",
    "page": 17,
    "url": "https://longwarindex.app/special_rules/markerlight/",
-   "text": "Markerlight weapons do not inflict any wounds. After rolling to hit with a Markerlight weapon, the attack sequence ends. A unit hit by a markerlight weapon is now designated instead, place a Markerlight counter next to the target unit. All Tau units without the Auxiliary Keyword gain the following benefits when targeting a unit with Markerlight Counters on it based on the number of Marker. All Markerlight Counters are removed at the end of your Shooting Phase:\n\n- 1 Markerlight Counter: A unit gains +1 to its Ballistic Skill (BS) when targeting the Marker unit.\n- 2 Markerlight Counters: A unit with 2 Markerlight Counters has -1 to its Cover Saves.\n- 3 Markerlight Counters: A Seeker Missile or Destroyer unit may target a unit with 3 Markerlight Tokens at Ballistic Skill (BS) 5 without needing visibility to the target unit."
+   "references": [
+    "special_rules/gets_hot"
+   ],
+   "text": "Markerlight weapons do not inflict any wounds. After rolling to hit with a Markerlight weapon, the attack sequence ends. A unit hit by a markerlight weapon is now designated instead, place a Markerlight counter next to the target unit. All Tau units without the Auxiliary Keyword gain the following benefits when targeting a unit with Markerlight Counters on it based on the number of Marker. All Markerlight Counters are removed at the end of your Shooting Phase:\n\n- 1 Markerlight Counter: A unit gains +1 to its Ballistic Skill (BS) when targeting the Marker unit.\n- 2 Markerlight Counters: A unit with 2 Markerlight Counters has -1 to its Cover Saves.\n- 3 Markerlight Counters: A Seeker Missile or Destroyer unit may target a unit with 3 Markerlight Tokens at Ballistic Skill (BS) 5 without needing visibility to the target unit.\n\nA weapon with this special rule is never affected by Gets Hot! and are immune to its effects."
   },
   {
    "id": "codex/tau_empire/special_rules/martial_legacy",
@@ -201,6 +221,7 @@
     "universal_special_rules/night_vision"
    ],
    "text": "Vespid units with this special rule have the Night Vision Special Rule. In addition, Vespid ignore all negative modifiers to their Ballistic Skill (BS) characteristic and all Snap Shots are made at full Ballistic Skill (BS).",
+   "text_markup": "<rb>Vespid</rb> units with this special rule have the Night Vision Special Rule. In addition, <rb>Vespid</rb> ignore all negative modifiers to their Ballistic Skill (BS) characteristic and all Snap Shots are made at full Ballistic Skill (BS).",
    "effects": {
     "rules": [
      {
@@ -228,7 +249,8 @@
    "kind": "datasheet",
    "page": 34,
    "url": "https://longwarindex.app/special_rules/pack_leader/",
-   "text": "This unit can only join units with the Kroot Keyword."
+   "text": "This unit can only join units with the Kroot Keyword.",
+   "text_markup": "This unit can only join units with the <rb>Kroot</rb> Keyword."
   },
   {
    "id": "codex/tau_empire/special_rules/pathfinder_leader",
@@ -236,7 +258,8 @@
    "kind": "datasheet",
    "page": 40,
    "url": "https://longwarindex.app/special_rules/pathfinder_leader/",
-   "text": "This unit can only join Pathfinder teams."
+   "text": "This unit can only join Pathfinder teams.",
+   "text_markup": "This unit can only join <bb>Pathfinder teams</bb>."
   },
   {
    "id": "codex/tau_empire/special_rules/rv_type_nova_reactor",
@@ -284,7 +307,8 @@
    "references": [
     "universal_special_rules/last_stand"
    ],
-   "text": "If this unit is your warlord, any attached Fire Warrior Team unit gains the +2 Ballistic Skill (BS) and the Last Stand special rule."
+   "text": "If this unit is your warlord, any attached Fire Warrior Team unit gains the +2 Ballistic Skill (BS) and the Last Stand special rule.",
+   "text_markup": "If this unit is your warlord, any attached <bb>Fire Warrior Team</bb> unit gains the +2 Ballistic Skill (BS) and the Last Stand special rule."
   },
   {
    "id": "codex/tau_empire/special_rules/strain_lead",
@@ -293,6 +317,7 @@
    "page": 35,
    "url": "https://longwarindex.app/special_rules/strain_lead/",
    "text": "You may field 1 Vespid Strain Leader in your army without taking up a Force Organization Slot per 1 Vespid Stingwings or Vespid Swarmguard unit in your army.",
+   "text_markup": "You may field 1 <bb>Vespid Strain Leader</bb> in your army without taking up a Force Organization Slot per 1 <bb>Vespid Stingwing</bb>s or <bb>Vespid Swarmguard</bb> unit in your army.",
    "effects": {
     "list_building": {
      "unslotted": {
@@ -327,7 +352,8 @@
    "references": [
     "codex/tau_empire/special_rules/drone_port"
    ],
-   "text": "All Drone type models in a unit always count as having set to Overwatch even if they made shooting attacks in the shooting phase. The rest of the models in the Drone's unit do not have to set to Overwatch, however if charged, only the Drone models within the unit may Overwatch unless the whole unit set to Overwatch in the shooting phase. This includes Drone models embarked on Vehicles with the Drone Port Special rule."
+   "text": "All Drone type models in a unit always count as having set to Overwatch even if they made shooting attacks in the shooting phase. The rest of the models in the Drone's unit do not have to set to Overwatch, however if charged, only the Drone models within the unit may Overwatch unless the whole unit set to Overwatch in the shooting phase. This includes Drone models embarked on Vehicles with the Drone Port Special rule.",
+   "text_markup": "All <bb>Drone</bb> type models in a unit always count as having set to Overwatch even if they made shooting attacks in the shooting phase. The rest of the models in the <bb>Drone's</bb> unit do not have to set to Overwatch, however if charged, only the <bb>Drone</bb> models within the unit may Overwatch unless the whole unit set to Overwatch in the shooting phase. This includes <bb>Drone</bb> models embarked on <bb>Vehicles</bb> with the Drone Port Special rule."
   },
   {
    "id": "codex/tau_empire/special_rules/tactical_turret",
@@ -336,6 +362,7 @@
    "page": 77,
    "url": "https://longwarindex.app/special_rules/tactical_turret/",
    "text": "You may include one of these units for every Strike Team or Breacher Team in your army without taking up a Fortification Slot. This model has a Movement (M) characteristic of 0\".",
+   "text_markup": "You may include one of these units for every <bb>Strike Team</bb> or <bb>Breacher Team</bb> in your army without taking up a Fortification Slot. This model has a Movement (M) characteristic of 0\".",
    "effects": {
     "list_building": {
      "unslotted": {
@@ -398,6 +425,7 @@
     "codex/tau_empire/special_rules/drone_port"
    ],
    "text": "This model can transport 12 Infantry & Drone models within it. Drone units Transported under this way do not gain the benefit of the Drone Port special rule.",
+   "text_markup": "This model can transport 12 <bb>Infantry</bb> & <bb>Drone</bb> models within it. Drone units Transported under this way do not gain the benefit of the Drone Port special rule.",
    "effects": {
     "transport_capacity": {
      "type": "shared",
@@ -417,6 +445,7 @@
    "page": 58,
    "url": "https://longwarindex.app/special_rules/transport_tiger_shark/",
    "text": "This unit may transport up to 14 Drone models.",
+   "text_markup": "This unit may transport up to 14 <bb>Drone</bb> models.",
    "effects": {
     "transport_capacity": {
      "type": "shared",

@@ -1,5 +1,5 @@
 {
- "data_version": "a65c06a2b02039ea",
+ "data_version": "f71904c641507f5e",
  "format": 1,
  "faction": "harlequins",
  "codex": {
@@ -172,6 +172,7 @@
     {
      "id": "veiled_tricksters_fear",
      "printed": "Veiled Path units that have the Fear (x) special rule, increase the value of (x) by 1.",
+     "printed_markup": "<rb>Veiled Path</rb> units that have the Fear (x) special rule, increase the value of (x) by 1.",
      "rules": {
       "conditions": [
        {
@@ -252,6 +253,7 @@
     {
      "id": "frozen_stars_casting_call_dark",
      "printed": "All eligible Frozen Stars units with the Casting Call (x) special rule must select Casting Call (Dark).",
+     "printed_markup": "All eligible <rb>Frozen Stars</rb> units with the Casting Call (x) special rule must select Casting Call (Dark).",
      "forces_choice": {
       "conditions": [
        {
@@ -297,6 +299,7 @@
     {
      "id": "deaths_court_role",
      "printed": "A Reapers Mirth army may field Death Jester units as Troops choices, but they gain the Support Squad special rule.",
+     "printed_markup": "A <rb>Reapers Mirth</rb> army may field <bb>Death Jester</bb> units as Troops choices, but they gain the Support Squad special rule.",
      "role": {
       "conditions": [
        {
@@ -310,6 +313,7 @@
     {
      "id": "deaths_court_support_squad",
      "printed": "A Reapers Mirth army may field Death Jester units as Troops choices, but they gain the Support Squad special rule.",
+     "printed_markup": "A <rb>Reapers Mirth</rb> army may field <bb>Death Jester</bb> units as Troops choices, but they gain the Support Squad special rule.",
      "rules": {
       "conditions": [
        {
@@ -331,6 +335,7 @@
     {
      "id": "reapers_mirth_casting_call_dark",
      "printed": "All eligible Reapers Mirth units with the Casting Call (x) special rule must select Casting Call (Dark).",
+     "printed_markup": "All eligible <rb>Reapers Mirth</rb> units with the Casting Call (x) special rule must select Casting Call (Dark).",
      "forces_choice": {
       "conditions": [
        {
@@ -382,6 +387,7 @@
     {
      "id": "aerial_performance",
      "printed": "Soaring Spite Sky Spinner and Sky Weaver units gain the Furious Charge special rule.",
+     "printed_markup": "<rb>Soaring Spite</rb> Sky Spinner and Sky Weaver units gain the Furious Charge special rule.",
      "rules": {
       "conditions": [
        {
@@ -432,6 +438,7 @@
     {
      "id": "duty_above_desire",
      "printed": "Duty Above Desire: Dreaming Sorrow Mimes and Harlequins Troupes gain the Zealot special rule.",
+     "printed_markup": "Duty Above Desire: <rb>Dreaming Sorrow</rb> <bb>Mimes</bb> and <bb>Harlequins Troupes</bb> gain the Zealot special rule.",
      "rules": {
       "conditions": [
        {
@@ -457,6 +464,7 @@
     {
      "id": "dreaming_sorrow_casting_call_twilight",
      "printed": "All eligible Dreaming Sorrow units with the Casting Call (x) special rule must select Casting Call (Twilight).",
+     "printed_markup": "All eligible <rb>Dreaming Sorrow</rb> units with the Casting Call (x) special rule must select Casting Call (Twilight).",
      "forces_choice": {
       "conditions": [
        {
@@ -516,10 +524,12 @@
     "codex": "harlequins"
    },
    "text": "Requirements:\n\n- Your army must include a Troupe Master.\n- Your Warlord must be a Troupe Master.\n- Your army must include at least 2 Harlequin Troupes.\n\nBenefits:\n\n- Troupe Masters in your army may take a second Warlord Trait.\n- Ignore the Support Squad special rule on Mimes.\n- Harlequin Troupe units can purchase an additional 5 models per unit for a max of 15 models per unit instead of 10.",
+   "text_markup": "Requirements:\n\n- Your army must include a <bb>Troupe Master</bb>.\n- Your Warlord must be a <bb>Troupe Master</bb>.\n- Your army must include at least 2 <bb>Harlequin Troupes</bb>.\n\nBenefits:\n\n- <bb>Troupe Masters</bb> in your army may take a second Warlord Trait.\n- Ignore the Support Squad special rule on <bb>Mimes</bb>.\n- <bb>Harlequin Troupe</bb> units can purchase an additional 5 models per unit for a max of 15 models per unit instead of 10.",
    "restrictions": [
     {
      "id": "cegorachs_revenge_troupe_master",
      "printed": "Your army must include a Troupe Master.",
+     "printed_markup": "Your army must include a <bb>Troupe Master</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -533,6 +543,7 @@
     {
      "id": "cegorachs_revenge_warlord",
      "printed": "Your Warlord must be a Troupe Master.",
+     "printed_markup": "Your Warlord must be a <bb>Troupe Master</bb>.",
      "scope": "detachment",
      "warlord": {
       "conditions": [
@@ -545,6 +556,7 @@
     {
      "id": "cegorachs_revenge_harlequin_troupes",
      "printed": "Your army must include at least 2 Harlequin Troupes.",
+     "printed_markup": "Your army must include at least 2 <bb>Harlequin Troupes</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -560,6 +572,7 @@
     {
      "id": "troupe_masters_second_warlord_trait",
      "printed": "Troupe Masters in your army may take a second Warlord Trait.",
+     "printed_markup": "<bb>Troupe Masters</bb> in your army may take a second Warlord Trait.",
      "extra_warlord_trait": {
       "conditions": [
        {
@@ -572,6 +585,7 @@
     {
      "id": "cegorachs_revenge_ignore_support_squad",
      "printed": "Ignore the Support Squad special rule on Mimes.",
+     "printed_markup": "Ignore the Support Squad special rule on <bb>Mimes</bb>.",
      "suppress_rules": {
       "conditions": [
        {
@@ -590,6 +604,7 @@
     {
      "id": "cegorachs_revenge_harlequin_troupe_size",
      "printed": "Harlequin Troupe units can purchase an additional 5 models per unit for a max of 15 models per unit instead of 10.",
+     "printed_markup": "<bb>Harlequin Troupe</bb> units can purchase an additional 5 models per unit for a max of 15 models per unit instead of 10.",
      "unit_size": {
       "conditions": [
        {
@@ -612,10 +627,12 @@
     "codex": "harlequins"
    },
    "text": "Requirements:\n\n- Your army must include a Troupe Master equipped with a Jetbike.\n- Your army may not include any War Weavers or Harlequin Wraith Lords.\n- Your army must include at least 2 Sky Spinners.\n\nBenefits:\n\n- Sky Spinners in your army may be fielded as Troops choices but they gain the Support Squad special rule.\n- You may field Sky Weavers as Elites choices.\n- During deployment, select a single enemy unit in your opponent's army to be the \"Prize\". If that unit is removed from play, being slain or wrecked as a result of the Harlequin players actions, score an additional D3 VP at the conclusion of the Battle.",
+   "text_markup": "Requirements:\n\n- Your army must include a <bb>Troupe Master</bb> equipped with a Jetbike.\n- Your army may not include any <bb>War Weavers</bb> or <bb>Harlequin Wraith Lords</bb>.\n- Your army must include at least 2 <bb>Sky Spinners</bb>.\n\nBenefits:\n\n- <bb>Sky Spinners</bb> in your army may be fielded as Troops choices but they gain the Support Squad special rule.\n- You may field <bb>Sky Weavers</bb> as Elites choices.\n- During deployment, select a single enemy unit in your opponent's army to be the \"Prize\". If that unit is removed from play, being slain or wrecked as a result of the Harlequin players actions, score an additional D3 VP at the conclusion of the Battle.",
    "restrictions": [
     {
      "id": "cegorachs_jest_troupe_master_jetbike",
      "printed": "Your army must include a Troupe Master equipped with a Jetbike.",
+     "printed_markup": "Your army must include a <bb>Troupe Master</bb> equipped with a Jetbike.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -635,6 +652,7 @@
     {
      "id": "cegorachs_jest_no_war_weavers_wraith_lords",
      "printed": "Your army may not include any War Weavers or Harlequin Wraith Lords.",
+     "printed_markup": "Your army may not include any <bb>War Weavers</bb> or <bb>Harlequin Wraith Lords</bb>.",
      "scope": "detachment",
      "forbidden_units": {
       "conditions": [
@@ -654,6 +672,7 @@
     {
      "id": "cegorachs_jest_sky_spinners",
      "printed": "Your army must include at least 2 Sky Spinners.",
+     "printed_markup": "Your army must include at least 2 <bb>Sky Spinners</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -669,6 +688,7 @@
     {
      "id": "cegorachs_jest_sky_spinners_role",
      "printed": "Sky Spinners in your army may be fielded as Troops choices but they gain the Support Squad special rule.",
+     "printed_markup": "<bb>Sky Spinners</bb> in your army may be fielded as Troops choices but they gain the Support Squad special rule.",
      "role": {
       "conditions": [
        {
@@ -682,6 +702,7 @@
     {
      "id": "cegorachs_jest_sky_spinners_support_squad",
      "printed": "Sky Spinners in your army may be fielded as Troops choices but they gain the Support Squad special rule.",
+     "printed_markup": "<bb>Sky Spinners</bb> in your army may be fielded as Troops choices but they gain the Support Squad special rule.",
      "rules": {
       "conditions": [
        {
@@ -703,6 +724,7 @@
     {
      "id": "cegorachs_jest_sky_weavers_role",
      "printed": "You may field Sky Weavers as Elites choices.",
+     "printed_markup": "You may field <bb>Sky Weavers</bb> as Elites choices.",
      "role": {
       "conditions": [
        {
@@ -728,10 +750,12 @@
     "codex": "harlequins"
    },
    "text": "Requirements:\n\n- Your army must include a Death Jester.\n- Your army must include a Solitaire.\n- Your army may only include 1 Death Jester unit.\n- Your Death Jester and Solitaire must be your Warlord (see benefits).\n\nBenefits:\n\n- You may field Death Jesters as a HQ choice.\n- You may field Solitaire as a HQ choice.\n- Your mandatory Death Jester and Solitaire may both be selected to be your Warlord. They may both generate a Warlord Trait and your opponent cannot score Victory Points for slaying the Warlord while at least one of the models is alive and on the Battlefield.\n- Your Death Jester and Solitaire gain +1 to their Wounds (W) and Attacks (A) characteristic. In addition, they both gain the Battle-Hardened special rule.",
+   "text_markup": "Requirements:\n\n- Your army must include a <bb>Death Jester</bb>.\n- Your army must include a <bb>Solitaire</bb>.\n- Your army may only include 1 <bb>Death Jester</bb> unit.\n- Your <bb>Death Jester</bb> and <bb>Solitaire</bb> must be your Warlord (see benefits).\n\nBenefits:\n\n- You may field <bb>Death Jesters</bb> as a HQ choice.\n- You may field <bb>Solitaire</bb> as a HQ choice.\n- Your mandatory <bb>Death Jester</bb> and <bb>Solitaire</bb> may both be selected to be your Warlord. They may both generate a Warlord Trait and your opponent cannot score Victory Points for slaying the Warlord while at least one of the models is alive and on the Battlefield.\n- Your <bb>Death Jester</bb> and <bb>Solitaire</bb> gain +1 to their Wounds (W) and Attacks (A) characteristic. In addition, they both gain the Battle-Hardened special rule.",
    "restrictions": [
     {
      "id": "heroes_path_death_jester_warlord",
      "printed": "Your Death Jester and Solitaire must be your Warlord (see benefits).",
+     "printed_markup": "Your <bb>Death Jester</bb> and <bb>Solitaire</bb> must be your Warlord (see benefits).",
      "scope": "detachment",
      "warlord": {
       "conditions": [
@@ -744,6 +768,7 @@
     {
      "id": "heroes_path_solitaire_warlord",
      "printed": "Your Death Jester and Solitaire must be your Warlord (see benefits).",
+     "printed_markup": "Your <bb>Death Jester</bb> and <bb>Solitaire</bb> must be your Warlord (see benefits).",
      "scope": "detachment",
      "warlord": {
       "conditions": [
@@ -756,6 +781,7 @@
     {
      "id": "heroes_path_death_jester",
      "printed": "Your army must include a Death Jester.",
+     "printed_markup": "Your army must include a <bb>Death Jester</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -769,6 +795,7 @@
     {
      "id": "heroes_path_death_jester_maximum",
      "printed": "Your army may only include 1 Death Jester unit.",
+     "printed_markup": "Your army may only include 1 <bb>Death Jester</bb> unit.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -782,6 +809,7 @@
     {
      "id": "heroes_path_solitaire",
      "printed": "Your army must include a Solitaire.",
+     "printed_markup": "Your army must include a <bb>Solitaire</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -797,6 +825,7 @@
     {
      "id": "heroes_path_death_jester_role",
      "printed": "You may field Death Jesters as a HQ choice.",
+     "printed_markup": "You may field <bb>Death Jesters</bb> as a HQ choice.",
      "role": {
       "conditions": [
        {
@@ -810,6 +839,7 @@
     {
      "id": "heroes_path_solitaire_role",
      "printed": "You may field Solitaire as a HQ choice.",
+     "printed_markup": "You may field <bb>Solitaire</bb> as a HQ choice.",
      "role": {
       "conditions": [
        {
@@ -823,6 +853,7 @@
     {
      "id": "heroes_path_additional_warlords",
      "printed": "Your mandatory Death Jester and Solitaire may both be selected to be your Warlord. They may both generate a Warlord Trait and your opponent cannot score Victory Points for slaying the Warlord while at least one of the models is alive and on the Battlefield.",
+     "printed_markup": "Your mandatory <bb>Death Jester</bb> and <bb>Solitaire</bb> may both be selected to be your Warlord. They may both generate a Warlord Trait and your opponent cannot score Victory Points for slaying the Warlord while at least one of the models is alive and on the Battlefield.",
      "additional_warlords": {
       "conditions": [
        {
@@ -842,6 +873,7 @@
     {
      "id": "heroes_path_stat_mods",
      "printed": "Your Death Jester and Solitaire gain +1 to their Wounds (W) and Attacks (A) characteristic.",
+     "printed_markup": "Your <bb>Death Jester</bb> and <bb>Solitaire</bb> gain +1 to their Wounds (W) and Attacks (A) characteristic.",
      "stat_mods": {
       "conditions": [
        {
@@ -905,11 +937,13 @@
     "codex": "harlequins"
    },
    "text": "Requirements:\n\n- Every unit in your army must begin the game embarked in a Dedicated Transport.\n- Units in your army which cannot be placed in a Dedicated Transport must begin the game in Reserves.\n\nBenefits:\n\n- You may field Void Weavers as Elites choices.\n- You may field Star Weavers as Dedicated Transport or Fast Attack choices.\n- Harlequin Infantry units in your army gain the Feel no Pain (5+) special rule, the turn they Disembark from a Transport.",
+   "text_markup": "Requirements:\n\n- Every unit in your army must begin the game embarked in a Dedicated Transport.\n- Units in your army which cannot be placed in a Dedicated Transport must begin the game in Reserves.\n\nBenefits:\n\n- You may field <bb>Void Weavers</bb> as Elites choices.\n- You may field <bb>Star Weavers</bb> as Dedicated Transport or Fast Attack choices.\n- <rb>Harlequin</rb> <bb>Infantry</bb> units in your army gain the Feel no Pain (5+) special rule, the turn they Disembark from a <rb>Transport</rb>.",
    "restrictions": [],
    "benefits": [
     {
      "id": "falchous_blade_void_weaver_role",
      "printed": "You may field Void Weavers as Elites choices.",
+     "printed_markup": "You may field <bb>Void Weavers</bb> as Elites choices.",
      "role": {
       "conditions": [
        {
@@ -923,6 +957,7 @@
     {
      "id": "falchous_blade_star_weaver_role",
      "printed": "You may field Star Weavers as Dedicated Transport or Fast Attack choices.",
+     "printed_markup": "You may field <bb>Star Weavers</bb> as Dedicated Transport or Fast Attack choices.",
      "role": {
       "conditions": [
        {
@@ -939,6 +974,11 @@
     "Units in your army which cannot be placed in a Dedicated Transport must begin the game in Reserves.",
     "Harlequin Infantry units in your army gain the Feel no Pain (5+) special rule, the turn they Disembark from a Transport."
    ],
+   "game_time_markup": [
+    "Every unit in your army must begin the game embarked in a Dedicated Transport.",
+    "Units in your army which cannot be placed in a Dedicated Transport must begin the game in Reserves.",
+    "<rb>Harlequin</rb> <bb>Infantry</bb> units in your army gain the Feel no Pain (5+) special rule, the turn they Disembark from a <rb>Transport</rb>."
+   ],
    "unencoded": []
   },
   {
@@ -950,10 +990,12 @@
     "codex": "harlequins"
    },
    "text": "Requirements:\n\n- Your army must include at least 1 Troupe Master.\n- A Troupe Master must be your Warlord.\n- Your army must include at least 1 Solitaire.\n- Your army must include at least 2 Mimes units.\n\nBenefits:\n\n- Ignore the Support Squad special rule on Mimes units.\n- Ignore the Limited: 1 Per Detachment special rule on Solitaire units in your army.\n- Your Troupe Master gains +1 to their Weapon Skill (WS), Strength (S), Toughness (T), Wounds (W), Attacks (A) and Initiative (I) characteristics.",
+   "text_markup": "Requirements:\n\n- Your army must include at least 1 <bb>Troupe Master</bb>.\n- A <bb>Troupe Master</bb> must be your Warlord.\n- Your army must include at least 1 <bb>Solitaire</bb>.\n- Your army must include at least 2 <bb>Mimes</bb> units.\n\nBenefits:\n\n- Ignore the Support Squad special rule on <bb>Mimes</bb> units.\n- Ignore the Limited: 1 Per Detachment special rule on <bb>Solitaire</bb> units in your army.\n- Your <bb>Troupe Master</bb> gains +1 to their Weapon Skill (WS), Strength (S), Toughness (T), Wounds (W), Attacks (A) and Initiative (I) characteristics.",
    "restrictions": [
     {
      "id": "twilight_cavalcade_troupe_master",
      "printed": "Your army must include at least 1 Troupe Master.",
+     "printed_markup": "Your army must include at least 1 <bb>Troupe Master</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -967,6 +1009,7 @@
     {
      "id": "twilight_cavalcade_warlord",
      "printed": "A Troupe Master must be your Warlord.",
+     "printed_markup": "A <bb>Troupe Master</bb> must be your Warlord.",
      "scope": "detachment",
      "warlord": {
       "conditions": [
@@ -979,6 +1022,7 @@
     {
      "id": "twilight_cavalcade_solitaire",
      "printed": "Your army must include at least 1 Solitaire.",
+     "printed_markup": "Your army must include at least 1 <bb>Solitaire</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -992,6 +1036,7 @@
     {
      "id": "twilight_cavalcade_mimes",
      "printed": "Your army must include at least 2 Mimes units.",
+     "printed_markup": "Your army must include at least 2 <bb>Mimes</bb> units.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -1007,6 +1052,7 @@
     {
      "id": "twilight_cavalcade_ignore_support_squad",
      "printed": "Ignore the Support Squad special rule on Mimes units.",
+     "printed_markup": "Ignore the Support Squad special rule on <bb>Mimes</bb> units.",
      "suppress_rules": {
       "conditions": [
        {
@@ -1025,6 +1071,7 @@
     {
      "id": "twilight_cavalcade_ignore_limited",
      "printed": "Ignore the Limited: 1 Per Detachment special rule on Solitaire units in your army.",
+     "printed_markup": "Ignore the Limited: 1 Per Detachment special rule on <bb>Solitaire</bb> units in your army.",
      "limit": {
       "conditions": [
        {
@@ -1037,6 +1084,7 @@
     {
      "id": "twilight_cavalcade_troupe_master_stat_mods",
      "printed": "Your Troupe Master gains +1 to their Weapon Skill (WS), Strength (S), Toughness (T), Wounds (W), Attacks (A) and Initiative (I) characteristics.",
+     "printed_markup": "Your <bb>Troupe Master</bb> gains +1 to their Weapon Skill (WS), Strength (S), Toughness (T), Wounds (W), Attacks (A) and Initiative (I) characteristics.",
      "stat_mods": {
       "conditions": [
        {

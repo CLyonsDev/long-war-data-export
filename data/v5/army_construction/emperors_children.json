@@ -1,5 +1,5 @@
 {
- "data_version": "c4f92defe3fed8cd",
+ "data_version": "919b9d3a47d16e56",
  "format": 1,
  "faction": "emperors_children",
  "codex": {
@@ -370,6 +370,7 @@
     {
      "id": "mark_of_slaanesh",
      "printed": "All of your units must have the Mark of Slaanesh or Slaanesh Keyword",
+     "printed_markup": "All of your units must have the Mark of Slaanesh or <rb>Slaanesh</rb> Keyword",
      "scope": "detachment",
      "every_unit": {
       "must": [
@@ -395,6 +396,7 @@
     {
      "id": "slaanesh_daemon_allies",
      "printed": "You may only include allied units from Codex Chaos Daemons that have the Slaanesh Keyword.",
+     "printed_markup": "You may only include allied units from Codex Chaos Daemons that have the <rb>Slaanesh</rb> Keyword.",
      "scope": "detachment",
      "allies": {
       "factions": [
@@ -471,6 +473,9 @@
    "game_time": [
     "If an Emperor's Children unit loses Combat in the Combat Phase, they suffer -1 to their Leadership (LD) characteristic when making a Panic test."
    ],
+   "game_time_markup": [
+    "If an <rb>Emperor's Children</rb> unit loses Combat in the Combat Phase, they suffer -1 to their Leadership (LD) characteristic when making a Panic test."
+   ],
    "unencoded": []
   }
  ],
@@ -484,10 +489,12 @@
     "allegiance": "codex/emperors_children/allegiances/allegiance_emperors_children"
    },
    "text": "Requirements\n\n- Your army must include at least 3 Noise Marine units.\n- Your army must include a Chaos Lord with the Lord Kakaphonist upgrade.\n- You may not include Fulgrim, Daemon Primarch of the Emperor's Children.\n\nBenefits\n\n- Any model in your army equipped with a Boltgun, Combi-Bolter or Linked Boltgun may exchange it for a Sonic Blaster for 1pts per model.\n- Any model in your army equipped with a Boltpistol may exchange it for a Screamer Pistol for 5pts per model.\n- Any model in your army may exchange their equipped Heavy Bolter or Linked Heavy Bolter for a Linked Sonic Blaster for 0pts.\n- Any model in your army may exchange an Autocannon they are equipped with for a Blastmaster for 0pts.",
+   "text_markup": "Requirements\n\n- Your army must include at least 3 <bb>Noise Marine</bb> units.\n- Your army must include a <bb>Chaos Lord</bb> with the Lord Kakaphonist upgrade.\n- You may not include <bb>Fulgrim, Daemon Primarch of the Emperor's Children</bb>.\n\nBenefits\n\n- Any model in your army equipped with a Boltgun, Combi-Bolter or Linked Boltgun may exchange it for a Sonic Blaster for 1pts per model.\n- Any model in your army equipped with a Boltpistol may exchange it for a Screamer Pistol for 5pts per model.\n- Any model in your army may exchange their equipped Heavy Bolter or Linked Heavy Bolter for a Linked Sonic Blaster for 0pts.\n- Any model in your army may exchange an Autocannon they are equipped with for a Blastmaster for 0pts.",
    "restrictions": [
     {
      "id": "noise_marine_units",
      "printed": "Your army must include at least 3 Noise Marine units.",
+     "printed_markup": "Your army must include at least 3 <bb>Noise Marine</bb> units.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -501,6 +508,7 @@
     {
      "id": "lord_kakaphonist",
      "printed": "Your army must include a Chaos Lord with the Lord Kakaphonist upgrade.",
+     "printed_markup": "Your army must include a <bb>Chaos Lord</bb> with the Lord Kakaphonist upgrade.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -521,6 +529,7 @@
     {
      "id": "no_fulgrim",
      "printed": "You may not include Fulgrim, Daemon Primarch of the Emperor's Children.",
+     "printed_markup": "You may not include <bb>Fulgrim, Daemon Primarch of the Emperor's Children</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -586,6 +595,7 @@
     "allegiance": "codex/emperors_children/allegiances/allegiance_emperors_children"
    },
    "text": "Requirements\n\n- Your army must include at least 1 unit with the Daemon special rule.\n- Your army must include at least 1 Inductii unit.\n- Your army must include either a Daemon Prince or Keeper of Secrets.\n\nBenefits\n\n- You may field the following units from Codex – Renegades & Heretics in your Primary Detachment:\n    - Cultist Mob.\n    - Slaangors.\n- You may field the following units from Codex – Chaos Daemons in your Primary Detachment:\n    - Daemonettes.\n    - Herald of Slaanesh.\n    - Seekers of Slaanesh.\n    - Seeker Chariot.\n    - Hellflayer Chariot.\n    - Keeper of Secrets.\n- Any Emperor's Children unit with the Character special rule may purchase Combat Drugs (see Wargear) for 10pts.",
+   "text_markup": "Requirements\n\n- Your army must include at least 1 unit with the Daemon special rule.\n- Your army must include at least 1 <bb>Inductii</bb> unit.\n- Your army must include either a <rb>Daemon Prince</rb> or <bb>Keeper of Secrets</bb>.\n\nBenefits\n\n- You may field the following units from Codex – Renegades & Heretics in your Primary Detachment:\n    - <bb>Cultist Mob</bb>.\n    - <bb>Slaangors</bb>.\n- You may field the following units from Codex – Chaos Daemons in your Primary Detachment:\n    - <bb>Daemonettes</bb>.\n    - <bb>Herald of Slaanesh</bb>.\n    - <bb>Seekers of Slaanesh</bb>.\n    - <bb>Seeker Chariot</bb>.\n    - <bb>Hellflayer Chariot</bb>.\n    - <bb>Keeper of Secrets</bb>.\n- Any <rb>Emperor's Children</rb> unit with the Character special rule may purchase Combat Drugs (see Wargear) for 10pts.",
    "restrictions": [
     {
      "id": "daemon_unit",
@@ -618,6 +628,7 @@
     {
      "id": "inductii_unit",
      "printed": "Your army must include at least 1 Inductii unit.",
+     "printed_markup": "Your army must include at least 1 <bb>Inductii</bb> unit.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -631,13 +642,14 @@
     {
      "id": "daemon_prince_or_keeper_of_secrets",
      "printed": "Your army must include either a Daemon Prince or Keeper of Secrets.",
+     "printed_markup": "Your army must include either a <rb>Daemon Prince</rb> or <bb>Keeper of Secrets</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
        {
         "any_of": [
          {
-          "datasheet": "codex/chaos_space_marines/roster/daemon_prince"
+          "keyword": "Daemon Prince"
          },
          {
           "datasheet": "codex/chaos_daemons/roster/keeper_of_secrets"
@@ -683,6 +695,7 @@
     {
      "id": "combat_drugs",
      "printed": "Any Emperor's Children unit with the Character special rule may purchase Combat Drugs (see Wargear) for 10pts.",
+     "printed_markup": "Any <rb>Emperor's Children</rb> unit with the Character special rule may purchase Combat Drugs (see Wargear) for 10pts.",
      "options": [
       {
        "book_options": "emperors_children",

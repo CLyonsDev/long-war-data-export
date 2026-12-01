@@ -1,5 +1,5 @@
 {
- "data_version": "ee2758dfaac5ed9a",
+ "data_version": "794a2d2a4c6f33a2",
  "format": 1,
  "faction": "imperial_guard",
  "groups": [
@@ -103,7 +103,8 @@
       }
      ]
     }
-   ]
+   ],
+   "printed_markup": "One unit in your army with the Character special rule and Infantry type that does not have the <rb>Unique</rb> keyword and no other Relic Wargear may purchase this wargear."
   },
   {
    "id": "warlord_traits",
@@ -137,6 +138,7 @@
      "page": 17,
      "url": "https://longwarindex.app/warlord_traits/draconian_disciplinarian/",
      "text": "Any unit that draws visibility to this unit or any unit it is attached to (including the Transport this unit is embarked in), may use this Warlord's Leadership (LD) characteristic for Pinning and Panic tests.",
+     "text_markup": "Any unit that draws visibility to this unit or any unit it is attached to (including the <rb>Transport</rb> this unit is embarked in), may use this Warlord's Leadership (LD) characteristic for Pinning and Panic tests.",
      "points": 0,
      "pricing": "flat"
     },
@@ -269,7 +271,8 @@
      "points": 15,
      "pricing": "flat"
     }
-   ]
+   ],
+   "printed_markup": "Any <rb>Imperial Guard</rb> unit with the Psyker (x) special rule may purchase the following Psychic Powers."
   },
   {
    "id": "prayers",
@@ -321,7 +324,8 @@
      "points": 10,
      "pricing": "flat"
     }
-   ]
+   ],
+   "printed_markup": "Any <rb>Imperial Guard</rb> unit with the Priest (x) special rule may purchase the following prayers:"
   },
   {
    "id": "machine_rites",
@@ -361,6 +365,7 @@
      "page": 19,
      "url": "https://longwarindex.app/powers/rite_of_immolation_imperial_guard/",
      "text": "When this Rite is performed successfully, select 1 friendly Walker, Automata, Vehicle, Knight, Fortification or Aircraft unit within 6\" of the unit performing this Rite or the unit performing the Rite is embarked upon. That unit immediately suffers an Explodes result per the 10.1 - Vehicle Damage Chart, even if it would normally not.",
+     "text_markup": "When this Rite is performed successfully, select 1 friendly <bb>Walker</bb>, <bb>Automata</bb>, <bb>Vehicle</bb>, <bb>Knight</bb>, <bb>Fortification</bb> or <bb>Aircraft</bb> unit within 6\" of the unit performing this Rite or the unit performing the Rite is embarked upon. That unit immediately suffers an Explodes result per the 10.1 - Vehicle Damage Chart, even if it would normally not.",
      "points": 0,
      "pricing": "flat"
     },
@@ -370,10 +375,12 @@
      "page": 19,
      "url": "https://longwarindex.app/powers/rite_of_repair_imperial_guard/",
      "text": "When this Rite is performed successfully, select one of the following effects:\n\n- Select 1 Walker or Automata unit either within 3\" or attached to the unit that is performing this rite. The target unit Heals 1 wound.\n- Select 1 Vehicle, Aircraft, Knight or Fortification either within 3\", attached to the unit performing this Rite or that this unit is embarked upon. Select 1 weapon that target unit is equipped with that has been destroyed. The chosen weapon is no longer destroyed.\n- Select 1 Vehicle or Knight either within 3\", attached to the unit performing this Rite or that this unit is embarked upon that is immobilized. That unit is no longer immobilized. If the unit has the Super Heavy special rule and was Limping, it is no longer considered to be Limping.",
+     "text_markup": "When this Rite is performed successfully, select one of the following effects:\n\n- Select 1 <bb>Walker</bb> or <bb>Automata</bb> unit either within 3\" or attached to the unit that is performing this rite. The target unit Heals 1 wound.\n- Select 1 <bb>Vehicle</bb>, <bb>Aircraft</bb>, <bb>Knight</bb> or <bb>Fortification</bb> either within 3\", attached to the unit performing this Rite or that this unit is embarked upon. Select 1 weapon that target unit is equipped with that has been destroyed. The chosen weapon is no longer destroyed.\n- Select 1 <bb>Vehicle</bb> or <bb>Knight</bb> either within 3\", attached to the unit performing this Rite or that this unit is embarked upon that is immobilized. That unit is no longer immobilized. If the unit has the Super Heavy special rule and was Limping, it is no longer considered to be Limping.",
      "points": 10,
      "pricing": "flat"
     }
-   ]
+   ],
+   "printed_markup": "Any <rb>Imperial Guard</rb> unit with the Battle Smith (x) special rule may purchase the following Rites:"
   },
   {
    "id": "infantry_company_krak_grenades",
@@ -409,7 +416,8 @@
       }
      ]
     }
-   ]
+   ],
+   "printed_markup": "<bb>Guardsmen Squads</bb> in your army may purchase Krak Grenade for all models in the unit."
   },
   {
    "id": "infantry_company_breacher_charges",
@@ -445,7 +453,8 @@
       }
      ]
     }
-   ]
+   ],
+   "printed_markup": "<bb>Veteran Squads</bb> in your army may purchase a Breacher Charge for all models in the unit."
   },
   {
    "id": "airborne_company_grav_chutes",
@@ -530,7 +539,8 @@
       }
      ]
     }
-   ]
+   ],
+   "printed_markup": "<bb>Tauros</bb> units may purchase Grav-Chutes."
   }
  ],
  "army_settings": [
@@ -601,6 +611,9 @@
      ],
      "game_time": [
       "Infantry units within 6\" of a friendly Vehicle type unit gain the Sprint (2) special rule instead."
+     ],
+     "game_time_markup": [
+      "Infantry units within 6\" of a friendly <bb>Vehicle</bb> type unit gain the Sprint (2) special rule instead."
      ]
     },
     {
@@ -648,6 +661,9 @@
      "pricing": "flat",
      "game_time": [
       "At the start of the Movement Phase, you can spend 1 Command Point to rally Conscripts around a squad. Select 1 Conscript Squad within 18\" of a unit with the Officer special rule or as if issuing a Combat Order. The target unit regains D3 slain Conscript models. A Conscript Squad unit may not be targeted by this effect more than once per turn."
+     ],
+     "game_time_markup": [
+      "At the start of the Movement Phase, you can spend 1 Command Point to rally Conscripts around a squad. Select 1 <bb>Conscript Squad</bb> within 18\" of a unit with the Officer special rule or as if issuing a Combat Order. The target unit regains D3 slain Conscript models. A Conscript Squad unit may not be targeted by this effect more than once per turn."
      ]
     }
    ]

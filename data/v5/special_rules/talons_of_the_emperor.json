@@ -1,5 +1,5 @@
 {
- "data_version": "8c5f1473c829f27a",
+ "data_version": "0a33744c385d416e",
  "format": 1,
  "faction": "talons_of_the_emperor",
  "special_rules": [
@@ -12,7 +12,8 @@
    "references": [
     "special_rules/psychic_weapon"
    ],
-   "text": "A unit with this special rule gains the following effects:\n\n- The unit cannot be affected by Psychic powers.\n- Units with this special rule cannot be targeted by weapons with the Psychic Weapon special rule.\n- Enemy units within 3\" do not gain the benefits of any Psychic powers cast on them.\n- Units with this special rule may only be joined by units with the Sisters of Silence Keyword."
+   "text": "A unit with this special rule gains the following effects:\n\n- The unit cannot be affected by Psychic powers.\n- Units with this special rule cannot be targeted by weapons with the Psychic Weapon special rule.\n- Enemy units within 3\" do not gain the benefits of any Psychic powers cast on them.\n- Units with this special rule may only be joined by units with the Sisters of Silence Keyword.",
+   "text_markup": "A unit with this special rule gains the following effects:\n\n- The unit cannot be affected by Psychic powers.\n- Units with this special rule cannot be targeted by weapons with the Psychic Weapon special rule.\n- Enemy units within 3\" do not gain the benefits of any Psychic powers cast on them.\n- Units with this special rule may only be joined by units with the <rb>Sisters of Silence</rb> Keyword."
   },
   {
    "id": "codex/talons_of_the_emperor/special_rules/binding",
@@ -23,7 +24,8 @@
    "references": [
     "special_rules/pinning"
    ],
-   "text": "When a weapon gets hit with this special rule, it must make a Toughness test. If the test is passed, nothing happens. If the test is failed, the unit that was hit by a weapon with this special rule is automatically Pinned. This does not affect Vehicles, Aircraft, Walker, Titan, or Knight type units."
+   "text": "When a weapon gets hit with this special rule, it must make a Toughness test. If the test is passed, nothing happens. If the test is failed, the unit that was hit by a weapon with this special rule is automatically Pinned. This does not affect Vehicles, Aircraft, Walker, Titan, or Knight type units.",
+   "text_markup": "When a weapon gets hit with this special rule, it must make a Toughness test. If the test is passed, nothing happens. If the test is failed, the unit that was hit by a weapon with this special rule is automatically Pinned. This does not affect <bb>Vehicles</bb>, <bb>Aircraft</bb>, <bb>Walker</bb>, <bb>Titan</bb>, or <bb>Knight</bb> type units."
   },
   {
    "id": "codex/talons_of_the_emperor/special_rules/emperors_own",
@@ -102,7 +104,8 @@
    "kind": "weapon",
    "page": 9,
    "url": "https://longwarindex.app/special_rules/psyk_out_talons_of_the_emperor/",
-   "text": "Any time a Psyker unit suffers a hit from a weapon with this special rule, they automatically suffer a Perils of the Warp after the hit is resolved."
+   "text": "Any time a Psyker unit suffers a hit from a weapon with this special rule, they automatically suffer a Perils of the Warp after the hit is resolved.",
+   "text_markup": "Any time a <rb>Psyker</rb> unit suffers a hit from a weapon with this special rule, they automatically suffer a Perils of the Warp after the hit is resolved."
   },
   {
    "id": "codex/talons_of_the_emperor/special_rules/raptor_cry",
@@ -162,7 +165,8 @@
    "kind": "warlord_trait",
    "page": 28,
    "url": "https://longwarindex.app/special_rules/the_captain_general_of_the_ten_thousand/",
-   "text": "Any friendly Imperium unit which can draw visibility to this unit adds 1 to the number of wounds inflicted in the Combat Phase for the purposes of combat resolution and determining who won combat."
+   "text": "Any friendly Imperium unit which can draw visibility to this unit adds 1 to the number of wounds inflicted in the Combat Phase for the purposes of combat resolution and determining who won combat.",
+   "text_markup": "Any friendly <rb>Imperium</rb> unit which can draw visibility to this unit adds 1 to the number of wounds inflicted in the Combat Phase for the purposes of combat resolution and determining who won combat."
   },
   {
    "id": "codex/talons_of_the_emperor/special_rules/the_sodality",
@@ -204,6 +208,7 @@
    "page": 39,
    "url": "https://longwarindex.app/special_rules/transport_coronus_grav_carrier/",
    "text": "This model can transport 6 Infantry models.",
+   "text_markup": "This model can transport 6 <bb>Infantry</bb> models.",
    "effects": {
     "transport_capacity": {
      "type": "shared",
@@ -225,6 +230,7 @@
     "universal_special_rules/bulky"
    ],
    "text": "This unit can transport 16 Infantry models. It may not transport models with the Bulky (x) special rule.",
+   "text_markup": "This unit can transport 16 <bb>Infantry</bb> models. It may not transport models with the Bulky (x) special rule.",
    "effects": {
     "transport_capacity": {
      "type": "shared",
@@ -251,6 +257,7 @@
    "page": 48,
    "url": "https://longwarindex.app/special_rules/transport_land_raider_talons_of_the_emperor/",
    "text": "This model can transport 10 Infantry models.",
+   "text_markup": "This model can transport 10 <bb>Infantry</bb> models.",
    "effects": {
     "transport_capacity": {
      "type": "shared",
@@ -272,6 +279,7 @@
     "universal_special_rules/bulky"
    ],
    "text": "This unit can transport 11 Infantry models. It may not transport models with the Bulky (x) special rule.",
+   "text_markup": "This unit can transport 11 <bb>Infantry</bb> models. It may not transport models with the Bulky (x) special rule.",
    "effects": {
     "transport_capacity": {
      "type": "shared",
@@ -298,6 +306,7 @@
    "page": 52,
    "url": "https://longwarindex.app/special_rules/transport_orion_assault_dropship/",
    "text": "This model can transport 10 Infantry models. It may also Transport 1 Dreadnought model.",
+   "text_markup": "This model can transport 10 <bb>Infantry</bb> models. It may also Transport 1 Dreadnought model.",
    "effects": {
     "transport_capacity": {
      "type": "per_unit_type",

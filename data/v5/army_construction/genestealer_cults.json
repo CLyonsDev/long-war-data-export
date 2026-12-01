@@ -1,5 +1,5 @@
 {
- "data_version": "6ba9e87fd24632b2",
+ "data_version": "696d168ff06acb39",
  "format": 1,
  "faction": "genestealer_cults",
  "codex": {
@@ -49,6 +49,7 @@
     "page": 5,
     "url": "https://longwarindex.app/special_rules/cult_specialists/",
     "printed": "For each Neophyte Hybrid unit in your army, a unit with this special rule does not take up a Force Organization slot.",
+    "printed_markup": "For each <bb>Neophyte Hybrid</bb> unit in your army, a unit with this special rule does not take up a Force Organization slot.",
     "unslotted": {
      "conditions": [
       {
@@ -269,10 +270,12 @@
     "codex": "genestealer_cults"
    },
    "text": "Restrictions\n\n- Your army must include at least 1 Abominant who must be your warlord.\n- Your army must include at least 1 Biophagus.\n- Your army must include at least 2 units of Aberrants per 1000pts.\n\nBenefits\n\n- You may field Aberrant units as Troops choices.\n- You may field Abominants as HQ choices.\n- 1 Abominant in your army that is your Warlord gains +1 to their Strength (S), Toughness (T), Wounds (W) and Attacks (A) characteristics.",
+   "text_markup": "Restrictions\n\n- Your army must include at least 1 <bb>Abominant</bb> who must be your warlord.\n- Your army must include at least 1 <bb>Biophagus</bb>.\n- Your army must include at least 2 units of <bb>Aberrants</bb> per 1000pts.\n\nBenefits\n\n- You may field <bb>Aberrant</bb> units as Troops choices.\n- You may field <bb>Abominants</bb> as HQ choices.\n- 1 <bb>Abominant</bb> in your army that is your Warlord gains +1 to their Strength (S), Toughness (T), Wounds (W) and Attacks (A) characteristics.",
    "restrictions": [
     {
      "id": "anointed_throng_abominant_warlord",
      "printed": "Your army must include at least 1 Abominant who must be your warlord.",
+     "printed_markup": "Your army must include at least 1 <bb>Abominant</bb> who must be your warlord.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -293,6 +296,7 @@
     {
      "id": "anointed_throng_biophagus",
      "printed": "Your army must include at least 1 Biophagus.",
+     "printed_markup": "Your army must include at least 1 <bb>Biophagus</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -306,6 +310,7 @@
     {
      "id": "anointed_throng_aberrants_per_1000",
      "printed": "Your army must include at least 2 units of Aberrants per 1000pts.",
+     "printed_markup": "Your army must include at least 2 units of <bb>Aberrants</bb> per 1000pts.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -325,6 +330,7 @@
     {
      "id": "anointed_throng_aberrants_troops",
      "printed": "You may field Aberrant units as Troops choices.",
+     "printed_markup": "You may field <bb>Aberrant</bb> units as Troops choices.",
      "role": {
       "conditions": [
        {
@@ -338,6 +344,7 @@
     {
      "id": "anointed_throng_abominants_hq",
      "printed": "You may field Abominants as HQ choices.",
+     "printed_markup": "You may field <bb>Abominants</bb> as HQ choices.",
      "role": {
       "conditions": [
        {
@@ -351,6 +358,7 @@
     {
      "id": "anointed_throng_abominant_warlord_stat_mods",
      "printed": "1 Abominant in your army that is your Warlord gains +1 to their Strength (S), Toughness (T), Wounds (W) and Attacks (A) characteristics.",
+     "printed_markup": "1 <bb>Abominant</bb> in your army that is your Warlord gains +1 to their Strength (S), Toughness (T), Wounds (W) and Attacks (A) characteristics.",
      "stat_mods": {
       "conditions": [
        {
@@ -393,10 +401,12 @@
     "codex": "genestealer_cults"
    },
    "text": "Restrictions\n\n- Your army must include at least 1 Jackal Alphus.\n- Your army may only include units with the Bike, Cavalry or Vehicle Type.\n- Your army must include 2 Atalan Jackal units.\n\nBenefits\n\n- You may field Atalan Jackal units as Troops choices.\n- You may field Achilles Ridgerunners as Heavy Support choices.\n- You may field Jackal Alphus as HQ choices.\n- All Atalan Jackal units in your army may purchase Blasting Charges for 5pts per unit.",
+   "text_markup": "Restrictions\n\n- Your army must include at least 1 <bb>Jackal Alphus</bb>.\n- Your army may only include units with the <bb>Bike</bb>, <bb>Cavalry</bb> or <bb>Vehicle</bb> Type.\n- Your army must include 2 <bb>Atalan Jackal</bb> units.\n\nBenefits\n\n- You may field <bb>Atalan Jackal</bb> units as Troops choices.\n- You may field <bb>Achilles Ridgerunners</bb> as Heavy Support choices.\n- You may field <bb>Jackal Alphus</bb> as HQ choices.\n- All <bb>Atalan Jackal</bb> units in your army may purchase Blasting Charges for 5pts per unit.",
    "restrictions": [
     {
      "id": "jackal_pack_jackal_alphus",
      "printed": "Your army must include at least 1 Jackal Alphus.",
+     "printed_markup": "Your army must include at least 1 <bb>Jackal Alphus</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -410,6 +420,7 @@
     {
      "id": "jackal_pack_types_only",
      "printed": "Your army may only include units with the Bike, Cavalry or Vehicle Type.",
+     "printed_markup": "Your army may only include units with the <bb>Bike</bb>, <bb>Cavalry</bb> or <bb>Vehicle</bb> Type.",
      "scope": "detachment",
      "every_unit": {
       "must": [
@@ -432,6 +443,7 @@
     {
      "id": "jackal_pack_atalan_jackals",
      "printed": "Your army must include 2 Atalan Jackal units.",
+     "printed_markup": "Your army must include 2 <bb>Atalan Jackal</bb> units.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -447,6 +459,7 @@
     {
      "id": "jackal_pack_atalan_jackals_troops",
      "printed": "You may field Atalan Jackal units as Troops choices.",
+     "printed_markup": "You may field <bb>Atalan Jackal</bb> units as Troops choices.",
      "role": {
       "conditions": [
        {
@@ -460,6 +473,7 @@
     {
      "id": "jackal_pack_achilles_ridgerunners_heavy_support",
      "printed": "You may field Achilles Ridgerunners as Heavy Support choices.",
+     "printed_markup": "You may field <bb>Achilles Ridgerunners</bb> as Heavy Support choices.",
      "role": {
       "conditions": [
        {
@@ -473,6 +487,7 @@
     {
      "id": "jackal_pack_jackal_alphus_hq",
      "printed": "You may field Jackal Alphus as HQ choices.",
+     "printed_markup": "You may field <bb>Jackal Alphus</bb> as HQ choices.",
      "role": {
       "conditions": [
        {
@@ -486,6 +501,7 @@
     {
      "id": "jackal_pack_atalan_jackals_blasting_charges",
      "printed": "All Atalan Jackal units in your army may purchase Blasting Charges for 5pts per unit.",
+     "printed_markup": "All <bb>Atalan Jackal</bb> units in your army may purchase Blasting Charges for 5pts per unit.",
      "options": [
       {
        "book_options": "genestealer_cults",
@@ -506,10 +522,12 @@
     "codex": "genestealer_cults"
    },
    "text": "Restrictions\n\n- All Infantry units in your army must begin the game in a Transport.\n- Your army must include 2 Neophyte Hybrid units.\n- Your army must include at least 2 Goliath Trucks.\n- Your army must include a Primus.\n\nBenefits\n\n- All Goliath Truck units in your army gain the Cult Ambush special rule.\n- All Vehicle and Walker type units in your army gain the Demo Caches for 5pts.\n- You may field Goliath Rock Grinders as Elites choices.",
+   "text_markup": "Restrictions\n\n- All <bb>Infantry</bb> units in your army must begin the game in a Transport.\n- Your army must include 2 <bb>Neophyte Hybrid</bb> units.\n- Your army must include at least 2 <bb>Goliath Trucks</bb>.\n- Your army must include a <bb>Primus</bb>.\n\nBenefits\n\n- All <bb>Goliath Truck</bb> units in your army gain the Cult Ambush special rule.\n- All <bb>Vehicle</bb> and <bb>Walker</bb> type units in your army gain the Demo Caches for 5pts.\n- You may field <bb>Goliath Rock Grinders</bb> as Elites choices.",
    "restrictions": [
     {
      "id": "deliverance_blood_surge_neophyte_hybrids",
      "printed": "Your army must include 2 Neophyte Hybrid units.",
+     "printed_markup": "Your army must include 2 <bb>Neophyte Hybrid</bb> units.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -523,6 +541,7 @@
     {
      "id": "deliverance_blood_surge_goliath_trucks",
      "printed": "Your army must include at least 2 Goliath Trucks.",
+     "printed_markup": "Your army must include at least 2 <bb>Goliath Trucks</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -536,6 +555,7 @@
     {
      "id": "deliverance_blood_surge_primus",
      "printed": "Your army must include a Primus.",
+     "printed_markup": "Your army must include a <bb>Primus</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -551,6 +571,7 @@
     {
      "id": "deliverance_blood_surge_goliath_truck_cult_ambush",
      "printed": "All Goliath Truck units in your army gain the Cult Ambush special rule.",
+     "printed_markup": "All <bb>Goliath Truck</bb> units in your army gain the Cult Ambush special rule.",
      "rules": {
       "conditions": [
        {
@@ -569,6 +590,7 @@
     {
      "id": "deliverance_blood_surge_vehicle_walker_demo_caches",
      "printed": "All Vehicle and Walker type units in your army gain the Demo Caches for 5pts.",
+     "printed_markup": "All <bb>Vehicle</bb> and <bb>Walker</bb> type units in your army gain the Demo Caches for 5pts.",
      "options": [
       {
        "book_options": "genestealer_cults",
@@ -579,6 +601,7 @@
     {
      "id": "deliverance_blood_surge_goliath_rock_grinders_elites",
      "printed": "You may field Goliath Rock Grinders as Elites choices.",
+     "printed_markup": "You may field <bb>Goliath Rock Grinders</bb> as Elites choices.",
      "role": {
       "conditions": [
        {
@@ -593,6 +616,9 @@
    "game_time": [
     "All Infantry units in your army must begin the game in a Transport."
    ],
+   "game_time_markup": [
+    "All <bb>Infantry</bb> units in your army must begin the game in a Transport."
+   ],
    "unencoded": []
   },
   {
@@ -604,10 +630,12 @@
     "codex": "genestealer_cults"
    },
    "text": "Restrictions\n\n- Your army must include at least 1 Patriarch.\n- Your army must include 1 Magus.\n- Your army must include 1 Primus.\n- Your army must include at least 2 Purestrain Genestealer Brood units.\n\nBenefits\n\n- You may field Purestrain Genestealer Brood units as Troops choices.\n- Each Patriarch, Magus and Primus in your army may generate 1 Warlord Trait as if they were the Warlord.\n- 1 Purestrain Genestealer Brood unit in your army may purchase:\n    - Flesh Hooks for 5pts.\n    - Acid Maws for 10pts.",
+   "text_markup": "Restrictions\n\n- Your army must include at least 1 <bb>Patriarch</bb>.\n- Your army must include 1 <bb>Magus</bb>.\n- Your army must include 1 <bb>Primus</bb>.\n- Your army must include at least 2 <bb>Purestrain Genestealer Brood</bb> units.\n\nBenefits\n\n- You may field <bb>Purestrain Genestealer Brood</bb> units as Troops choices.\n- Each <bb>Patriarch</bb>, <bb>Magus</bb> and <bb>Primus</bb> in your army may generate 1 Warlord Trait as if they were the Warlord.\n- 1 <bb>Purestrain Genestealer Brood</bb> unit in your army may purchase:\n    - Flesh Hooks for 5pts.\n    - Acid Maws for 10pts.",
    "restrictions": [
     {
      "id": "heart_of_the_cult_patriarch",
      "printed": "Your army must include at least 1 Patriarch.",
+     "printed_markup": "Your army must include at least 1 <bb>Patriarch</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -621,6 +649,7 @@
     {
      "id": "heart_of_the_cult_magus",
      "printed": "Your army must include 1 Magus.",
+     "printed_markup": "Your army must include 1 <bb>Magus</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -634,6 +663,7 @@
     {
      "id": "heart_of_the_cult_primus",
      "printed": "Your army must include 1 Primus.",
+     "printed_markup": "Your army must include 1 <bb>Primus</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -647,6 +677,7 @@
     {
      "id": "heart_of_the_cult_purestrain_genestealer_brood",
      "printed": "Your army must include at least 2 Purestrain Genestealer Brood units.",
+     "printed_markup": "Your army must include at least 2 <bb>Purestrain Genestealer Brood</bb> units.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -662,6 +693,7 @@
     {
      "id": "heart_of_the_cult_purestrain_genestealer_brood_troops",
      "printed": "You may field Purestrain Genestealer Brood units as Troops choices.",
+     "printed_markup": "You may field <bb>Purestrain Genestealer Brood</bb> units as Troops choices.",
      "role": {
       "conditions": [
        {
@@ -675,6 +707,7 @@
     {
      "id": "heart_of_the_cult_purestrain_genestealer_brood_upgrades",
      "printed": "1 Purestrain Genestealer Brood unit in your army may purchase:",
+     "printed_markup": "1 <bb>Purestrain Genestealer Brood</bb> unit in your army may purchase:",
      "options": [
       {
        "book_options": "genestealer_cults",
@@ -685,6 +718,7 @@
     {
      "id": "heart_of_the_cult_warlord_traits",
      "printed": "Each Patriarch, Magus and Primus in your army may generate 1 Warlord Trait as if they were the Warlord.",
+     "printed_markup": "Each <bb>Patriarch</bb>, <bb>Magus</bb> and <bb>Primus</bb> in your army may generate 1 Warlord Trait as if they were the Warlord.",
      "warlord_trait_access": {
       "conditions": [
        {
@@ -731,6 +765,7 @@
     "codex": "genestealer_cults"
    },
    "text": "Restrictions\n\n- Your army must contain at least 2 units from Codex – Tyranids.\n- Your army may not include Purestrain Genestealers.\n- Your army may not include a Patriarch.\n\nBenefits\n\n- You may field units from Codex – Tyranids as part of your primary detachment.\n- All Genestealer Cults units benefit from the Synapse special rule when in range of a unit with the special rule.\n- Metamorph Hybrids may be fielded as Troops choices but gain the Support Squad special rule.",
+   "text_markup": "Restrictions\n\n- Your army must contain at least 2 units from Codex – Tyranids.\n- Your army may not include <bb>Purestrain Genestealers</bb>.\n- Your army may not include a <bb>Patriarch</bb>.\n\nBenefits\n\n- You may field units from Codex – Tyranids as part of your primary detachment.\n- All <rb>Genestealer Cults</rb> units benefit from the Synapse special rule when in range of a unit with the special rule.\n- <bb>Metamorph Hybrids</bb> may be fielded as Troops choices but gain the Support Squad special rule.",
    "restrictions": [
     {
      "id": "warriors_of_the_star_god_tyranids_units",
@@ -748,6 +783,7 @@
     {
      "id": "warriors_of_the_star_god_no_purestrain_genestealers",
      "printed": "Your army may not include Purestrain Genestealers.",
+     "printed_markup": "Your army may not include <bb>Purestrain Genestealers</bb>.",
      "scope": "detachment",
      "forbidden_units": {
       "conditions": [
@@ -760,6 +796,7 @@
     {
      "id": "warriors_of_the_star_god_no_patriarch",
      "printed": "Your army may not include a Patriarch.",
+     "printed_markup": "Your army may not include a <bb>Patriarch</bb>.",
      "scope": "detachment",
      "forbidden_units": {
       "conditions": [
@@ -783,6 +820,7 @@
     {
      "id": "warriors_of_the_star_god_metamorph_hybrids_troops",
      "printed": "Metamorph Hybrids may be fielded as Troops choices but gain the Support Squad special rule.",
+     "printed_markup": "<bb>Metamorph Hybrids</bb> may be fielded as Troops choices but gain the Support Squad special rule.",
      "role": {
       "conditions": [
        {
@@ -796,6 +834,7 @@
     {
      "id": "warriors_of_the_star_god_metamorph_hybrids_support_squad",
      "printed": "Metamorph Hybrids may be fielded as Troops choices but gain the Support Squad special rule.",
+     "printed_markup": "<bb>Metamorph Hybrids</bb> may be fielded as Troops choices but gain the Support Squad special rule.",
      "rules": {
       "conditions": [
        {
@@ -818,6 +857,9 @@
    "game_time": [
     "All Genestealer Cults units benefit from the Synapse special rule when in range of a unit with the special rule."
    ],
+   "game_time_markup": [
+    "All <rb>Genestealer Cults</rb> units benefit from the Synapse special rule when in range of a unit with the special rule."
+   ],
    "unencoded": []
   },
   {
@@ -829,6 +871,7 @@
     "codex": "genestealer_cults"
    },
    "text": "Restrictions\n\n- Your army must include 2 units from Codex – Imperial Guard.\n- Your army must include at least 1 unit of Purestrain Genestealers.\n- Your army must include a Magus.\n\nBenefits\n\n- You may field units from Codex – Imperial Guard in your Primary Detachment.\n- All Imperial Guard units in your army gain the Genestealer Cults keyword.\n- All Imperial Guard Psykers in your army gain access to the Broodmind Discipline. All Genestealer Cult Psykers units in your army gain access to the Psykana Psychic Discipline.",
+   "text_markup": "Restrictions\n\n- Your army must include 2 units from Codex – Imperial Guard.\n- Your army must include at least 1 unit of <bb>Purestrain Genestealers</bb>.\n- Your army must include a <bb>Magus</bb>.\n\nBenefits\n\n- You may field units from Codex – Imperial Guard in your Primary Detachment.\n- All <rb>Imperial Guard</rb> units in your army gain the <rb>Genestealer Cults</rb> keyword.\n- All <rb>Imperial Guard Psykers</rb> in your army gain access to the Broodmind Discipline. All <rb>Genestealer Cult Psykers</rb> units in your army gain access to the Psykana Psychic Discipline.",
    "restrictions": [
     {
      "id": "brood_brother_revolution_imperial_guard_units",
@@ -846,6 +889,7 @@
     {
      "id": "brood_brother_revolution_purestrain_genestealers",
      "printed": "Your army must include at least 1 unit of Purestrain Genestealers.",
+     "printed_markup": "Your army must include at least 1 unit of <bb>Purestrain Genestealers</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -859,6 +903,7 @@
     {
      "id": "brood_brother_revolution_magus",
      "printed": "Your army must include a Magus.",
+     "printed_markup": "Your army must include a <bb>Magus</bb>.",
      "scope": "detachment",
      "units": {
       "conditions": [
@@ -883,6 +928,7 @@
     {
      "id": "brood_brother_revolution_imperial_guard_keyword",
      "printed": "All Imperial Guard units in your army gain the Genestealer Cults keyword.",
+     "printed_markup": "All <rb>Imperial Guard</rb> units in your army gain the <rb>Genestealer Cults</rb> keyword.",
      "keywords": {
       "conditions": [
        {
@@ -897,6 +943,7 @@
     {
      "id": "brood_brother_revolution_imperial_guard_broodmind_discipline",
      "printed": "All Imperial Guard Psykers in your army gain access to the Broodmind Discipline.",
+     "printed_markup": "All <rb>Imperial Guard Psykers</rb> in your army gain access to the Broodmind Discipline.",
      "options": [
       {
        "book_options": "genestealer_cults",
@@ -907,6 +954,7 @@
     {
      "id": "brood_brother_revolution_genestealer_cult_psykana_discipline",
      "printed": "All Genestealer Cult Psykers units in your army gain access to the Psykana Psychic Discipline.",
+     "printed_markup": "All <rb>Genestealer Cult Psykers</rb> units in your army gain access to the Psykana Psychic Discipline.",
      "options": [
       {
        "book_options": "genestealer_cults",

@@ -75,6 +75,10 @@
     "printed": {
      "type": "string"
     },
+    "printed_markup": {
+     "type": "string",
+     "description": "printed with the colour tags of the page: <rb>...</rb> marks a red keyword and <bb>...</bb> a blue unit name. Without these tags it is equal to printed, character for character. No tag contains another tag, and no tag continues past a line break. Absent if the page marks no word of the sentence."
+    },
     "page": {
      "type": "integer"
     },
@@ -218,6 +222,10 @@
     "text": {
      "type": "string",
      "description": "The whole text of a trait, power, prayer or rite (plain text)."
+    },
+    "text_markup": {
+     "type": "string",
+     "description": "The rules text with the colour tags of the page: <rb>...</rb> marks a red keyword and <bb>...</bb> a blue unit name. Without these tags it is equal to text, character for character. No tag contains another tag, and no tag continues past a line break. Absent if the page marks no word of the text."
     },
     "items": {
      "type": "array",
@@ -512,6 +520,13 @@
      },
      "description": "The sentences of the choice that act in play, as text."
     },
+    "game_time_markup": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "description": "Each sentence of game_time, at the same position, with the colour tags of the page: <rb>...</rb> marks a red keyword and <bb>...</bb> a blue unit name. A sentence with no mark is as in game_time. Without the tags each item is equal to the item of game_time, character for character. No tag contains another tag, and no tag continues past a line break. Absent if the page marks no word of the sentences."
+    },
     "options": {
      "type": "array",
      "description": "Nested groups of the choice: a pick that the choice gives (Kunnin But Brutal: Scout or Outflank).",
@@ -778,6 +793,10 @@
     },
     "printed": {
      "type": "string"
+    },
+    "printed_markup": {
+     "type": "string",
+     "description": "printed with the colour tags of the page: <rb>...</rb> marks a red keyword and <bb>...</bb> a blue unit name. Without these tags it is equal to printed, character for character. No tag contains another tag, and no tag continues past a line break. Absent if the page marks no word of the sentence."
     },
     "page": {
      "type": "integer"
