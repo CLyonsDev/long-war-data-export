@@ -1,5 +1,5 @@
 {
- "data_version": "25e0860a0f734075",
+ "data_version": "df9ab1efe19d758c",
  "format": 1,
  "faction": "tyranids",
  "wargear": [
@@ -7,7 +7,7 @@
    "id": "desiccator_larva",
    "name": "Desiccator Larva",
    "section": "Wargear",
-   "page": 8,
+   "page": 10,
    "url": "https://longwarindex.app/wargear/desiccator_larva/",
    "text": "Select a unit equipped with Fleshborer or Fleshborer Hive to receive this wargear. It gains the Monster Hunter Special rule.",
    "effects": {
@@ -40,7 +40,7 @@
    "id": "scorch_bugs",
    "name": "Scorch Bugs",
    "section": "Wargear",
-   "page": 8,
+   "page": 10,
    "url": "https://longwarindex.app/wargear/scorch_bugs/",
    "text": "Models with this wargear that have Fleshborer's gain the Rending (6+) special rule. Fleshborer Hives also gain the Rending (6+) special rule.",
    "effects": {
@@ -68,7 +68,7 @@
    "id": "flesh_hooks",
    "name": "Flesh Hooks",
    "section": "Wargear",
-   "page": 8,
+   "page": 10,
    "url": "https://longwarindex.app/wargear/flesh_hooks_tyranids/",
    "text": "If a unit includes 1 or more models equipped with this wargear, the unit ignores the penalties for Charging through Difficult Terrain."
   },
@@ -76,7 +76,7 @@
    "id": "electroshock_grubs",
    "name": "ElectroShock Grubs",
    "section": "Wargear",
-   "page": 8,
+   "page": 10,
    "url": "https://longwarindex.app/wargear/electroshock_grubs/",
    "text": "Models with this wargear that have Fleshborer's gain the Haywire (6+) special rule. Fleshborer Hives also gain the Haywire (6+) special rule.",
    "effects": {
@@ -104,7 +104,7 @@
    "id": "acid_maw",
    "name": "Acid Maw",
    "section": "Wargear",
-   "page": 8,
+   "page": 10,
    "url": "https://longwarindex.app/wargear/acid_maw_tyranids/",
    "text": "A model with this wargear gains the Sunder special rule on all Melee type weapons they are equipped with.",
    "effects": {
@@ -124,7 +124,7 @@
    "id": "bio_plasma",
    "name": "Bio Plasma",
    "section": "Wargear",
-   "page": 8,
+   "page": 10,
    "url": "https://longwarindex.app/wargear/bio_plasma/",
    "text": "A model with this wargear makes D3 Hammer of Wrath (x) attacks instead of (x). If the value of (x) is greater than 1 it makes D3+1."
   },
@@ -132,7 +132,7 @@
    "id": "spine_banks",
    "name": "Spine Banks",
    "section": "Wargear",
-   "page": 8,
+   "page": 10,
    "url": "https://longwarindex.app/wargear/spine_banks/",
    "text": "The model with this Wargear gains +1 to the number of Hammer of Wrath Attacks it has.",
    "effects": {
@@ -152,7 +152,7 @@
    "id": "enhanced_senses",
    "name": "Enhanced Senses",
    "section": "Wargear",
-   "page": 8,
+   "page": 10,
    "url": "https://longwarindex.app/wargear/enhanced_senses/",
    "text": "A model with this wargear gains +1 to its Ballistic Skill (BS) characteristic and the Firing Protocol (All) special rule.",
    "effects": {
@@ -176,7 +176,7 @@
    "id": "tusks",
    "name": "Tusks",
    "section": "Wargear",
-   "page": 8,
+   "page": 10,
    "url": "https://longwarindex.app/wargear/tusks/",
    "text": "A model equipped with Tusks may re-roll Hammer of Wrath Attacks."
   },
@@ -184,15 +184,31 @@
    "id": "spore_cysts",
    "name": "Spore Cysts",
    "section": "Wargear",
-   "page": 8,
+   "page": 10,
    "url": "https://longwarindex.app/wargear/spore_cysts/",
    "text": "A model with this wargear always gains the benefit of Light Cover, if the unit would already benefit from Light Cover, it gains the benefits of Heavy Cover."
+  },
+  {
+   "id": "hyper_aggression_factor",
+   "name": "Hyper Aggression Factor",
+   "section": "Wargear",
+   "page": 10,
+   "url": "https://longwarindex.app/wargear/hyper_aggression_factor/",
+   "text": "A model equipped with this wargear increases its Weapon Skill (WS) characteristic by +1.",
+   "effects": {
+    "stat_mods": [
+     {
+      "characteristic": "WS",
+      "delta": 1
+     }
+    ]
+   }
   },
   {
    "id": "chitin",
    "name": "Chitin",
    "section": "Armour",
-   "page": 8,
+   "page": 10,
    "url": "https://longwarindex.app/wargear/chitin/",
    "text": "Even the most basic Tyranid organisms have tough leathery hides and thin Armoured bone plates that afford them some protection against small arms fire. This confers a 6+ save.",
    "effects": {
@@ -203,7 +219,7 @@
    "id": "reinforced_chitin",
    "name": "Reinforced Chitin",
    "section": "Armour",
-   "page": 8,
+   "page": 10,
    "url": "https://longwarindex.app/wargear/reinforced_chitin/",
    "text": "The plates of creatures with this kind of flesh exude a constant resin-like substance that hardens quickly creating a hardened layer of ablative Armour. This confers a 5+ save.",
    "effects": {
@@ -214,7 +230,7 @@
    "id": "hardened_carapace",
    "name": "Hardened Carapace",
    "section": "Armour",
-   "page": 8,
+   "page": 10,
    "url": "https://longwarindex.app/wargear/hardened_carapace_tyranids/",
    "text": "The creature's Carapace is made of a thicker hardened chitin that is resistant to impacts and is far denser. It confers a 4+ save.",
    "effects": {
@@ -225,7 +241,7 @@
    "id": "bonded_exoskeleton",
    "name": "Bonded Exoskeleton",
    "section": "Armour",
-   "page": 8,
+   "page": 10,
    "url": "https://longwarindex.app/wargear/bonded_exoskeleton/",
    "text": "The bone plates and chitin have fused with the bones of the creature to form a virtually impenetrable sheath. It confers a 3+ save.",
    "effects": {
@@ -236,7 +252,7 @@
    "id": "armoured_shell",
    "name": "Armoured Shell",
    "section": "Armour",
-   "page": 8,
+   "page": 10,
    "url": "https://longwarindex.app/wargear/armoured_shell/",
    "text": "The largest organisms akin to walking tanks have Armoured shells with a consistency to Armoured ceramite that absorb impacts and heat. It confers a 2+ save.",
    "effects": {

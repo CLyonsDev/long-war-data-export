@@ -1,5 +1,5 @@
 {
- "data_version": "147166102cbbf00f",
+ "data_version": "14c673eb2d04e268",
  "format": 1,
  "faction": "tyranids",
  "units": [
@@ -767,7 +767,7 @@
        "id": "enhanced_senses",
        "name": "Enhanced Senses",
        "points": 10,
-       "pricing": "per_model",
+       "pricing": "flat",
        "items": [
         {
          "kind": "wargear",
@@ -803,11 +803,23 @@
        "id": "tusks",
        "name": "Tusks",
        "points": 5,
-       "pricing": "per_model",
+       "pricing": "flat",
        "items": [
         {
          "kind": "wargear",
          "id": "tusks"
+        }
+       ]
+      },
+      {
+       "id": "hyper_aggression_factor",
+       "name": "Hyper Aggression Factor",
+       "points": 5,
+       "pricing": "flat",
+       "items": [
+        {
+         "kind": "wargear",
+         "id": "hyper_aggression_factor"
         }
        ]
       }
@@ -1919,11 +1931,6 @@
      "rule": "codex/tyranids/special_rules/circling_span",
      "name": "Circling Span",
      "url": "https://longwarindex.app/special_rules/circling_span/"
-    },
-    {
-     "rule": "codex/tyranids/special_rules/gargantuan",
-     "name": "Gargantuan",
-     "url": "https://longwarindex.app/special_rules/gargantuan_tyranids/"
     }
    ],
    "optional_rules": [],
@@ -2040,7 +2047,7 @@
    "url": "https://longwarindex.app/roster/hierodule_brood/",
    "source": "Codex: Tyranids",
    "role": "Lords of War",
-   "points": 180,
+   "points": 210,
    "unit_type": "Monster",
    "profiles": [
     {
@@ -2062,7 +2069,8 @@
      "wargear": [
       {
        "kind": "weapon",
-       "id": "bio_cannon"
+       "id": "bio_cannon",
+       "count": 2
       },
       {
        "kind": "weapon",
@@ -2109,6 +2117,11 @@
      "url": "https://longwarindex.app/universal_special_rules/regeneration/"
     },
     {
+     "rule": "universal_special_rules/relentless",
+     "name": "Relentless",
+     "url": "https://longwarindex.app/universal_special_rules/relentless/"
+    },
+    {
      "rule": "universal_special_rules/move_through_cover",
      "name": "Move Through Cover",
      "url": "https://longwarindex.app/universal_special_rules/move_through_cover/"
@@ -2142,7 +2155,7 @@
       {
        "id": "hierodule",
        "name": "Hierodule",
-       "points": 180,
+       "points": 200,
        "pricing": "each",
        "max": 2,
        "add_model": {
@@ -2154,8 +2167,8 @@
     },
     {
      "id": "bio_cannon",
-     "label": "Any model in this unit may exchange their Bio-Cannon for Acid Spray",
-     "printed": "Any model in this unit may exchange their Bio-Cannon for Acid Spray.",
+     "label": "Any model in this unit may exchange their 2 Bio-Cannon for Acid Spray and Hierodule Scything Talon",
+     "printed": "Any model in this unit may exchange their 2 Bio-Cannon for Acid Spray and Hierodule Scything Talon.",
      "takers": {
       "scope": "each_model"
      },
@@ -2165,7 +2178,7 @@
      "choices": [
       {
        "id": "acid_spray",
-       "name": "Acid Spray",
+       "name": "Acid Spray and Hierodule Scything Talon",
        "points": 0,
        "pricing": "flat",
        "exchanges": [
@@ -2173,13 +2186,18 @@
          "remove": [
           {
            "kind": "weapon",
-           "id": "bio_cannon"
+           "id": "bio_cannon",
+           "count": 2
           }
          ],
          "add": [
           {
            "kind": "weapon",
            "id": "acid_spray"
+          },
+          {
+           "kind": "weapon",
+           "id": "hierodule_scything_talons"
           }
          ]
         }
@@ -2315,11 +2333,6 @@
      "rule": "codex/tyranids/special_rules/soft_underbelly",
      "name": "Soft Underbelly",
      "url": "https://longwarindex.app/special_rules/soft_underbelly/"
-    },
-    {
-     "rule": "codex/tyranids/special_rules/gargantuan",
-     "name": "Gargantuan",
-     "url": "https://longwarindex.app/special_rules/gargantuan_tyranids/"
     }
    ],
    "optional_rules": [],
@@ -7829,7 +7842,7 @@
       {
        "id": "deathspitters",
        "name": "Deathspitters",
-       "points": 15,
+       "points": 5,
        "pricing": "flat",
        "exchanges": [
         {
@@ -7851,7 +7864,7 @@
       {
        "id": "boneswords",
        "name": "Boneswords",
-       "points": 10,
+       "points": 5,
        "pricing": "flat",
        "exchanges": [
         {
@@ -7873,7 +7886,7 @@
       {
        "id": "bonesword_lash_whip",
        "name": "Bonesword and Lash Whip",
-       "points": 15,
+       "points": 10,
        "pricing": "flat",
        "exchanges": [
         {
@@ -7956,7 +7969,7 @@
       {
        "id": "boneswords",
        "name": "Boneswords",
-       "points": 10,
+       "points": 5,
        "pricing": "flat",
        "exchanges": [
         {
@@ -7978,7 +7991,7 @@
       {
        "id": "bonesword_lash_whip",
        "name": "Bonesword and Lash Whip",
-       "points": 15,
+       "points": 10,
        "pricing": "flat",
        "exchanges": [
         {
@@ -8781,7 +8794,7 @@
    "url": "https://longwarindex.app/roster/von_ryans_leapers/",
    "source": "Codex: Tyranids",
    "role": "Elites",
-   "points": 40,
+   "points": 60,
    "unit_type": "Infantry",
    "profiles": [
     {
@@ -8844,6 +8857,11 @@
      "name": "Sprint",
      "param": "2",
      "url": "https://longwarindex.app/universal_special_rules/sprint/"
+    },
+    {
+     "rule": "universal_special_rules/fleet",
+     "name": "Fleet",
+     "url": "https://longwarindex.app/universal_special_rules/fleet/"
     },
     {
      "rule": "universal_special_rules/infiltrate",

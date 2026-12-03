@@ -1,5 +1,5 @@
 {
- "data_version": "3601e6801196a978",
+ "data_version": "912e8a0d56a7cc58",
  "format": 1,
  "faction": "tyranids",
  "codex": {
@@ -1355,8 +1355,8 @@
    "offered_by": {
     "codex": "tyranids"
    },
-   "text": "Restrictions\n\n- Your army must include at least 2 Genestealer Brood units.\n- Your army warlord must be a Broodlord.\n- Your army must include more Vanguard Keyword units than Assault or Feeder Keyword units.\n\nBenefits\n\n- You may take Von Ryans Leapers as Troops choices.\n- Genestealer Brood units gain the Deep Strike special rule.\n- You may include 1 Lictor in your army without taking up a Force Organization Slot for each Troops choice in your army.",
-   "text_markup": "Restrictions\n\n- Your army must include at least 2 <bb>Genestealer Brood</bb> units.\n- Your army warlord must be a <bb>Broodlord</bb>.\n- Your army must include more <rb>Vanguard</rb> Keyword units than <rb>Assault</rb> or <rb>Feeder</rb> Keyword units.\n\nBenefits\n\n- You may take <bb>Von Ryans Leapers</bb> as Troops choices.\n- <bb>Genestealer Brood</bb> units gain the Deep Strike special rule.\n- You may include 1 <bb>Lictor</bb> in your army without taking up a Force Organization Slot for each Troops choice in your army.",
+   "text": "Restrictions\n\n- Your army must include at least 2 Genestealer Brood units.\n- Your army warlord must be a Broodlord.\n- Your army must include more Vanguard Keyword units than Assault or Feeder Keyword units.\n- Genestealer Broods lose the Support Squad special rules.\n\nBenefits\n\n- You may take Von Ryans Leapers as Troops choices.\n- Genestealer Brood units gain the Deep Strike special rule.\n- You may include 1 Lictor in your army without taking up a Force Organization Slot for each Troops choice in your army.",
+   "text_markup": "Restrictions\n\n- Your army must include at least 2 <bb>Genestealer Brood</bb> units.\n- Your army warlord must be a <bb>Broodlord</bb>.\n- Your army must include more <rb>Vanguard</rb> Keyword units than <rb>Assault</rb> or <rb>Feeder</rb> Keyword units.\n- <bb>Genestealer Broods</bb> lose the Support Squad special rules.\n\nBenefits\n\n- You may take <bb>Von Ryans Leapers</bb> as Troops choices.\n- <bb>Genestealer Brood</bb> units gain the Deep Strike special rule.\n- You may include 1 <bb>Lictor</bb> in your army without taking up a Force Organization Slot for each Troops choice in your army.",
    "restrictions": [
     {
      "id": "genestealer_brood_units",
@@ -1426,6 +1426,25 @@
       ],
       "role": "Troops",
       "instead": false
+     }
+    },
+    {
+     "id": "genestealer_brood_lose_support_squad",
+     "printed": "Genestealer Broods lose the Support Squad special rules.",
+     "printed_markup": "<bb>Genestealer Broods</bb> lose the Support Squad special rules.",
+     "suppress_rules": {
+      "conditions": [
+       {
+        "datasheet": "codex/tyranids/roster/genestealer_brood"
+       }
+      ],
+      "rules": [
+       {
+        "rule": "universal_special_rules/support_squad",
+        "name": "Support Squad",
+        "url": "https://longwarindex.app/universal_special_rules/support_squad/"
+       }
+      ]
      }
     },
     {
