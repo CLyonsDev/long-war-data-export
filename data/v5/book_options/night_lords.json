@@ -1,5 +1,5 @@
 {
- "data_version": "a6c899b335ba3659",
+ "data_version": "780e40bbf842a143",
  "format": 1,
  "faction": "night_lords",
  "groups": [
@@ -299,6 +299,13 @@
        "rule": "codex/night_lords/special_rules/nostromo_nobility",
        "name": "Nostromo Nobility",
        "url": "https://longwarindex.app/special_rules/nostromo_nobility/"
+      }
+     ],
+     "requires": [
+      {
+       "not_choice": [
+        "nostromo_nobility_remnants_of_old_nostromo/nostromo_nobility"
+       ]
       }
      ]
     }
@@ -660,6 +667,13 @@
        "rule": "codex/night_lords/special_rules/nostromo_nobility",
        "name": "Nostromo Nobility",
        "url": "https://longwarindex.app/special_rules/nostromo_nobility/"
+      }
+     ],
+     "requires": [
+      {
+       "not_choice": [
+        "chaos_lord_upgrades/nostromo_nobility"
+       ]
       }
      ]
     }

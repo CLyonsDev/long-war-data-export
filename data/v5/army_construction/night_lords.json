@@ -1,5 +1,5 @@
 {
- "data_version": "620ff1bdb5a925e6",
+ "data_version": "dfd230eb29c21ded",
  "format": 1,
  "faction": "night_lords",
  "codex": {
@@ -572,9 +572,10 @@
         "datasheet": "codex/chaos_space_marines/roster/chaos_lord"
        },
        {
-        "choice": {
-         "book_options": "night_lords",
-         "path": "chaos_lord_upgrades/nostromo_nobility"
+        "rule": {
+         "rule": "codex/night_lords/special_rules/nostromo_nobility",
+         "name": "Nostromo Nobility",
+         "url": "https://longwarindex.app/special_rules/nostromo_nobility/"
         }
        }
       ],
@@ -588,9 +589,10 @@
      "warlord": {
       "conditions": [
        {
-        "choice": {
-         "book_options": "night_lords",
-         "path": "chaos_lord_upgrades/nostromo_nobility"
+        "rule": {
+         "rule": "codex/night_lords/special_rules/nostromo_nobility",
+         "name": "Nostromo Nobility",
+         "url": "https://longwarindex.app/special_rules/nostromo_nobility/"
         }
        }
       ]
