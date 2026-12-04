@@ -1,5 +1,5 @@
 {
- "data_version": "20d2342456efe0d3",
+ "data_version": "dc1eb00d3eb9f6f3",
  "format": 1,
  "faction": "leagues_of_votann",
  "weapons": [
@@ -12,7 +12,7 @@
    "url": "https://longwarindex.app/weapons/las_auto_rifle/",
    "profiles": [
     {
-     "type": "Rapid Fire 1",
+     "type": "Rapid Fire 2",
      "range": "24\"",
      "strength": "4",
      "ap": "6",
@@ -250,6 +250,40 @@
        "url": "https://longwarindex.app/special_rules/crushing/"
       }
      ]
+    }
+   ]
+  },
+  {
+   "id": "auto_pistol",
+   "name": "Auto Pistol",
+   "section": "armoury",
+   "subtype": "Auto Weapons",
+   "page": 5,
+   "url": "https://longwarindex.app/weapons/auto_pistol_leagues_of_votann/",
+   "profiles": [
+    {
+     "type": "Pistol 2",
+     "range": "12\"",
+     "strength": "3",
+     "ap": "6",
+     "rules": []
+    }
+   ]
+  },
+  {
+   "id": "linked_autogun",
+   "name": "Linked Autogun",
+   "section": "armoury",
+   "subtype": "Auto Weapons",
+   "page": 5,
+   "url": "https://longwarindex.app/weapons/linked_autogun/",
+   "profiles": [
+    {
+     "type": "Rapid Fire 1",
+     "range": "24\"",
+     "strength": "3",
+     "ap": "6",
+     "rules": []
     }
    ]
   },
@@ -867,6 +901,30 @@
    ]
   },
   {
+   "id": "storm_welders",
+   "name": "Storm Welders",
+   "section": "armoury",
+   "subtype": "Exotic Weapons",
+   "page": 7,
+   "url": "https://longwarindex.app/weapons/storm_welders/",
+   "profiles": [
+    {
+     "type": "Assault 2",
+     "range": "12\"",
+     "strength": "6",
+     "ap": "5",
+     "rules": [
+      {
+       "rule": "special_rules/arcing",
+       "name": "Arcing",
+       "param": "3+",
+       "url": "https://longwarindex.app/special_rules/arcing/"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "conversion_beamer",
    "name": "Conversion Beamer",
    "section": "armoury",
@@ -943,6 +1001,62 @@
      "strength": "3",
      "ap": "-",
      "rules": []
+    }
+   ]
+  },
+  {
+   "id": "rock_saw",
+   "name": "Rock Saw",
+   "section": "armoury",
+   "subtype": "General Melee Weapons",
+   "page": 7,
+   "url": "https://longwarindex.app/weapons/rock_saw/",
+   "profiles": [
+    {
+     "type": "Melee",
+     "range": "Melee",
+     "strength": "x2",
+     "ap": "2",
+     "rules": [
+      {
+       "rule": "special_rules/unwieldy",
+       "name": "Unwieldy",
+       "url": "https://longwarindex.app/special_rules/unwieldy/"
+      },
+      {
+       "rule": "special_rules/specialist_weapon",
+       "name": "Specialist Weapon",
+       "url": "https://longwarindex.app/special_rules/specialist_weapon/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hydraulic_drills",
+   "name": "Hydraulic Drills",
+   "section": "armoury",
+   "subtype": "General Melee Weapons",
+   "page": 7,
+   "url": "https://longwarindex.app/weapons/hydraulic_drills/",
+   "profiles": [
+    {
+     "type": "Melee",
+     "range": "Melee",
+     "strength": "x2",
+     "ap": "1",
+     "rules": [
+      {
+       "rule": "special_rules/deflagrate",
+       "name": "Deflagrate",
+       "url": "https://longwarindex.app/special_rules/deflagrate/"
+      },
+      {
+       "rule": "special_rules/unwieldy",
+       "name": "Unwieldy",
+       "url": "https://longwarindex.app/special_rules/unwieldy/"
+      }
+     ]
     }
    ]
   },
@@ -1292,6 +1406,29 @@
    ]
   },
   {
+   "id": "power_pick",
+   "name": "Power Pick",
+   "section": "armoury",
+   "subtype": "Power Weapons",
+   "page": 8,
+   "url": "https://longwarindex.app/weapons/power_pick_leagues_of_votann/",
+   "profiles": [
+    {
+     "type": "Melee",
+     "range": "Melee",
+     "strength": "+2",
+     "ap": "2",
+     "rules": [
+      {
+       "rule": "special_rules/unwieldy",
+       "name": "Unwieldy",
+       "url": "https://longwarindex.app/special_rules/unwieldy/"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "force_stave",
    "name": "Force Stave",
    "section": "armoury",
@@ -1320,11 +1457,34 @@
    ]
   },
   {
+   "id": "flamer",
+   "name": "Flamer",
+   "section": "armoury",
+   "subtype": "Flame Weapons",
+   "page": 8,
+   "url": "https://longwarindex.app/weapons/flamer_leagues_of_votann/",
+   "profiles": [
+    {
+     "type": "Assault 1",
+     "range": "12\"",
+     "strength": "4",
+     "ap": "5",
+     "rules": [
+      {
+       "rule": "special_rules/spray",
+       "name": "Spray",
+       "url": "https://longwarindex.app/special_rules/spray/"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "melta_bomb",
    "name": "Melta Bomb",
    "section": "other",
    "subtype": null,
-   "page": 5,
+   "page": 6,
    "url": "https://longwarindex.app/wargear/melta_bomb_leagues_of_votann/",
    "print_defect": "The book gives this attack only in the wargear text. It prints no weapon profile.",
    "profiles": [
@@ -1422,7 +1582,7 @@
    "name": "Ancestral Wrath",
    "section": "other",
    "subtype": "Skienwrought Psychic Powers",
-   "page": 11,
+   "page": 12,
    "url": "https://longwarindex.app/powers/ancestral_wrath/",
    "profiles": [
     {
@@ -1491,7 +1651,7 @@
    "name": "Bane",
    "section": "other",
    "subtype": "Weapons",
-   "page": 23,
+   "page": 26,
    "url": "https://longwarindex.app/wargear/bane/",
    "profiles": [
     {
@@ -1524,7 +1684,7 @@
    "name": "Hammer of the Waaghbreaker",
    "section": "other",
    "subtype": "Weapons",
-   "page": 24,
+   "page": 27,
    "url": "https://longwarindex.app/wargear/hammer_of_the_waaghbreaker/",
    "profiles": [
     {
@@ -1566,7 +1726,7 @@
    "name": "Sword of Ancestors",
    "section": "other",
    "subtype": "Weapons",
-   "page": 25,
+   "page": 28,
    "url": "https://longwarindex.app/wargear/sword_of_ancestors/",
    "profiles": [
     {
@@ -1589,7 +1749,7 @@
    "name": "Transmatter Inverter",
    "section": "other",
    "subtype": "Weapons",
-   "page": 31,
+   "page": 35,
    "url": "https://longwarindex.app/wargear/transmatter_inverter/",
    "profiles": [
     {
@@ -1651,7 +1811,7 @@
    "name": "Heavy Mole Launcher",
    "section": "other",
    "subtype": "Weapons",
-   "page": 38,
+   "page": 45,
    "url": "https://longwarindex.app/wargear/heavy_mole_launcher/",
    "profiles": [
     {
@@ -1716,6 +1876,35 @@
        "rule": "special_rules/variable",
        "name": "Variable",
        "url": "https://longwarindex.app/special_rules/variable/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prospector_claw",
+   "name": "Prospector Claw",
+   "section": "other",
+   "subtype": "Weapons",
+   "page": 40,
+   "url": "https://longwarindex.app/wargear/prospector_claw/",
+   "profiles": [
+    {
+     "type": "Melee",
+     "range": "Melee",
+     "strength": "+1",
+     "ap": "2",
+     "rules": [
+      {
+       "rule": "special_rules/unwieldy",
+       "name": "Unwieldy",
+       "url": "https://longwarindex.app/special_rules/unwieldy/"
+      },
+      {
+       "rule": "special_rules/crushing",
+       "name": "Crushing",
+       "param": "4+",
+       "url": "https://longwarindex.app/special_rules/crushing/"
       }
      ]
     }

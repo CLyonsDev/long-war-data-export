@@ -1,5 +1,5 @@
 {
- "data_version": "f9ef9e49ad514f6b",
+ "data_version": "6f16a8c17aca7bc0",
  "format": 1,
  "faction": "night_lords",
  "groups": [
@@ -534,8 +534,8 @@
   {
    "id": "missile_launcher",
    "kind": "armoury",
-   "label": "Any Night Lords model equipped with a Missile Launcher may exchange it for a Nostromon Missile Launcher.",
-   "printed": "Any Night Lords model equipped with a Missile Launcher may exchange it for a Nostromon Missile Launcher.",
+   "label": "Any Night Lords model equipped with a Missile Launcher or Cyclone Missile Launcher may exchange it for a Nostromon Missile Launcher.",
+   "printed": "Any Night Lords model equipped with a Missile Launcher or Cyclone Missile Launcher may exchange it for a Nostromon Missile Launcher.",
    "page": 5,
    "url": "https://longwarindex.app/special_rules/armoury_of_the_8th_legion/",
    "offered_by": {
@@ -548,11 +548,24 @@
       "keyword": "Night Lords"
      },
      {
-      "holds": [
+      "any_of": [
        {
-        "kind": "weapon",
-        "id": "missile_launcher",
-        "faction": "chaos_space_marines"
+        "holds": [
+         {
+          "kind": "weapon",
+          "id": "missile_launcher",
+          "faction": "chaos_space_marines"
+         }
+        ]
+       },
+       {
+        "holds": [
+         {
+          "kind": "weapon",
+          "id": "cyclone_missile_launcher",
+          "faction": "chaos_space_marines"
+         }
+        ]
        }
       ]
      }
@@ -569,10 +582,15 @@
      "pricing": "flat",
      "exchanges": [
       {
-       "remove": [
+       "remove_one_of": [
         {
          "kind": "weapon",
          "id": "missile_launcher",
+         "faction": "chaos_space_marines"
+        },
+        {
+         "kind": "weapon",
+         "id": "cyclone_missile_launcher",
          "faction": "chaos_space_marines"
         }
        ],
@@ -586,7 +604,7 @@
      ]
     }
    ],
-   "printed_markup": "Any <rb>Night Lords</rb> model equipped with a Missile Launcher may exchange it for a Nostromon Missile Launcher."
+   "printed_markup": "Any <rb>Night Lords</rb> model equipped with a Missile Launcher or Cyclone Missile Launcher may exchange it for a Nostromon Missile Launcher."
   },
   {
    "id": "claw_company_trophies_of_judgement",

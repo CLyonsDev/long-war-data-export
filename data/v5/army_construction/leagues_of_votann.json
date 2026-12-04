@@ -1,5 +1,5 @@
 {
- "data_version": "f6e74ecf29db68de",
+ "data_version": "33a1484903600935",
  "format": 1,
  "faction": "leagues_of_votann",
  "codex": {
@@ -23,11 +23,16 @@
     "rule": "codex/leagues_of_votann/special_rules/eye_of_the_ancestors",
     "name": "Eye of the Ancestors",
     "url": "https://longwarindex.app/special_rules/eye_of_the_ancestors/"
+   },
+   {
+    "rule": "codex/leagues_of_votann/special_rules/prospectors",
+    "name": "Prospectors",
+    "url": "https://longwarindex.app/special_rules/prospectors/"
    }
   ],
   "allies": {
    "printed": "The following factions listed in keywords may be taken as allies in an allied detachment if your battle plan allows the use of allied detachments:",
-   "page": 17,
+   "page": 19,
    "url": "https://longwarindex.app/allies/votann_allies/",
    "factions": [
     {
@@ -52,13 +57,14 @@
     "codex/leagues_of_votann/rites_of_war/oathband",
     "codex/leagues_of_votann/rites_of_war/cthonian_guild_crew",
     "codex/leagues_of_votann/rites_of_war/brokhyr_construction_band",
-    "codex/leagues_of_votann/rites_of_war/pioneer_expedition"
+    "codex/leagues_of_votann/rites_of_war/pioneer_expedition",
+    "codex/leagues_of_votann/rites_of_war/prospector_guild_crew"
    ],
    "from_parent": [],
    "banned_from_parent": []
   },
   "unit_list": {
-   "page": 18,
+   "page": 20,
    "url": "https://longwarindex.app/unit_list/leagues_of_votann_unit_list/",
    "entries": [
     {
@@ -87,6 +93,11 @@
      "role": "HQ"
     },
     {
+     "datasheet": "codex/leagues_of_votann/roster/ironhead_prospector_claim_jumper",
+     "printed": "Ironhead Prospector Claim Jumper",
+     "role": "HQ"
+    },
+    {
      "datasheet": "codex/leagues_of_votann/roster/kahl",
      "printed": "Kâhl",
      "role": "HQ"
@@ -99,6 +110,11 @@
     {
      "datasheet": "codex/leagues_of_votann/roster/hearthkyn_warriors",
      "printed": "Hearthkyn Warriors",
+     "role": "Troops"
+    },
+    {
+     "datasheet": "codex/leagues_of_votann/roster/ironhead_prospectors",
+     "printed": "Ironhead Prospectors",
      "role": "Troops"
     },
     {
@@ -127,9 +143,19 @@
      "role": "Elites"
     },
     {
+     "datasheet": "codex/leagues_of_votann/roster/ironhead_squat_prospector_exo_kyn",
+     "printed": "Ironhead Squat Prospector Exo-kyn",
+     "role": "Elites"
+    },
+    {
      "datasheet": "codex/leagues_of_votann/roster/memnyr_strategist",
      "printed": "Memnyr Strategist",
      "role": "Elites"
+    },
+    {
+     "datasheet": "codex/leagues_of_votann/roster/ironhead_prospector_skalvian_explorator",
+     "printed": "Ironhead Prospector Skalvian Explorator",
+     "role": "Dedicated Transport"
     },
     {
      "datasheet": "codex/leagues_of_votann/roster/kapricus_carrier",
@@ -144,6 +170,11 @@
     {
      "datasheet": "codex/leagues_of_votann/roster/hernkyn_pioneers",
      "printed": "Hernkyn Pioneers",
+     "role": "Fast Attack"
+    },
+    {
+     "datasheet": "codex/leagues_of_votann/roster/ironhead_prospector_svenotar_scout_bike",
+     "printed": "Ironhead Prospector Svenotar Scout Bike",
      "role": "Fast Attack"
     },
     {
@@ -165,6 +196,11 @@
      "datasheet": "codex/leagues_of_votann/roster/hekaton_land_fortress",
      "printed": "Hekaton Land Fortress",
      "role": "Heavy Support"
+    },
+    {
+     "datasheet": "codex/leagues_of_votann/roster/ironhead_squat_prospector_exo_driller",
+     "printed": "Ironhead Squat Prospector Exo-Driller",
+     "role": "Heavy Support"
     }
    ]
   },
@@ -181,7 +217,7 @@
   {
    "id": "codex/leagues_of_votann/allegiances/greater_thurian_league",
    "name": "Allegiance: Greater Thurian League",
-   "page": 17,
+   "page": 19,
    "url": "https://longwarindex.app/allegiances/greater_thurian_league/",
    "offered_by": {
     "codex": "leagues_of_votann"
@@ -210,7 +246,7 @@
   {
    "id": "codex/leagues_of_votann/allegiances/kronus_hegemony",
    "name": "Allegiance: Kronus Hegemony",
-   "page": 17,
+   "page": 19,
    "url": "https://longwarindex.app/allegiances/kronus_hegemony/",
    "offered_by": {
     "codex": "leagues_of_votann"
@@ -239,7 +275,7 @@
   {
    "id": "codex/leagues_of_votann/allegiances/trans_hyperian_alliance",
    "name": "Allegiance: Trans-Hyperian Alliance",
-   "page": 17,
+   "page": 19,
    "url": "https://longwarindex.app/allegiances/trans_hyperian_alliance/",
    "offered_by": {
     "codex": "leagues_of_votann"
@@ -268,7 +304,7 @@
   {
    "id": "codex/leagues_of_votann/allegiances/urani_surtr_regulates",
    "name": "Allegiance: Urani-Surtr Regulates",
-   "page": 17,
+   "page": 19,
    "url": "https://longwarindex.app/allegiances/urani_surtr_regulates/",
    "offered_by": {
     "codex": "leagues_of_votann"
@@ -297,7 +333,7 @@
   {
    "id": "codex/leagues_of_votann/allegiances/ymyr_conglomerate",
    "name": "Allegiance: YMYR Conglomerate",
-   "page": 17,
+   "page": 19,
    "url": "https://longwarindex.app/allegiances/ymyr_conglomerate/",
    "offered_by": {
     "codex": "leagues_of_votann"
@@ -346,7 +382,7 @@
   {
    "id": "codex/leagues_of_votann/rites_of_war/oathband",
    "name": "Oathband",
-   "page": 13,
+   "page": 14,
    "url": "https://longwarindex.app/rites_of_war/oathband/",
    "offered_by": {
     "codex": "leagues_of_votann"
@@ -465,7 +501,7 @@
   {
    "id": "codex/leagues_of_votann/rites_of_war/cthonian_guild_crew",
    "name": "Cthonian Guild Crew",
-   "page": 14,
+   "page": 15,
    "url": "https://longwarindex.app/rites_of_war/cthonian_guild_crew/",
    "offered_by": {
     "codex": "leagues_of_votann"
@@ -573,7 +609,7 @@
   {
    "id": "codex/leagues_of_votann/rites_of_war/brokhyr_construction_band",
    "name": "Brokhyr Construction Band",
-   "page": 15,
+   "page": 16,
    "url": "https://longwarindex.app/rites_of_war/brokhyr_construction_band/",
    "offered_by": {
     "codex": "leagues_of_votann"
@@ -708,7 +744,7 @@
   {
    "id": "codex/leagues_of_votann/rites_of_war/pioneer_expedition",
    "name": "Pioneer Expedition",
-   "page": 16,
+   "page": 17,
    "url": "https://longwarindex.app/rites_of_war/pioneer_expedition/",
    "offered_by": {
     "codex": "leagues_of_votann"
@@ -795,6 +831,125 @@
    "game_time_markup": [
     "Units in your army except for <bb>Vehicles</bb>, <bb>Bike</bb> or <bb>Cavalry</bb> type units must begin the game in reserve and arrive via the Outflank special rule or begin the game embarked on a <rb>Transport</rb> unless they have the Infiltrate or Scout special rules."
    ],
+   "unencoded": []
+  },
+  {
+   "id": "codex/leagues_of_votann/rites_of_war/prospector_guild_crew",
+   "name": "Prospector Guild Crew",
+   "page": 18,
+   "url": "https://longwarindex.app/rites_of_war/prospector_guild_crew/",
+   "offered_by": {
+    "codex": "leagues_of_votann"
+   },
+   "text": "Restrictions\n\n- Your army must include at least 2 ironhead Prospector units.\n- Your army must include at least 1 unit of Ironhead Prospector Claim Jumper.\n- You may only field 1 unit with the League keyword for every 2 other units in your army without the League keyword.\n\nBenefits\n\n- Ironhead Prospectors lose the Support Squad special rule.\n- Ironhead prospector Claim Jumpers lose the Support Squad special rule.\n- You may field Ironhead Prospector Exo-Driller Suits as Elites choices instead of Heavy Support.",
+   "text_markup": "Restrictions\n\n- Your army must include at least 2 <bb>ironhead Prospector</bb> units.\n- Your army must include at least 1 unit of <bb>Ironhead Prospector Claim Jumper</bb>.\n- You may only field 1 unit with the <rb>League</rb> keyword for every 2 other units in your army without the <rb>League</rb> keyword.\n\nBenefits\n\n- <bb>Ironhead Prospectors</bb> lose the Support Squad special rule.\n- <bb>Ironhead prospector Claim Jumpers</bb> lose the Support Squad special rule.\n- You may field <bb>Ironhead Prospector Exo-Driller Suits</bb> as Elites choices instead of Heavy Support.",
+   "restrictions": [
+    {
+     "id": "prospector_guild_crew_ironhead_prospectors",
+     "printed": "Your army must include at least 2 ironhead Prospector units.",
+     "printed_markup": "Your army must include at least 2 <bb>ironhead Prospector</bb> units.",
+     "scope": "detachment",
+     "units": {
+      "conditions": [
+       {
+        "datasheet": "codex/leagues_of_votann/roster/ironhead_prospectors"
+       }
+      ],
+      "min": 2
+     }
+    },
+    {
+     "id": "prospector_guild_crew_claim_jumper",
+     "printed": "Your army must include at least 1 unit of Ironhead Prospector Claim Jumper.",
+     "printed_markup": "Your army must include at least 1 unit of <bb>Ironhead Prospector Claim Jumper</bb>.",
+     "scope": "detachment",
+     "units": {
+      "conditions": [
+       {
+        "datasheet": "codex/leagues_of_votann/roster/ironhead_prospector_claim_jumper"
+       }
+      ],
+      "min": 1
+     }
+    },
+    {
+     "id": "prospector_guild_crew_league_ratio",
+     "printed": "You may only field 1 unit with the League keyword for every 2 other units in your army without the League keyword.",
+     "printed_markup": "You may only field 1 unit with the <rb>League</rb> keyword for every 2 other units in your army without the <rb>League</rb> keyword.",
+     "scope": "detachment",
+     "ratio": {
+      "limited": [
+       {
+        "keyword": "[League]"
+       }
+      ],
+      "per": 2,
+      "of": [
+       {
+        "not": {
+         "keyword": "[League]"
+        }
+       }
+      ],
+      "round": "down"
+     }
+    }
+   ],
+   "benefits": [
+    {
+     "id": "prospector_guild_crew_prospectors_lose_support_squad",
+     "printed": "Ironhead Prospectors lose the Support Squad special rule.",
+     "printed_markup": "<bb>Ironhead Prospectors</bb> lose the Support Squad special rule.",
+     "suppress_rules": {
+      "conditions": [
+       {
+        "datasheet": "codex/leagues_of_votann/roster/ironhead_prospectors"
+       }
+      ],
+      "rules": [
+       {
+        "rule": "universal_special_rules/support_squad",
+        "name": "Support Squad",
+        "url": "https://longwarindex.app/universal_special_rules/support_squad/"
+       }
+      ]
+     }
+    },
+    {
+     "id": "prospector_guild_crew_claim_jumpers_lose_support_squad",
+     "printed": "Ironhead prospector Claim Jumpers lose the Support Squad special rule.",
+     "printed_markup": "<bb>Ironhead prospector Claim Jumpers</bb> lose the Support Squad special rule.",
+     "suppress_rules": {
+      "conditions": [
+       {
+        "datasheet": "codex/leagues_of_votann/roster/ironhead_prospector_claim_jumper"
+       }
+      ],
+      "rules": [
+       {
+        "rule": "universal_special_rules/support_squad",
+        "name": "Support Squad",
+        "url": "https://longwarindex.app/universal_special_rules/support_squad/"
+       }
+      ]
+     }
+    },
+    {
+     "id": "prospector_guild_crew_exo_driller_elites",
+     "printed": "You may field Ironhead Prospector Exo-Driller Suits as Elites choices instead of Heavy Support.",
+     "printed_markup": "You may field <bb>Ironhead Prospector Exo-Driller Suits</bb> as Elites choices instead of Heavy Support.",
+     "role": {
+      "conditions": [
+       {
+        "datasheet": "codex/leagues_of_votann/roster/ironhead_squat_prospector_exo_driller"
+       }
+      ],
+      "role": "Elites",
+      "instead": true
+     }
+    }
+   ],
+   "game_time": [],
    "unencoded": []
   }
  ]

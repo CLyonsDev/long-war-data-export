@@ -79,7 +79,7 @@
     "weapons": {
      "type": "array",
      "minItems": 1,
-     "description": "The weapons that a model with this item can use. Each weapon is in weapons/<faction>.json.",
+     "description": "The weapons that a model with this item can use. Each weapon is in weapons/<faction>.json. Each entry gives one weapon: an item that gives two copies of a weapon has two entries.",
      "items": {
       "type": "object",
       "required": [

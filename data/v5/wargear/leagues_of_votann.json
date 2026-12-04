@@ -1,5 +1,5 @@
 {
- "data_version": "8d60cfc045e02d90",
+ "data_version": "2f9be67ee7edc120",
  "format": 1,
  "faction": "leagues_of_votann",
  "wargear": [
@@ -7,7 +7,7 @@
    "id": "weavefield_crest",
    "name": "Weavefield Crest",
    "section": "Wargear",
-   "page": 5,
+   "page": 6,
    "url": "https://longwarindex.app/wargear/weavefield_crest/",
    "text": "A model with an Weavefield Crest has a 5+ Invulnerable save.",
    "effects": {
@@ -18,7 +18,7 @@
    "id": "rampart_crest",
    "name": "Rampart Crest",
    "section": "Wargear",
-   "page": 5,
+   "page": 6,
    "url": "https://longwarindex.app/wargear/rampart_crest/",
    "text": "A model with a Rampart Crest and any attached unit has a 5+ Invulnerable save against Shooting attacks.",
    "effects": {
@@ -34,7 +34,7 @@
    "id": "ancestral_ward_crest",
    "name": "Ancestral Ward Crest",
    "section": "Wargear",
-   "page": 5,
+   "page": 6,
    "url": "https://longwarindex.app/wargear/ancestral_ward_crest/",
    "text": "A model with an Ancestral Ward Crest has a 4+ Invulnerable save.",
    "effects": {
@@ -45,11 +45,11 @@
    "id": "teleport_crest",
    "name": "Teleport Crest",
    "section": "Wargear",
-   "page": 5,
+   "page": 6,
    "url": "https://longwarindex.app/wargear/teleport_crest/",
-   "text": "A model with a Teleport Crest gains the Deep Strike special rule.",
+   "text": "A unit which includes a model with a Teleport Crest gains the Deep Strike special rule.",
    "effects": {
-    "rules": [
+    "unit_rules": [
      {
       "rule": "universal_special_rules/deep_strike",
       "name": "Deep Strike",
@@ -62,7 +62,7 @@
    "id": "medipack",
    "name": "Medipack",
    "section": "Wargear",
-   "page": 5,
+   "page": 6,
    "url": "https://longwarindex.app/wargear/medipack/",
    "text": "A model with this Wargear and their unit gain Feel No Pain (5+) Special rule.",
    "effects": {
@@ -80,7 +80,7 @@
    "id": "huntr_module",
    "name": "HunTR Module",
    "section": "Wargear",
-   "page": 5,
+   "page": 6,
    "url": "https://longwarindex.app/wargear/huntr_module/",
    "text": "A model equipped with this wargear gains the Linked special rule on all Ranged weapons they are equipped with when targeting an enemy unit with a Grudge Token."
   },
@@ -88,7 +88,7 @@
    "id": "bionics",
    "name": "Bionics",
    "section": "Wargear",
-   "page": 5,
+   "page": 6,
    "url": "https://longwarindex.app/wargear/bionics_leagues_of_votann/",
    "text": "A model with this wargear gains the Feel no Pain (6+) special rule.",
    "effects": {
@@ -112,7 +112,7 @@
     }
    ],
    "section": "Wargear",
-   "page": 5,
+   "page": 6,
    "url": "https://longwarindex.app/wargear/melta_bomb_leagues_of_votann/",
    "text": "In combat, a model with this wargear may forgo its attacks and instead make a single Strength 8, AP1 attack with the Melta Special rule at Initiative step 1.",
    "print_defect": "The book gives this attack only in the wargear text. It prints no weapon profile."
@@ -121,7 +121,7 @@
    "id": "auspex_scanner",
    "name": "Auspex Scanner",
    "section": "Wargear",
-   "page": 5,
+   "page": 6,
    "url": "https://longwarindex.app/wargear/auspex_scanner_leagues_of_votann/",
    "text": "Enemy units may not Infiltrate within 18\" of a model equipped with this wargear."
   },
@@ -129,7 +129,7 @@
    "id": "digital_weapons",
    "name": "Digital Weapons",
    "section": "Wargear",
-   "page": 5,
+   "page": 6,
    "url": "https://longwarindex.app/wargear/digital_weapons_leagues_of_votann/",
    "text": "A model with this wargear gains +1 to the Attacks (A) characteristic.",
    "effects": {
@@ -145,7 +145,7 @@
    "id": "multiweave_comms_array",
    "name": "Multiweave Comms Array",
    "section": "Wargear",
-   "page": 5,
+   "page": 6,
    "url": "https://longwarindex.app/wargear/multiweave_comms_array/",
    "text": "A model with this Wargear and their unit automatically Rally at the start of the Movement Phase."
   },
@@ -153,7 +153,7 @@
    "id": "pan_spectral_scanner",
    "name": "Pan Spectral Scanner",
    "section": "Wargear",
-   "page": 5,
+   "page": 6,
    "url": "https://longwarindex.app/wargear/pan_spectral_scanner/",
    "text": "Enemy units may not arrive from reserves within 12\" of a model equipped with this wargear."
   },
@@ -161,7 +161,7 @@
    "id": "omni_vizors",
    "name": "Omni-Vizors",
    "section": "Wargear",
-   "page": 5,
+   "page": 6,
    "url": "https://longwarindex.app/wargear/omni_vizors/",
    "text": "A model with this wargear gains the Night Vision special rule.",
    "effects": {
@@ -381,7 +381,7 @@
    "name": "Mass Driver System",
    "section": "Datasheet",
    "datasheet": "Einhyr Champion",
-   "page": 20,
+   "page": 22,
    "url": "https://longwarindex.app/wargear/mass_driver_system/",
    "text": "A model with this wargear has the Fleet and Hammer of Wrath (3) special rules.",
    "effects": {
@@ -405,7 +405,7 @@
    "name": "Multi-Spectral Vizor",
    "section": "Datasheet",
    "datasheet": "Brokhyr Iron-Master",
-   "page": 21,
+   "page": 23,
    "url": "https://longwarindex.app/wargear/multi_spectral_vizor/",
    "text": "Instead of Setting to 8.1.1 - Overwatch, this unit may set to Scanning Sweep. When this unit sets to do a Scanning Sweep, you may select a single friendly Leagues of Votann unit within 6\". That unit gains +1 to its Ballistic Skill (BS) Characteristic until the end of the phase. A unit may set to this Reaction even if it has the Slow & Purposeful special rule.",
    "text_markup": "Instead of Setting to 8.1.1 - Overwatch, this unit may set to Scanning Sweep. When this unit sets to do a Scanning Sweep, you may select a single friendly <rb>Leagues of Votann</rb> unit within 6\". That unit gains +1 to its Ballistic Skill (BS) Characteristic until the end of the phase. A unit may set to this Reaction even if it has the Slow & Purposeful special rule."
@@ -415,7 +415,7 @@
    "name": "Enhanced Bionics",
    "section": "Datasheet",
    "datasheet": "Berehk Stornbrow",
-   "page": 24,
+   "page": 27,
    "url": "https://longwarindex.app/wargear/enhanced_bionics_leagues_of_votann/",
    "text": "A model equipped with this wargear gains the Feel no Pain (5+) special rule.",
    "effects": {
@@ -434,7 +434,7 @@
    "name": "Preymark Crest",
    "section": "Datasheet",
    "datasheet": "Ironkin Steeljacks",
-   "page": 27,
+   "page": 30,
    "url": "https://longwarindex.app/wargear/preymark_crest/",
    "text": "A unit with this wargear must select a single enemy unit during Deployment, this unit gains the Preferred Enemy special rule when targeting the selected unit."
   },
@@ -443,7 +443,7 @@
    "name": "H.E Mine",
    "section": "Datasheet",
    "datasheet": "Hernkyn Yaegirs",
-   "page": 29,
+   "page": 33,
    "url": "https://longwarindex.app/wargear/he_mine/",
    "text": "Instead of setting to Overwatch, a unit that includes a model with this wargear may Set to Plant Mines. When a unit Sets to Plant Mines, place a Mine marker within 3\" of this unit at the end of the Shooting phase. Any enemy unit that ends its Movement Phase within 6\" of a Mine Marker takes D6+1, Strength 4, AP5 Automatic hits. Wounds and saves are made as normal."
   },
@@ -452,9 +452,78 @@
    "name": "Kognitâar Mantle",
    "section": "Datasheet",
    "datasheet": "Memnyr Strategist",
-   "page": 32,
+   "page": 36,
    "url": "https://longwarindex.app/wargear/kognitaar_mantle/",
    "text": "This unit and any attached unit may immediately Set to Overwatch at the end of the Shooting Phase."
+  },
+  {
+   "id": "techmite_familiar",
+   "name": "Techmite Familiar",
+   "section": "Datasheet",
+   "datasheet": "Ironhead Prospector Claim Jumper",
+   "page": 25,
+   "url": "https://longwarindex.app/wargear/techmite_familiar/",
+   "text": "At the end of the Movement Phase, this unit can select another objective on the Battlefield within 24\" and places its Techmite Familiar token on it. This unit counts as controlling that Objective. This can allow this unit to control 2 Objectives instead of 1 as normally allowed."
+  },
+  {
+   "id": "gem_extractor",
+   "name": "Gem Extractor",
+   "section": "Datasheet",
+   "datasheet": "Ironhead Prospector Claim Jumper",
+   "page": 25,
+   "url": "https://longwarindex.app/wargear/gem_extractor/",
+   "text": "A unit with this special rule that controls an objective at the end of a turn or game when scoring is tallied, counts as scoring +D3 VP."
+  },
+  {
+   "id": "svenotar_trike",
+   "name": "Svenotar Trike",
+   "weapons": [
+    {
+     "kind": "weapon",
+     "id": "linked_autogun"
+    },
+    {
+     "kind": "weapon",
+     "id": "linked_autogun"
+    }
+   ],
+   "section": "Datasheet",
+   "datasheet": "Ironhead Prospector Svenotar Scout Bike",
+   "page": 43,
+   "url": "https://longwarindex.app/wargear/svenotar_trike/",
+   "text": "A model equipped with this wargear becomes Bike type and gains all the associated benefits of being the Bike type. The unit increases its Toughness (T) characteristic by +1 and is equipped with 2 Linked Autoguns.",
+   "text_markup": "A model equipped with this wargear becomes <bb>Bike</bb> type and gains all the associated benefits of being the <bb>Bike</bb> type. The unit increases its Toughness (T) characteristic by +1 and is equipped with 2 Linked Autoguns.",
+   "effects": {
+    "unit_type": "Bike",
+    "stat_mods": [
+     {
+      "characteristic": "T",
+      "delta": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "techmite_oculi",
+   "name": "Techmite Oculi",
+   "section": "Datasheet",
+   "datasheet": "Ironhead Prospector Svenotar Scout Bike",
+   "page": 43,
+   "url": "https://longwarindex.app/wargear/techmite_oculi/",
+   "text": "This unit is accompanied by a drone which is represented as a token. At the start of the Shooting Phase, you can select an enemy unit within 18\" to be scanned by the Techmite Oculi, placing the Techmite Token on the target unit. You can do this for each model in this unit equipped with the Techmite Oculi. Friendly Squats units that target an enemy unit with the Techmite Oculi token gain the benefit of the Preferred Enemy special rule.",
+   "text_markup": "This unit is accompanied by a drone which is represented as a token. At the start of the Shooting Phase, you can select an enemy unit within 18\" to be scanned by the Techmite Oculi, placing the Techmite Token on the target unit. You can do this for each model in this unit equipped with the Techmite Oculi. Friendly <rb>Squats</rb> units that target an enemy unit with the Techmite Oculi token gain the benefit of the Preferred Enemy special rule."
+  },
+  {
+   "id": "exo_driller_suit",
+   "name": "Exo-Driller Suit",
+   "section": "Datasheet",
+   "datasheet": "Ironhead Squat Prospector Exo-Driller",
+   "page": 47,
+   "url": "https://longwarindex.app/wargear/exo_driller_suit/",
+   "text": "A model equipped with this wargear has a 2+ Armour Save. In addition, the unit makes D3 Hammer of Wrath Attacks instead of 1.",
+   "effects": {
+    "armour_save": "2+"
+   }
   }
  ]
 }
