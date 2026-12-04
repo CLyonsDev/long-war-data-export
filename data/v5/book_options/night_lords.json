@@ -1,5 +1,5 @@
 {
- "data_version": "6f16a8c17aca7bc0",
+ "data_version": "5ace20f3a24f11c4",
  "format": 1,
  "faction": "night_lords",
  "groups": [
@@ -500,9 +500,7 @@
      }
     ]
    },
-   "pick": {
-    "max": 1
-   },
+   "pick": {},
    "choices": [
     {
      "id": "escaton_power_claw",
@@ -525,7 +523,10 @@
         }
        ]
       }
-     ]
+     ],
+     "max": {
+      "per": "held"
+     }
     }
    ],
    "print_defect": "After this sentence, the book prints the two bullets of the lord_and_champion_weapons group a second time. The bullets are Power Sword for a Chainblade and Power Lance for a Flay-Whip. This group holds only the Escaton Power Claw exchange. The repeated bullets are a print defect. They are not a second choice of this group.",
@@ -571,9 +572,7 @@
      }
     ]
    },
-   "pick": {
-    "max": 1
-   },
+   "pick": {},
    "choices": [
     {
      "id": "nostromon_missile_launcher",
@@ -601,7 +600,10 @@
         }
        ]
       }
-     ]
+     ],
+     "max": {
+      "per": "held"
+     }
     }
    ],
    "printed_markup": "Any <rb>Night Lords</rb> model equipped with a Missile Launcher or Cyclone Missile Launcher may exchange it for a Nostromon Missile Launcher."

@@ -351,7 +351,7 @@
          ]
         }
        },
-       "description": "The model may take the choice 1 time for each copy of the remove item of the choice that it holds before the first application of the choice."
+       "description": "The model may take the choice 1 time for each copy of the remove item of the choice that it holds before the first application of the choice. If the remove list has more than one item, count the complete sets: the lowest number of copies of one of these items. With remove_one_of, count the sum of the copies of all the listed items; each application gives up one copy of one listed item. The group takers scope is model or each_model."
       }
      ],
      "description": "How many times one taker may take this choice. An integer, or {per: held}."

@@ -1,5 +1,5 @@
 {
- "data_version": "11fa86be0cc152d4",
+ "data_version": "2c2391c4bcdf7efd",
  "format": 1,
  "faction": "craftworld_eldar",
  "units": [
@@ -4040,7 +4040,7 @@
       },
       {
        "id": "executioner",
-       "name": "Executioner",
+       "name": "Executioner and Shuriken Pistol",
        "points": 10,
        "pricing": "flat",
        "exchanges": [
@@ -4059,37 +4059,46 @@
           {
            "kind": "weapon",
            "id": "executioner_power_weapon"
+          },
+          {
+           "kind": "weapon",
+           "id": "shuriken_pistol"
           }
          ]
         }
        ]
-      }
-     ]
-    },
-    {
-     "id": "triskele",
-     "label": "The Exarch may take a Triskele",
-     "printed": "The Exarch may take a [[Triskele]]",
-     "takers": {
-      "scope": "models",
-      "profiles": [
-       "exarch"
-      ],
-      "max": 1
-     },
-     "pick": {
-      "max": 1
-     },
-     "choices": [
+      },
       {
        "id": "triskele",
-       "name": "Triskele",
+       "name": "Shuriken Pistol, Triskele and Close Combat Weapon",
        "points": 5,
        "pricing": "flat",
-       "items": [
+       "exchanges": [
         {
-         "kind": "weapon",
-         "id": "triskele"
+         "remove": [
+          {
+           "kind": "weapon",
+           "id": "power_sword"
+          },
+          {
+           "kind": "weapon",
+           "id": "shuriken_pistol"
+          }
+         ],
+         "add": [
+          {
+           "kind": "weapon",
+           "id": "shuriken_pistol"
+          },
+          {
+           "kind": "weapon",
+           "id": "triskele"
+          },
+          {
+           "kind": "weapon",
+           "id": "close_combat_weapon"
+          }
+         ]
         }
        ]
       }
@@ -7484,8 +7493,8 @@
     },
     {
      "id": "exarch_melee",
-     "label": "The Exarch may exchange their Chainsword for one of the following:",
-     "printed": "The Exarch may exchange their [[Chainsword]] for one of the following:",
+     "label": "The Exarch may exchange their Chainsword & Shuriken Pistol for one of the following:",
+     "printed": "The Exarch may exchange their [[Chainsword]] & [[Shuriken Pistol]] for one of the following:",
      "takers": {
       "scope": "models",
       "profiles": [
@@ -7499,7 +7508,7 @@
      "choices": [
       {
        "id": "scorpions_claw",
-       "name": "Scorpions Claw",
+       "name": "Chainsword and Scorpions Claw",
        "points": 20,
        "pricing": "flat",
        "exchanges": [
@@ -7508,9 +7517,17 @@
           {
            "kind": "weapon",
            "id": "chainsword"
+          },
+          {
+           "kind": "weapon",
+           "id": "shuriken_pistol"
           }
          ],
          "add": [
+          {
+           "kind": "weapon",
+           "id": "chainsword"
+          },
           {
            "kind": "weapon",
            "id": "scorpions_claw"
@@ -7518,32 +7535,19 @@
          ]
         }
        ]
-      }
-     ]
-    },
-    {
-     "id": "exarch_pistol",
-     "label": "The Exarch may exchange their Shuriken Pistol for a Biting Blade",
-     "printed": "The Exarch may exchange their [[Shuriken Pistol]] for a [[Biting Blade]]",
-     "takers": {
-      "scope": "models",
-      "profiles": [
-       "exarch"
-      ],
-      "max": 1
-     },
-     "pick": {
-      "max": 1
-     },
-     "choices": [
+      },
       {
        "id": "biting_blade",
-       "name": "Biting Blade",
+       "name": "Biting Blade and Shuriken Pistol",
        "points": 5,
        "pricing": "flat",
        "exchanges": [
         {
          "remove": [
+          {
+           "kind": "weapon",
+           "id": "chainsword"
+          },
           {
            "kind": "weapon",
            "id": "shuriken_pistol"
@@ -7553,6 +7557,37 @@
           {
            "kind": "weapon",
            "id": "biting_blade"
+          },
+          {
+           "kind": "weapon",
+           "id": "shuriken_pistol"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "chainswords",
+       "name": "2 Chainswords",
+       "points": 0,
+       "pricing": "flat",
+       "exchanges": [
+        {
+         "remove": [
+          {
+           "kind": "weapon",
+           "id": "chainsword"
+          },
+          {
+           "kind": "weapon",
+           "id": "shuriken_pistol"
+          }
+         ],
+         "add": [
+          {
+           "kind": "weapon",
+           "id": "chainsword",
+           "count": 2
           }
          ]
         }
@@ -8027,6 +8062,28 @@
           {
            "kind": "weapon",
            "id": "power_sword"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "scatter_laser",
+       "name": "Scatter Laser",
+       "points": 10,
+       "pricing": "flat",
+       "exchanges": [
+        {
+         "remove": [
+          {
+           "kind": "weapon",
+           "id": "las_blaster"
+          }
+         ],
+         "add": [
+          {
+           "kind": "weapon",
+           "id": "scatter_laser"
           }
          ]
         }

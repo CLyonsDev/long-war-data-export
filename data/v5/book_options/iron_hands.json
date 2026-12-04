@@ -1,5 +1,5 @@
 {
- "data_version": "2ea04230e3396874",
+ "data_version": "39e81c362ceede7e",
  "format": 1,
  "faction": "iron_hands",
  "groups": [
@@ -739,9 +739,7 @@
      }
     ]
    },
-   "pick": {
-    "max": 1
-   },
+   "pick": {},
    "choices": [
     {
      "id": "gorgon_terminator_armour",
@@ -764,7 +762,10 @@
         }
        ]
       }
-     ]
+     ],
+     "max": {
+      "per": "held"
+     }
     }
    ],
    "printed_markup": "Any <rb>Iron Hands</rb> model equipped with Indomitus Terminator Armour may exchange it for Gorgon Terminator Armour."
@@ -843,9 +844,7 @@
      }
     ]
    },
-   "pick": {
-    "max": 1
-   },
+   "pick": {},
    "choices": [
     {
      "id": "graviton_shredder",
@@ -868,7 +867,10 @@
         }
        ]
       }
-     ]
+     ],
+     "max": {
+      "per": "held"
+     }
     }
    ]
   },
@@ -902,9 +904,7 @@
      }
     ]
    },
-   "pick": {
-    "max": 1
-   },
+   "pick": {},
    "choices": [
     {
      "id": "haywire_boltgun",
@@ -927,7 +927,10 @@
         }
        ]
       }
-     ]
+     ],
+     "max": {
+      "per": "held"
+     }
     }
    ]
   },
@@ -958,9 +961,7 @@
      }
     ]
    },
-   "pick": {
-    "max": 1
-   },
+   "pick": {},
    "choices": [
     {
      "id": "haywire_stormbolter",
@@ -983,7 +984,10 @@
         }
        ]
       }
-     ]
+     ],
+     "max": {
+      "per": "held"
+     }
     }
    ],
    "printed_markup": "Any <rb>Iron Hands</rb> model equipped with a Storm Bolter may exchange it for a Haywire Stormbolter."
@@ -1212,7 +1216,7 @@
     "allegiance": "codex/iron_hands/allegiances/allegiance_iron_hands"
    },
    "takers": {
-    "scope": "unit",
+    "scope": "each_model",
     "conditions": [
      {
       "keyword": "Iron Hands"
@@ -1232,9 +1236,7 @@
      }
     ]
    },
-   "pick": {
-    "max": 1
-   },
+   "pick": {},
    "choices": [
     {
      "id": "plasma_cannon",
@@ -1261,7 +1263,10 @@
         }
        ]
       }
-     ]
+     ],
+     "max": {
+      "per": "held"
+     }
     },
     {
      "id": "grav_cannon",
@@ -1288,7 +1293,10 @@
         }
        ]
       }
-     ]
+     ],
+     "max": {
+      "per": "held"
+     }
     },
     {
      "id": "conversion_beamer",
@@ -1315,7 +1323,10 @@
         }
        ]
       }
-     ]
+     ],
+     "max": {
+      "per": "held"
+     }
     },
     {
      "id": "melta_cannon",
@@ -1341,7 +1352,10 @@
         }
        ]
       }
-     ]
+     ],
+     "max": {
+      "per": "held"
+     }
     },
     {
      "id": "volkite_saker",
@@ -1367,7 +1381,10 @@
         }
        ]
       }
-     ]
+     ],
+     "max": {
+      "per": "held"
+     }
     },
     {
      "id": "neutron_blaster",
@@ -1393,7 +1410,10 @@
         }
        ]
       }
-     ]
+     ],
+     "max": {
+      "per": "held"
+     }
     }
    ],
    "printed_markup": "Any <rb>Iron Hands</rb> Predator MBT can exchange its Autocannon (P) for one of the following:"

@@ -1,5 +1,5 @@
 {
- "data_version": "0cec29d7b0245f6a",
+ "data_version": "e3250e4e429dc7d1",
  "format": 1,
  "faction": "world_eaters",
  "groups": [
@@ -418,9 +418,7 @@
      }
     ]
    },
-   "pick": {
-    "max": 1
-   },
+   "pick": {},
    "choices": [
     {
      "id": "chain_axe",
@@ -443,7 +441,10 @@
         }
        ]
       }
-     ]
+     ],
+     "max": {
+      "per": "held"
+     }
     }
    ],
    "printed_markup": "Any <rb>World Eaters</rb> model may exchange their equipped Chainsword for a Chain Axe."
@@ -500,7 +501,10 @@
         }
        ]
       }
-     ]
+     ],
+     "max": {
+      "per": "held"
+     }
     },
     {
      "id": "eviscerator",
@@ -524,7 +528,10 @@
         }
        ]
       }
-     ]
+     ],
+     "max": {
+      "per": "held"
+     }
     }
    ],
    "printed_markup": "Any <rb>World Eaters</rb> <bb>Chaos Lord</bb> or <bb>Chaos Champion</bb> may:"

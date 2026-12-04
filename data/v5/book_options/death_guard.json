@@ -1,5 +1,5 @@
 {
- "data_version": "54d2bf8b90b61fc1",
+ "data_version": "b6510456b78ff6af",
  "format": 1,
  "faction": "death_guard",
  "groups": [
@@ -596,9 +596,7 @@
      }
     ]
    },
-   "pick": {
-    "max": 1
-   },
+   "pick": {},
    "choices": [
     {
      "id": "plague_knife",
@@ -621,7 +619,10 @@
         }
        ]
       }
-     ]
+     ],
+     "max": {
+      "per": "held"
+     }
     }
    ],
    "printed_markup": "Any <rb>Death Guard</rb> model may exchange their equipped close combat weapon for a Plague Knife."
@@ -654,9 +655,7 @@
      }
     ]
    },
-   "pick": {
-    "max": 1
-   },
+   "pick": {},
    "choices": [
     {
      "id": "manreaper",
@@ -680,7 +679,10 @@
         }
        ]
       }
-     ]
+     ],
+     "max": {
+      "per": "held"
+     }
     }
    ],
    "printed_markup": "Any <rb>Death Guard</rb> <bb>Chaos Lord</bb> or <bb>Chaos Champion</bb> may:"
@@ -703,9 +705,7 @@
      }
     ]
    },
-   "pick": {
-    "max": 1
-   },
+   "pick": {},
    "choices": [
     {
      "id": "blight_grenades",
@@ -728,7 +728,10 @@
         }
        ]
       }
-     ]
+     ],
+     "max": {
+      "per": "held"
+     }
     }
    ],
    "printed_markup": "Any <rb>Death Guard</rb> model may exchange their equipped Frag Grenades for Blight Grenades"

@@ -1,5 +1,5 @@
 {
- "data_version": "33a1484903600935",
+ "data_version": "ff1ffca198e2f4f3",
  "format": 1,
  "faction": "leagues_of_votann",
  "codex": {
@@ -614,8 +614,8 @@
    "offered_by": {
     "codex": "leagues_of_votann"
    },
-   "text": "Restrictions\n\n- Your army must include at least 2 Brokhyr Thunderkyn units.\n- Your army must include at least 1 Brokhyr Iron-Master.\n- Your army must include at least 1 Hekaton Land Fortress.\n- You may not field the following units:\n    - Hearthkyn Warriors.\n    - Einhyr Hearthguard.\n    - Hernkyn Pioneers.\n    - Cthonian Beserks.\n\nBenefits\n\n- You may field Brokhyr Thunderkyn as Troops choices but gain the Support Squad special rule.\n- You may field Sagutar ATV as Fast Attack units.\n- During deployment, you may select a single piece of terrain on the battlefield to become a Fortification type unit with an Armour value of 10 on all sides. The terrain piece can be garrisoned by up to 15 Votann Infantry models.",
-   "text_markup": "Restrictions\n\n- Your army must include at least 2 <bb>Brokhyr Thunderkyn</bb> units.\n- Your army must include at least 1 <bb>Brokhyr Iron-Master</bb>.\n- Your army must include at least 1 <bb>Hekaton Land Fortress</bb>.\n- You may not field the following units:\n    - <bb>Hearthkyn Warriors</bb>.\n    - <bb>Einhyr Hearthguard</bb>.\n    - <bb>Hernkyn Pioneers</bb>.\n    - <bb>Cthonian Beserks</bb>.\n\nBenefits\n\n- You may field <bb>Brokhyr Thunderkyn</bb> as Troops choices but gain the Support Squad special rule.\n- You may field <bb>Sagutar ATV</bb> as Fast Attack units.\n- During deployment, you may select a single piece of terrain on the battlefield to become a <bb>Fortification</bb> type unit with an Armour value of 10 on all sides. The terrain piece can be garrisoned by up to 15 <rb>Votann</rb> <bb>Infantry</bb> models.",
+   "text": "Restrictions\n\n- Your army must include at least 2 Brokhyr Thunderkyn units.\n- Your army must include at least 1 Brokhyr Iron-Master.\n- Your army must include at least 1 Hekaton Land Fortress.\n- You may not field the following units:\n    - Hearthkyn Warriors.\n    - Einhyr Hearthguard.\n    - Hernkyn Pioneers.\n    - Cthonian Beserks.\n\nBenefits\n\n- You may field Brokhyr Thunderkyn as Troops choices.\n- You may field Sagutar ATV as Fast Attack units.\n- During deployment, you may select a single piece of terrain on the battlefield to become a Fortification type unit with an Armour value of 10 on all sides. The terrain piece can be garrisoned by up to 15 Votann Infantry models.",
+   "text_markup": "Restrictions\n\n- Your army must include at least 2 <bb>Brokhyr Thunderkyn</bb> units.\n- Your army must include at least 1 <bb>Brokhyr Iron-Master</bb>.\n- Your army must include at least 1 <bb>Hekaton Land Fortress</bb>.\n- You may not field the following units:\n    - <bb>Hearthkyn Warriors</bb>.\n    - <bb>Einhyr Hearthguard</bb>.\n    - <bb>Hernkyn Pioneers</bb>.\n    - <bb>Cthonian Beserks</bb>.\n\nBenefits\n\n- You may field <bb>Brokhyr Thunderkyn</bb> as Troops choices.\n- You may field <bb>Sagutar ATV</bb> as Fast Attack units.\n- During deployment, you may select a single piece of terrain on the battlefield to become a <bb>Fortification</bb> type unit with an Armour value of 10 on all sides. The terrain piece can be garrisoned by up to 15 <rb>Votann</rb> <bb>Infantry</bb> models.",
    "restrictions": [
     {
      "id": "brokhyr_construction_band_thunderkyn",
@@ -684,8 +684,8 @@
    "benefits": [
     {
      "id": "brokhyr_construction_band_thunderkyn_troops",
-     "printed": "You may field Brokhyr Thunderkyn as Troops choices but gain the Support Squad special rule.",
-     "printed_markup": "You may field <bb>Brokhyr Thunderkyn</bb> as Troops choices but gain the Support Squad special rule.",
+     "printed": "You may field Brokhyr Thunderkyn as Troops choices.",
+     "printed_markup": "You may field <bb>Brokhyr Thunderkyn</bb> as Troops choices.",
      "role": {
       "conditions": [
        {
@@ -694,28 +694,6 @@
       ],
       "role": "Troops",
       "instead": false
-     }
-    },
-    {
-     "id": "brokhyr_construction_band_thunderkyn_support_squad",
-     "printed": "You may field Brokhyr Thunderkyn as Troops choices but gain the Support Squad special rule.",
-     "printed_markup": "You may field <bb>Brokhyr Thunderkyn</bb> as Troops choices but gain the Support Squad special rule.",
-     "rules": {
-      "conditions": [
-       {
-        "datasheet": "codex/leagues_of_votann/roster/brokhyr_thunderkyn"
-       },
-       {
-        "role": "Troops"
-       }
-      ],
-      "rules": [
-       {
-        "rule": "universal_special_rules/support_squad",
-        "name": "Support Squad",
-        "url": "https://longwarindex.app/universal_special_rules/support_squad/"
-       }
-      ]
      }
     },
     {

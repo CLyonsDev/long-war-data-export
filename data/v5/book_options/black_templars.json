@@ -1,5 +1,5 @@
 {
- "data_version": "892076e78601f333",
+ "data_version": "177f6e0d27176a6b",
  "format": 1,
  "faction": "black_templars",
  "groups": [
@@ -579,6 +579,70 @@
    "printed_markup": "Any <rb>Black Templars</rb> <bb>Castraferrum Dreadnought</bb> may be upgraded to a Chaplain Dreadnought."
   },
   {
+   "id": "armoury_vehicle_multi_melta",
+   "kind": "armoury",
+   "label": "Any Black Templars vehicle unit may exchange its Heavy Stubber for a Multi-Melta.",
+   "printed": "Any Black Templars vehicle unit may exchange its Heavy Stubber for a Multi-Melta.",
+   "page": 4,
+   "url": "https://longwarindex.app/special_rules/armoury_of_the_eternal_crusade/",
+   "offered_by": {
+    "allegiance": "codex/black_templars/allegiances/allegiance_black_templars"
+   },
+   "takers": {
+    "scope": "each_model",
+    "conditions": [
+     {
+      "keyword": "Black Templars"
+     },
+     {
+      "unit_type": "Vehicle"
+     }
+    ]
+   },
+   "pick": {},
+   "choices": [
+    {
+     "id": "multi_melta",
+     "name": "Multi-Melta",
+     "points": 20,
+     "pricing": "flat",
+     "exchanges": [
+      {
+       "remove": [
+        {
+         "kind": "weapon",
+         "id": "heavy_stubber",
+         "faction": "space_marines"
+        }
+       ],
+       "add": [
+        {
+         "kind": "weapon",
+         "id": "multi_melta",
+         "faction": "space_marines"
+        }
+       ]
+      }
+     ],
+     "max": {
+      "per": "held"
+     },
+     "requires": [
+      {
+       "holds": [
+        {
+         "kind": "weapon",
+         "id": "heavy_stubber",
+         "faction": "space_marines"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "printed_markup": "Any <rb>Black Templars</rb> <bb>vehicle</bb> unit may exchange its Heavy Stubber for a Multi-Melta."
+  },
+  {
    "id": "armoury_reliquary_bones",
    "kind": "armoury",
    "label": "Any Black Templars model may take Reliquary Bones.",
@@ -737,6 +801,9 @@
        ]
       }
      ],
+     "max": {
+      "per": "held"
+     },
      "requires": [
       {
        "holds": [
@@ -772,6 +839,9 @@
        ]
       }
      ],
+     "max": {
+      "per": "held"
+     },
      "requires": [
       {
        "holds": [
@@ -807,6 +877,9 @@
        ]
       }
      ],
+     "max": {
+      "per": "held"
+     },
      "requires": [
       {
        "holds": [
@@ -849,9 +922,7 @@
      }
     ]
    },
-   "pick": {
-    "max": 1
-   },
+   "pick": {},
    "choices": [
     {
      "id": "witchseeker_boltgun",
@@ -874,7 +945,10 @@
         }
        ]
       }
-     ]
+     ],
+     "max": {
+      "per": "held"
+     }
     }
    ],
    "printed_markup": "Any <rb>Black Templars</rb> model may exchange their equipped Boltgun for a Witchseeker Boltgun."

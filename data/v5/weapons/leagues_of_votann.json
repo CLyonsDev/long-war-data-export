@@ -1,5 +1,5 @@
 {
- "data_version": "dc1eb00d3eb9f6f3",
+ "data_version": "988b750ef9ca1ed5",
  "format": 1,
  "faction": "leagues_of_votann",
  "weapons": [
@@ -1429,6 +1429,29 @@
    ]
   },
   {
+   "id": "power_axe",
+   "name": "Power Axe",
+   "section": "armoury",
+   "subtype": "Power Weapons",
+   "page": 8,
+   "url": "https://longwarindex.app/weapons/power_axe_leagues_of_votann/",
+   "profiles": [
+    {
+     "type": "Melee",
+     "range": "Melee",
+     "strength": "+1",
+     "ap": "2",
+     "rules": [
+      {
+       "rule": "special_rules/unwieldy",
+       "name": "Unwieldy",
+       "url": "https://longwarindex.app/special_rules/unwieldy/"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "force_stave",
    "name": "Force Stave",
    "section": "armoury",
@@ -1461,12 +1484,12 @@
    "name": "Flamer",
    "section": "armoury",
    "subtype": "Flame Weapons",
-   "page": 8,
+   "page": 9,
    "url": "https://longwarindex.app/weapons/flamer_leagues_of_votann/",
    "profiles": [
     {
      "type": "Assault 1",
-     "range": "12\"",
+     "range": "8\"",
      "strength": "4",
      "ap": "5",
      "rules": [
@@ -1474,6 +1497,52 @@
        "rule": "special_rules/spray",
        "name": "Spray",
        "url": "https://longwarindex.app/special_rules/spray/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "heavy_flamer",
+   "name": "Heavy Flamer",
+   "section": "armoury",
+   "subtype": "Flame Weapons",
+   "page": 9,
+   "url": "https://longwarindex.app/weapons/heavy_flamer_leagues_of_votann/",
+   "profiles": [
+    {
+     "type": "Assault 1",
+     "range": "12\"",
+     "strength": "5",
+     "ap": "4",
+     "rules": [
+      {
+       "rule": "special_rules/spray",
+       "name": "Spray",
+       "url": "https://longwarindex.app/special_rules/spray/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "meltagun",
+   "name": "Meltagun",
+   "section": "armoury",
+   "subtype": "Melta Weapons",
+   "page": 9,
+   "url": "https://longwarindex.app/weapons/meltagun_leagues_of_votann/",
+   "profiles": [
+    {
+     "type": "Assault 1",
+     "range": "12\"",
+     "strength": "8",
+     "ap": "1",
+     "rules": [
+      {
+       "rule": "special_rules/melta",
+       "name": "Melta",
+       "url": "https://longwarindex.app/special_rules/melta/"
       }
      ]
     }

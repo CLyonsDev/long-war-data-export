@@ -1,5 +1,5 @@
 {
- "data_version": "7a87bb74811783c1",
+ "data_version": "80f76f3bdf072e88",
  "format": 1,
  "faction": "leagues_of_votann",
  "units": [
@@ -3107,219 +3107,7 @@
     "Ironhead Prospector Claim Jumper"
    ],
    "stocks": [],
-   "options": [
-    {
-     "id": "high_kahl",
-     "label": "This unit may be upgraded to a High Kâhl",
-     "printed": "May be upgraded to a High Kâhl",
-     "takers": {
-      "scope": "unit"
-     },
-     "pick": {
-      "max": 1
-     },
-     "choices": [
-      {
-       "id": "high_kahl",
-       "name": "High Kâhl",
-       "points": 20,
-       "pricing": "flat",
-       "rules": [
-        {
-         "rule": "codex/leagues_of_votann/special_rules/high_kahl",
-         "name": "High Kâhl",
-         "url": "https://longwarindex.app/special_rules/high_kahl/"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "volkanite_disintegrator",
-     "label": "The unit may exchange their Storm Bolter for a Volkanite Disintegrator",
-     "printed": "May exchange their Storm Bolter for a Volkanite Disintegrator",
-     "takers": {
-      "scope": "unit"
-     },
-     "requires": [
-      {
-       "holds": [
-        {
-         "kind": "weapon",
-         "id": "storm_bolter"
-        }
-       ]
-      }
-     ],
-     "pick": {
-      "max": 1
-     },
-     "choices": [
-      {
-       "id": "volkanite_disintegrator",
-       "name": "Volkanite Disintegrator",
-       "points": 2,
-       "pricing": "flat",
-       "exchanges": [
-        {
-         "remove": [
-          {
-           "kind": "weapon",
-           "id": "storm_bolter"
-          }
-         ],
-         "add": [
-          {
-           "kind": "weapon",
-           "id": "volkanite_disintegrator"
-          }
-         ]
-        }
-       ]
-      }
-     ],
-     "print_defect": "The book prints this option of the Kâhl datasheet. The unit has no Storm Bolter."
-    },
-    {
-     "id": "melee_weapon",
-     "label": "The unit may exchange their Plasma Sword one of the following:",
-     "printed": "May exchange their Plasma Sword one of the following:",
-     "takers": {
-      "scope": "unit"
-     },
-     "requires": [
-      {
-       "holds": [
-        {
-         "kind": "weapon",
-         "id": "plasma_sword"
-        }
-       ]
-      }
-     ],
-     "pick": {
-      "max": 1
-     },
-     "choices": [
-      {
-       "id": "plasma_axe",
-       "name": "Plasma Axe",
-       "points": 15,
-       "pricing": "flat",
-       "exchanges": [
-        {
-         "remove": [
-          {
-           "kind": "weapon",
-           "id": "plasma_sword"
-          }
-         ],
-         "add": [
-          {
-           "kind": "weapon",
-           "id": "plasma_axe"
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "id": "power_fist",
-       "name": "Power Fist",
-       "points": 20,
-       "pricing": "flat",
-       "exchanges": [
-        {
-         "remove": [
-          {
-           "kind": "weapon",
-           "id": "plasma_sword"
-          }
-         ],
-         "add": [
-          {
-           "kind": "weapon",
-           "id": "power_fist"
-          }
-         ]
-        }
-       ]
-      }
-     ],
-     "print_defect": "The book prints this option of the Kâhl datasheet. The unit has no Plasma Sword."
-    },
-    {
-     "id": "teleport_crest",
-     "label": "The Kâhl may exchange their Rampart Crest for a Teleport Crest",
-     "printed": "May exchange their Rampart Crest for a Teleport Crest",
-     "takers": {
-      "scope": "unit"
-     },
-     "requires": [
-      {
-       "holds": [
-        {
-         "kind": "wargear",
-         "id": "rampart_crest"
-        }
-       ]
-      }
-     ],
-     "pick": {
-      "max": 1
-     },
-     "choices": [
-      {
-       "id": "teleport_crest",
-       "name": "Teleport Crest",
-       "points": 10,
-       "pricing": "flat",
-       "exchanges": [
-        {
-         "remove": [
-          {
-           "kind": "wargear",
-           "id": "rampart_crest"
-          }
-         ],
-         "add": [
-          {
-           "kind": "wargear",
-           "id": "teleport_crest"
-          }
-         ]
-        }
-       ]
-      }
-     ],
-     "print_defect": "The book prints this option of the Kâhl datasheet. The unit has no Rampart Crest."
-    },
-    {
-     "id": "digital_weapons",
-     "label": "The unit may purchase Digital Weapons",
-     "printed": "May purchase Digital Weapons",
-     "takers": {
-      "scope": "unit"
-     },
-     "pick": {
-      "max": 1
-     },
-     "choices": [
-      {
-       "id": "digital_weapons",
-       "name": "Digital Weapons",
-       "points": 10,
-       "pricing": "flat",
-       "items": [
-        {
-         "kind": "wargear",
-         "id": "digital_weapons"
-        }
-       ]
-      }
-     ]
-    }
-   ]
+   "options": []
   },
   {
    "id": "codex/leagues_of_votann/roster/ironhead_prospector_skalvian_explorator",
@@ -3622,7 +3410,8 @@
          ],
          "add": [
           {
-           "name": "Meltaguns",
+           "kind": "weapon",
+           "id": "meltagun",
            "count": 2
           }
          ]
@@ -3954,7 +3743,8 @@
          ],
          "add": [
           {
-           "name": "Power Axe"
+           "kind": "weapon",
+           "id": "power_axe"
           }
          ]
         }
@@ -4057,7 +3847,8 @@
        "id": "power_fist"
       },
       {
-       "name": "Heavy Flamer"
+       "kind": "weapon",
+       "id": "heavy_flamer"
       },
       {
        "kind": "wargear",
@@ -4158,7 +3949,8 @@
         {
          "remove": [
           {
-           "name": "Heavy Flamer"
+           "kind": "weapon",
+           "id": "heavy_flamer"
           }
          ],
          "add": [
@@ -5579,7 +5371,7 @@
   {
    "id": "codex/leagues_of_votann/wargear/corv",
    "name": "CORV",
-   "page": 9,
+   "page": 10,
    "url": "https://longwarindex.app/wargear/corv/",
    "source": "Codex: Leagues of Votann",
    "role": null,
@@ -5665,7 +5457,7 @@
   {
    "id": "codex/leagues_of_votann/wargear/e_cog_assistant",
    "name": "E-Cog Assistant",
-   "page": 9,
+   "page": 10,
    "url": "https://longwarindex.app/wargear/e_cog_assistant/",
    "source": "Codex: Leagues of Votann",
    "role": null,

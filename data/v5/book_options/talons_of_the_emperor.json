@@ -1,5 +1,5 @@
 {
- "data_version": "2c13a7768464e9dd",
+ "data_version": "2080ba8b50890ad6",
  "format": 1,
  "faction": "talons_of_the_emperor",
  "groups": [
@@ -269,9 +269,7 @@
      }
     ]
    },
-   "pick": {
-    "max": 1
-   },
+   "pick": {},
    "choices": [
     {
      "id": "adrasite_spear",
@@ -294,7 +292,10 @@
         }
        ]
       }
-     ]
+     ],
+     "max": {
+      "per": "held"
+     }
     },
     {
      "id": "pyrithite_spear",
@@ -317,7 +318,10 @@
         }
        ]
       }
-     ]
+     ],
+     "max": {
+      "per": "held"
+     }
     }
    ],
    "printed_markup": "<bb>Custodian Guard</bb> & <bb>Shield Captain</bb> units in your army may exchange their Guardian Spears for:"
