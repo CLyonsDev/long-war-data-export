@@ -1,5 +1,5 @@
 {
- "data_version": "7f654e53a68cced2",
+ "data_version": "0b1b61be29ac0282",
  "format": 1,
  "faction": "imperial_guard",
  "special_rules": [
@@ -640,7 +640,18 @@
    "references": [
     "universal_special_rules/psyker"
    ],
-   "text": "A unit that includes an Astropath gains the Psyker (1) special rule so long as the Astropath is alive and on the Battlefield."
+   "text": "A unit that includes an Astropath gains the Psyker (1) special rule so long as the Astropath is alive and on the Battlefield.",
+   "effects": {
+    "rules": [
+     {
+      "rule": "universal_special_rules/psyker",
+      "name": "Psyker",
+      "param": "1",
+      "url": "https://longwarindex.app/universal_special_rules/psyker/"
+     }
+    ],
+    "while_unit_has_profile": "Astropath"
+   }
   },
   {
    "id": "codex/imperial_guard/special_rules/psyker_attache_scion_command_squad",
@@ -653,7 +664,21 @@
     "universal_special_rules/psyker"
    ],
    "text": "A unit that includes an Astropath gains the Psyker (1) special rule and Psyker Keyword so long as the Astropath is alive and on the Battlefield.",
-   "text_markup": "A unit that includes an Astropath gains the Psyker (1) special rule and <rb>Psyker</rb> Keyword so long as the Astropath is alive and on the Battlefield."
+   "text_markup": "A unit that includes an Astropath gains the Psyker (1) special rule and <rb>Psyker</rb> Keyword so long as the Astropath is alive and on the Battlefield.",
+   "effects": {
+    "keywords": [
+     "Psyker"
+    ],
+    "rules": [
+     {
+      "rule": "universal_special_rules/psyker",
+      "name": "Psyker",
+      "param": "1",
+      "url": "https://longwarindex.app/universal_special_rules/psyker/"
+     }
+    ],
+    "while_unit_has_profile": "Astropath"
+   }
   },
   {
    "id": "codex/imperial_guard/special_rules/regimental_adjustments_artillery_section",
