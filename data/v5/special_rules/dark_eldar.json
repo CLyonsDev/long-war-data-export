@@ -1,5 +1,5 @@
 {
- "data_version": "3898d2a9eb420b6c",
+ "data_version": "0252dac8797b9602",
  "format": 1,
  "faction": "dark_eldar",
  "special_rules": [
@@ -251,7 +251,19 @@
    "references": [
     "universal_special_rules/frenzy"
    ],
-   "text": "Ur-Ghul models have the Frenzy special rule. If Frenzy from an Ur-Ghul model is triggered, the entire unit gains the benefit of the Frenzy special rule."
+   "text": "Ur-Ghul models have the Frenzy special rule. If Frenzy from an Ur-Ghul model is triggered, the entire unit gains the benefit of the Frenzy special rule.",
+   "effects": {
+    "rules": [
+     {
+      "rule": "universal_special_rules/frenzy",
+      "name": "Frenzy",
+      "url": "https://longwarindex.app/universal_special_rules/frenzy/"
+     }
+    ],
+    "profiles": [
+     "Ur-Ghul"
+    ]
+   }
   },
   {
    "id": "codex/dark_eldar/special_rules/leagues_apart",
