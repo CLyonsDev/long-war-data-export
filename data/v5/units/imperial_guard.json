@@ -1,5 +1,5 @@
 {
- "data_version": "548e3e5f43666639",
+ "data_version": "8b04dd93ce3e2ae9",
  "format": 1,
  "faction": "imperial_guard",
  "units": [
@@ -6686,7 +6686,7 @@
    "source": "Codex: Imperial Guard",
    "role": "Fast Attack",
    "points": 55,
-   "unit_type": "Cavalry",
+   "unit_type": "Automata",
    "profiles": [
     {
      "id": "cyclops_demolition_vehicle",
@@ -6702,7 +6702,7 @@
       "A": 1,
       "I": 3,
       "Ld": 7,
-      "Sv": "5+"
+      "Sv": "3+"
      },
      "wargear": [
       {
@@ -10255,7 +10255,7 @@
    "url": "https://longwarindex.app/roster/hippogriff_afv/",
    "source": "Codex: Imperial Guard",
    "role": "Fast Attack",
-   "points": 100,
+   "points": 75,
    "unit_type": "Vehicle",
    "profiles": [
     {
@@ -10282,7 +10282,7 @@
       },
       {
        "kind": "weapon",
-       "id": "taurox_battle_cannon",
+       "id": "autocannon",
        "mount": "primary"
       },
       {
@@ -10338,6 +10338,11 @@
      "rule": "universal_special_rules/scout",
      "name": "Scout",
      "url": "https://longwarindex.app/universal_special_rules/scout/"
+    },
+    {
+     "rule": "universal_special_rules/outflank",
+     "name": "Outflank",
+     "url": "https://longwarindex.app/universal_special_rules/outflank/"
     }
    ],
    "optional_rules": [],
@@ -10388,9 +10393,9 @@
      ]
     },
     {
-     "id": "taurox_battle_cannon",
-     "label": "The Hippogriff may exchange its Taurox Battle Cannon (P) for one of the following:",
-     "printed": "The Hippogriff may exchange its Taurox Battle Cannon (P) for one of the following:",
+     "id": "autocannon",
+     "label": "The Hippogriff may exchange its Autocannon (P) for one of the following:",
+     "printed": "The Hippogriff may exchange its Autocannon (P) for one of the following:",
      "takers": {
       "scope": "model"
      },
@@ -10408,7 +10413,7 @@
          "remove": [
           {
            "kind": "weapon",
-           "id": "taurox_battle_cannon",
+           "id": "autocannon",
            "mount": "primary"
           }
          ],
@@ -10432,7 +10437,7 @@
          "remove": [
           {
            "kind": "weapon",
-           "id": "taurox_battle_cannon",
+           "id": "autocannon",
            "mount": "primary"
           }
          ],
@@ -10456,7 +10461,7 @@
          "remove": [
           {
            "kind": "weapon",
-           "id": "taurox_battle_cannon",
+           "id": "autocannon",
            "mount": "primary"
           }
          ],
@@ -19621,14 +19626,15 @@
       {
        "id": "hippogriff_afv",
        "name": "Hippogriff AFV",
-       "points": 100,
+       "points": 75,
        "pricing": "each",
        "max": 2,
        "add_unit": {
         "datasheet": "codex/imperial_guard/roster/hippogriff_afv",
         "count": 1
        },
-       "member_points": 100
+       "print_defect": "The book prints \"Hippogriff AFV for 100pts each\". The Hippogriff AFV datasheet costs 75 Points. This data reads this as 75pts each.",
+       "member_points": 75
       }
      ]
     },
@@ -25083,14 +25089,15 @@
       {
        "id": "hippogriff_afv",
        "name": "Hippogriff AFV",
-       "points": 100,
+       "points": 75,
        "pricing": "each",
        "max": 3,
        "add_unit": {
         "datasheet": "codex/imperial_guard/roster/hippogriff_afv",
         "count": 1
        },
-       "member_points": 100
+       "print_defect": "The book prints \"Hippogriff AFV for 100pts each\". The Hippogriff AFV datasheet costs 75 Points. This data reads this as 75pts each.",
+       "member_points": 75
       }
      ]
     }

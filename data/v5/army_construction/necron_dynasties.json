@@ -1,5 +1,5 @@
 {
- "data_version": "f92fecc9b72a3a33",
+ "data_version": "d460955e1cfe3a54",
  "format": 1,
  "faction": "necron_dynasties",
  "codex": {
@@ -1058,8 +1058,8 @@
    "offered_by": {
     "codex": "necron_dynasties"
    },
-   "text": "Restrictions\n\n- Your army must include at least 2 units of Triarch Praetorians.\n- You may only include units in your army with the Triarch, Canoptek, Dynastic Agents keywords.\n- If the Silent King is in your army, he must be the Warlord.\n\nBenefits\n\n- Triarch Praetorians may be fielded as Troops Choices instead of Elite choices.\n- You may field the Silent King as a HQ choice instead of a Lord of War Choice.\n- The following units gain the Triarch Keyword:\n    - Ghost Ark\n    - Night Scythe\n    - Doom Scythe\n    - Monolith\n    - Tesseract Vault",
-   "text_markup": "Restrictions\n\n- Your army must include at least 2 units of <bb>Triarch Praetorians</bb>.\n- You may only include units in your army with the <rb>Triarch</rb>, <rb>Canoptek</rb>, <rb>Dynastic Agents</rb> keywords.\n- If the <bb>Silent King</bb> is in your army, he must be the Warlord.\n\nBenefits\n\n- <bb>Triarch Praetorians</bb> may be fielded as Troops Choices instead of Elite choices.\n- You may field the <bb>Silent King</bb> as a HQ choice instead of a Lord of War Choice.\n- The following units gain the <rb>Triarch</rb> Keyword:\n    - <bb>Ghost Ark</bb>\n    - <bb>Night Scythe</bb>\n    - <bb>Doom Scythe</bb>\n    - <bb>Monolith</bb>\n    - <bb>Tesseract Vault</bb>",
+   "text": "Restrictions\n\n- Your army must include at least 2 units of Triarch Praetorians.\n- You may only include units in your army with the Triarch, Canoptek, Dynastic Agents keywords.\n- If the Silent King is in your army, he must be the Warlord.\n\nBenefits\n\n- Triarch Praetorians may be fielded as Troops Choices instead of Elite choices.\n- You may field the Silent King as a HQ choice instead of a Lord of War Choice.\n- Royal Wardens and Crypteks lose the Support Squad special rule.\n- The following units gain the Triarch Keyword:\n    - Royal Warden\n    - Cryptek\n    - Ghost Ark\n    - Night Scythe\n    - Doom Scythe\n    - Monolith\n    - Tesseract Vault",
+   "text_markup": "Restrictions\n\n- Your army must include at least 2 units of <bb>Triarch Praetorians</bb>.\n- You may only include units in your army with the <rb>Triarch</rb>, <rb>Canoptek</rb>, <rb>Dynastic Agents</rb> keywords.\n- If the <bb>Silent King</bb> is in your army, he must be the Warlord.\n\nBenefits\n\n- <bb>Triarch Praetorians</bb> may be fielded as Troops Choices instead of Elite choices.\n- You may field the <bb>Silent King</bb> as a HQ choice instead of a Lord of War Choice.\n- <rb>Royal Wardens</rb> and <rb>Crypteks</rb> lose the Support Squad special rule.\n- The following units gain the <rb>Triarch</rb> Keyword:\n    - <bb>Royal Warden</bb>\n    - <bb>Cryptek</bb>\n    - <bb>Ghost Ark</bb>\n    - <bb>Night Scythe</bb>\n    - <bb>Doom Scythe</bb>\n    - <bb>Monolith</bb>\n    - <bb>Tesseract Vault</bb>",
    "restrictions": [
     {
      "id": "hands_of_the_triarchy_praetorians",
@@ -1148,6 +1148,32 @@
      }
     },
     {
+     "id": "hands_of_the_triarchy_ignore_support_squad",
+     "printed": "Royal Wardens and Crypteks lose the Support Squad special rule.",
+     "printed_markup": "<rb>Royal Wardens</rb> and <rb>Crypteks</rb> lose the Support Squad special rule.",
+     "suppress_rules": {
+      "conditions": [
+       {
+        "any_of": [
+         {
+          "keyword": "Royal Warden"
+         },
+         {
+          "keyword": "Cryptek"
+         }
+        ]
+       }
+      ],
+      "rules": [
+       {
+        "rule": "universal_special_rules/support_squad",
+        "name": "Support Squad",
+        "url": "https://longwarindex.app/universal_special_rules/support_squad/"
+       }
+      ]
+     }
+    },
+    {
      "id": "hands_of_the_triarchy_triarch_keyword",
      "printed": "The following units gain the Triarch Keyword:",
      "printed_markup": "The following units gain the <rb>Triarch</rb> Keyword:",
@@ -1155,6 +1181,12 @@
       "conditions": [
        {
         "any_of": [
+         {
+          "datasheet": "codex/necron_dynasties/roster/royal_warden"
+         },
+         {
+          "datasheet": "codex/necron_dynasties/roster/cryptek"
+         },
          {
           "datasheet": "codex/necron_dynasties/roster/ghost_ark"
          },

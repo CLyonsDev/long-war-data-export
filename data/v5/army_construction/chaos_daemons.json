@@ -1,5 +1,5 @@
 {
- "data_version": "9997bf73ff0e02b8",
+ "data_version": "acc0aa8486447d95",
  "format": 1,
  "faction": "chaos_daemons",
  "codex": {
@@ -768,8 +768,8 @@
    "offered_by": {
     "codex": "chaos_daemons"
    },
-   "text": "Restrictions\n\n- Your army may only include units with the Slaanesh Keyword.\n- Your army must include at least 1 Greater Daemon.\n- Your army must not include Soul Grinders or Chaos Spawn.\n\nBenefit\n\n- You may field Hellflayer Chariots units as Heavy Support choices.\n- Keepers of Secrets are now Limited: 3 instead of 1.\n- You may field Seekers as Troop choices.",
-   "text_markup": "Restrictions\n\n- Your army may only include units with the <rb>Slaanesh</rb> Keyword.\n- Your army must include at least 1 <rb>Greater Daemon</rb>.\n- Your army must not include <bb>Soul Grinders</bb> or <bb>Chaos Spawn</bb>.\n\nBenefit\n\n- You may field <bb>Hellflayer Chariots</bb> units as Heavy Support choices.\n- <bb>Keepers of Secrets</bb> are now Limited: 3 instead of 1.\n- You may field <bb>Seekers</bb> as Troop choices.",
+   "text": "Restrictions\n\n- Your army may only include units with the Slaanesh Keyword.\n- Your army must include at least 1 Greater Daemon.\n- Your army must not include Soul Grinders or Chaos Spawn.\n\nBenefit\n\n- You may field Hellflayer Chariots units as Elite choices.\n- Keepers of Secrets are now Limited: 3 instead of 1.\n- You may field Seekers as Troop choices.",
+   "text_markup": "Restrictions\n\n- Your army may only include units with the <rb>Slaanesh</rb> Keyword.\n- Your army must include at least 1 <rb>Greater Daemon</rb>.\n- Your army must not include <bb>Soul Grinders</bb> or <bb>Chaos Spawn</bb>.\n\nBenefit\n\n- You may field <bb>Hellflayer Chariots</bb> units as Elite choices.\n- <bb>Keepers of Secrets</bb> are now Limited: 3 instead of 1.\n- You may field <bb>Seekers</bb> as Troop choices.",
    "restrictions": [
     {
      "id": "only_slaanesh",
@@ -822,16 +822,16 @@
    ],
    "benefits": [
     {
-     "id": "hellflayer_chariots_heavy_support",
-     "printed": "You may field Hellflayer Chariots units as Heavy Support choices.",
-     "printed_markup": "You may field <bb>Hellflayer Chariots</bb> units as Heavy Support choices.",
+     "id": "hellflayer_chariots_elites",
+     "printed": "You may field Hellflayer Chariots units as Elite choices.",
+     "printed_markup": "You may field <bb>Hellflayer Chariots</bb> units as Elite choices.",
      "role": {
       "conditions": [
        {
         "datasheet": "codex/chaos_daemons/roster/hellflayer_chariot"
        }
       ],
-      "role": "Heavy Support",
+      "role": "Elites",
       "instead": false
      }
     },
