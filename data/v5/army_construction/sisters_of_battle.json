@@ -1,5 +1,5 @@
 {
- "data_version": "ed6c396e15989faa",
+ "data_version": "41f6467e2f58b7ae",
  "format": 1,
  "faction": "sisters_of_battle",
  "codex": {
@@ -969,8 +969,8 @@
    "offered_by": {
     "codex": "sisters_of_battle"
    },
-   "text": "Restrictions\n\n- Your army must include a Missionary.\n- Your army must include 2 units of Sisters Repentia.\n- Your army may only include the following units:\n    - Sister Repentia.\n    - Preachers.\n    - Missionary.\n    - Rhino.\n    - Penitent Engine.\n    - Mortifiers.\n    - Sisters Novitiate Squad.\n\nBenefits\n\n- You may field Sisters Repentia as Troops Choices.\n- You may field Mortifiers as Elites choices.\n- Ignore the Decree Passive special rule on Preachers and Missionary units in your army.",
-   "text_markup": "Restrictions\n\n- Your army must include a <bb>Missionary</bb>.\n- Your army must include 2 units of <bb>Sisters Repentia</bb>.\n- Your army may only include the following units:\n    - <bb>Sister Repentia</bb>.\n    - <bb>Preachers</bb>.\n    - <bb>Missionary</bb>.\n    - <bb>Rhino</bb>.\n    - <bb>Penitent Engine</bb>.\n    - <bb>Mortifiers</bb>.\n    - <bb>Sisters Novitiate Squad</bb>.\n\nBenefits\n\n- You may field <bb>Sisters Repentia</bb> as Troops Choices.\n- You may field <bb>Mortifiers</bb> as Elites choices.\n- Ignore the Decree Passive special rule on <bb>Preachers</bb> and <bb>Missionary</bb> units in your army.",
+   "text": "Restrictions\n\n- Your army must include a Missionary.\n- Your army must include 2 units of Sisters Repentia.\n- Your army may only include the following units:\n    - Sister Repentia.\n    - Preachers.\n    - Missionary.\n    - Rhino.\n    - Penitent Engine.\n    - Mortifiers.\n    - Sisters Novitiate Squad.\n\nBenefits\n\n- You may field Sisters Repentia as Troops Choices.\n- You may field Mortifiers as Elites choices.\n- Ignore the Decree Passive special rule on Preachers and Missionary units in your army.\n- Preachers and Missionary units lose the Support Squad special rule.",
+   "text_markup": "Restrictions\n\n- Your army must include a <bb>Missionary</bb>.\n- Your army must include 2 units of <bb>Sisters Repentia</bb>.\n- Your army may only include the following units:\n    - <bb>Sister Repentia</bb>.\n    - <bb>Preachers</bb>.\n    - <bb>Missionary</bb>.\n    - <bb>Rhino</bb>.\n    - <bb>Penitent Engine</bb>.\n    - <bb>Mortifiers</bb>.\n    - <bb>Sisters Novitiate Squad</bb>.\n\nBenefits\n\n- You may field <bb>Sisters Repentia</bb> as Troops Choices.\n- You may field <bb>Mortifiers</bb> as Elites choices.\n- Ignore the Decree Passive special rule on <bb>Preachers</bb> and <bb>Missionary</bb> units in your army.\n- <bb>Preachers</bb> and <bb>Missionary</bb> units lose the Support Squad special rule.",
    "restrictions": [
     {
      "id": "missionary",
@@ -1089,6 +1089,32 @@
         "rule": "codex/sisters_of_battle/special_rules/decree_passive",
         "name": "Decree Passive",
         "url": "https://longwarindex.app/special_rules/decree_passive/"
+       }
+      ]
+     }
+    },
+    {
+     "id": "lose_support_squad",
+     "printed": "Preachers and Missionary units lose the Support Squad special rule.",
+     "printed_markup": "<bb>Preachers</bb> and <bb>Missionary</bb> units lose the Support Squad special rule.",
+     "suppress_rules": {
+      "conditions": [
+       {
+        "any_of": [
+         {
+          "datasheet": "codex/sisters_of_battle/roster/preacher"
+         },
+         {
+          "datasheet": "codex/sisters_of_battle/roster/missionary"
+         }
+        ]
+       }
+      ],
+      "rules": [
+       {
+        "rule": "universal_special_rules/support_squad",
+        "name": "Support Squad",
+        "url": "https://longwarindex.app/universal_special_rules/support_squad/"
        }
       ]
      }

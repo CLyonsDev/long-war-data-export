@@ -1,5 +1,5 @@
 {
- "data_version": "0447a9351dae0d92",
+ "data_version": "89ec8b069db43b1f",
  "format": 1,
  "faction": "thousand_sons",
  "units": [
@@ -449,12 +449,12 @@
       "A": 2,
       "I": 4,
       "Ld": 8,
-      "Sv": "3+"
+      "Sv": "2+"
      },
      "wargear": [
       {
        "kind": "wargear",
-       "id": "power_armour",
+       "id": "warp_armour",
        "faction": "chaos_space_marines"
       },
       {
@@ -483,13 +483,13 @@
       "A": 3,
       "I": 4,
       "Ld": 8,
-      "Sv": "3+"
+      "Sv": "2+"
      },
      "leader": true,
      "wargear": [
       {
        "kind": "wargear",
-       "id": "power_armour",
+       "id": "warp_armour",
        "faction": "chaos_space_marines"
       },
       {
@@ -1660,15 +1660,13 @@
     },
     {
      "id": "soulreaper_cannon",
-     "label": "1 in every 4 Rubric Marine models may exchange their Inferno Boltgun for a Soulreaper Cannon",
-     "printed": "1 in every 4 Rubric Marine models may exchange their Inferno Boltgun for a Soulreaper Cannon.",
+     "label": "Any Rubric Marine models may exchange their Inferno Boltgun for a Soulreaper Cannon",
+     "printed": "Any Rubric Marine models may exchange their Inferno Boltgun for a Soulreaper Cannon.",
      "takers": {
-      "scope": "models",
-      "ratio": {
-       "take": 1,
-       "per": 4,
-       "rounding": "down"
-      }
+      "scope": "each_model",
+      "profiles": [
+       "rubric_marine"
+      ]
      },
      "pick": {
       "max": 1
@@ -1677,8 +1675,8 @@
       {
        "id": "soulreaper_cannon",
        "name": "Soulreaper Cannon",
-       "points": 10,
-       "pricing": "flat",
+       "points": 5,
+       "pricing": "each",
        "exchanges": [
         {
          "remove": [
@@ -1899,7 +1897,7 @@
    "url": "https://longwarindex.app/roster/scarab_occult/",
    "source": "Codex Supplement: Thousand Sons",
    "role": "Elites",
-   "points": 320,
+   "points": 220,
    "unit_type": "Automata",
    "profiles": [
     {
@@ -1936,9 +1934,6 @@
        "kind": "wargear",
        "id": "the_mark_of_tzeentch",
        "faction": "chaos_space_marines"
-      },
-      {
-       "name": "Wisping Bolts"
       }
      ]
     },

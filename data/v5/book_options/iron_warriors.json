@@ -1,5 +1,5 @@
 {
- "data_version": "a3e5fbd9ae0280cb",
+ "data_version": "4a7fee48fba33ca8",
  "format": 1,
  "faction": "iron_warriors",
  "groups": [
@@ -9,7 +9,7 @@
    "label": "One unit in your army with the Character special rule that does not have the Unique keyword and no other Relic Wargear may purchase this wargear.",
    "printed": "One unit in your army with the Character special rule that does not have the Unique keyword and no other Relic Wargear may purchase this wargear.",
    "page": 6,
-   "url": "https://longwarindex.app/wargear/fleshmetal_exoskeleton/",
+   "url": "https://longwarindex.app/wargear/cranium_malevolus/",
    "offered_by": {
     "allegiance": "codex/iron_warriors/allegiances/allegiance_iron_warriors"
    },
@@ -40,7 +40,7 @@
      "id": "fleshmetal_exoskeleton",
      "name": "Fleshmetal Exoskeleton",
      "points": 35,
-     "printed": "One unit in your army with the Character special rule that does not have the Unique keyword and no other Relic Wargear may purchase this wargear.",
+     "printed": "One unit in your army with the Character special rule that is the Infantry type that does not have the Unique keyword and no other Relic Wargear may purchase this wargear.",
      "items": [
       {
        "kind": "wargear",
@@ -49,7 +49,12 @@
      ],
      "page": 6,
      "url": "https://longwarindex.app/wargear/fleshmetal_exoskeleton/",
-     "pricing": "flat"
+     "pricing": "flat",
+     "requires": [
+      {
+       "unit_type": "Infantry"
+      }
+     ]
     },
     {
      "id": "cranium_malevolus",
