@@ -1,5 +1,5 @@
 {
- "data_version": "5ace20f3a24f11c4",
+ "data_version": "48251da28b0cf7f9",
  "format": 1,
  "faction": "night_lords",
  "groups": [
@@ -280,6 +280,10 @@
      }
     ]
    },
+   "joins": {
+    "page": "codex/chaos_space_marines/roster/chaos_lord",
+    "group": "upgrades"
+   },
    "pick": {
     "max": 1
    },
@@ -295,13 +299,6 @@
        "rule": "codex/night_lords/special_rules/nostromo_nobility",
        "name": "Nostromo Nobility",
        "url": "https://longwarindex.app/special_rules/nostromo_nobility/"
-      }
-     ],
-     "requires": [
-      {
-       "not_choice": [
-        "nostromo_nobility_remnants_of_old_nostromo/nostromo_nobility"
-       ]
       }
      ]
     }
@@ -666,8 +663,17 @@
      },
      {
       "not_keyword": "Inductii"
+     },
+     {
+      "not": {
+       "datasheet": "codex/chaos_space_marines/roster/chaos_lord"
+      }
      }
     ]
+   },
+   "joins": {
+    "page": "codex/chaos_space_marines/roster/chaos_champion",
+    "group": "upgrades"
    },
    "pick": {
     "max": 1
@@ -683,13 +689,6 @@
        "rule": "codex/night_lords/special_rules/nostromo_nobility",
        "name": "Nostromo Nobility",
        "url": "https://longwarindex.app/special_rules/nostromo_nobility/"
-      }
-     ],
-     "requires": [
-      {
-       "not_choice": [
-        "chaos_lord_upgrades/nostromo_nobility"
-       ]
       }
      ]
     }
