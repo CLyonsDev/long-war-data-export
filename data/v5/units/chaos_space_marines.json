@@ -1,5 +1,5 @@
 {
- "data_version": "d1a5ad866383036d",
+ "data_version": "8962f9979d5dd2c3",
  "format": 1,
  "faction": "chaos_space_marines",
  "units": [
@@ -4161,7 +4161,7 @@
       {
        "id": "daemonic_steed",
        "name": "Daemonic Steed",
-       "points": 15,
+       "points": 20,
        "pricing": "flat",
        "items": [
         {
@@ -5718,18 +5718,6 @@
      },
      "pick": {},
      "choices": [
-      {
-       "id": "auspex_scanner",
-       "name": "Auspex Scanner",
-       "points": 10,
-       "pricing": "flat",
-       "items": [
-        {
-         "kind": "wargear",
-         "id": "auspex_scanner"
-        }
-       ]
-      },
       {
        "id": "chaos_familiar",
        "name": "Chaos Familiar",
@@ -8217,6 +8205,13 @@
      "name": "Feel No Pain",
      "param": "6+",
      "url": "https://longwarindex.app/universal_special_rules/feel_no_pain/"
+    },
+    {
+     "rule": "battlefield_roles/limited",
+     "name": "18.3 - Limited",
+     "param": "1 Per Detachment",
+     "printed": "Limited: 1 Per Detachment",
+     "url": "https://longwarindex.app/battlefield_roles/limited/"
     }
    ],
    "optional_rules": [],
@@ -10025,7 +10020,7 @@
    "url": "https://longwarindex.app/roster/deredeo_dreadnought_chaos_space_marines/",
    "source": "Codex: Chaos Space Marines",
    "role": "Heavy Support",
-   "points": 110,
+   "points": 130,
    "unit_type": "Walker",
    "profiles": [
     {
@@ -10121,6 +10116,9 @@
     "Deredeo",
     "M31"
    ],
+   "printed": {
+    "points": 110
+   },
    "stocks": [],
    "options": [
     {
@@ -10173,7 +10171,7 @@
       {
        "id": "aiolos_missile_launcher",
        "name": "Aiolos Missile Launcher",
-       "points": 20,
+       "points": 30,
        "pricing": "flat",
        "items": [
         {
@@ -24257,7 +24255,7 @@
    "url": "https://longwarindex.app/roster/venom_crawler/",
    "source": "Codex: Chaos Space Marines",
    "role": "Elites",
-   "points": 85,
+   "points": 95,
    "unit_type": "Monster",
    "profiles": [
     {
@@ -25169,7 +25167,7 @@
    "url": "https://longwarindex.app/roster/warp_talons/",
    "source": "Codex: Chaos Space Marines",
    "role": "Fast Attack",
-   "points": 195,
+   "points": 150,
    "unit_type": "Infantry",
    "profiles": [
     {
@@ -25302,6 +25300,9 @@
     "Daemon",
     "M31"
    ],
+   "printed": {
+    "points": 155
+   },
    "size": {
     "min": 5,
     "max": 10
@@ -25322,7 +25323,7 @@
       {
        "id": "warp_talon",
        "name": "Warp Talons",
-       "points": 38,
+       "points": 30,
        "pricing": "each",
        "max": 5,
        "add_model": {

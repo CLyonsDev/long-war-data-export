@@ -1,5 +1,5 @@
 {
- "data_version": "38260c3f85bb0b7d",
+ "data_version": "d5a9aa3fadbd6ee0",
  "format": 1,
  "faction": "chaos_space_marines",
  "special_rules": [
@@ -136,8 +136,8 @@
     "universal_special_rules/indomitable_spirit",
     "codex/chaos_space_marines/special_rules/daemon"
    ],
-   "text": "At the start of each Battle Round, you may select 1 Chaos Space Marine unit with this special rule. That unit may roll 2D6 on the Chaos Boon table below. That unit gains the listed benefit for the rest of the game. These effects do not stack:\n\n2D6\tResult\n2\tWarp Surge: The chosen unit gains +1 to its Movement (M) characteristic.\n3\tThird Eye: The chosen unit gains +1 to its Ballistic Skill (BS) characteristic.\n4\tPrecognition: The chosen unit gains +1 to its Weapon Skill (WS) characteristic.\n5\tIron Muscles: The chosen unit gains +1 to its Strength (S) characteristic.\n6\tLoping Grace: The chosen unit gains the Sprint (1) special rule. If they already have the Sprint (x) special rule, increase the value of X by 1.\n7\tUnnatural Resilience: The chosen unit gains +1 to its Toughness (T) characteristic.\n8\tBlood Rage: The chosen unit gains the Furious Charge special rule. If the unit already has the Furious Charge special rule, they instead gain +1 to their Attacks (A) characteristic.\n9\tMind Fortress: The chosen unit gains the Indomitable Spirit (3+) special rule.\n10\tHyper Reflexes: The chosen unit gains +1 to Initiative (I) characteristic.\n11\tPossession: The chosen unit gains the Daemon Special rule.\n12\tChampion of Chaos: The chosen unit may select which of the Chaos Boons above they receive.",
-   "text_markup": "At the start of each Battle Round, you may select 1 <rb>Chaos Space Marine</rb> unit with this special rule. That unit may roll 2D6 on the Chaos Boon table below. That unit gains the listed benefit for the rest of the game. These effects do not stack:\n\n2D6\tResult\n2\tWarp Surge: The chosen unit gains +1 to its Movement (M) characteristic.\n3\tThird Eye: The chosen unit gains +1 to its Ballistic Skill (BS) characteristic.\n4\tPrecognition: The chosen unit gains +1 to its Weapon Skill (WS) characteristic.\n5\tIron Muscles: The chosen unit gains +1 to its Strength (S) characteristic.\n6\tLoping Grace: The chosen unit gains the Sprint (1) special rule. If they already have the Sprint (x) special rule, increase the value of X by 1.\n7\tUnnatural Resilience: The chosen unit gains +1 to its Toughness (T) characteristic.\n8\tBlood Rage: The chosen unit gains the Furious Charge special rule. If the unit already has the Furious Charge special rule, they instead gain +1 to their Attacks (A) characteristic.\n9\tMind Fortress: The chosen unit gains the Indomitable Spirit (3+) special rule.\n10\tHyper Reflexes: The chosen unit gains +1 to Initiative (I) characteristic.\n11\tPossession: The chosen unit gains the Daemon Special rule.\n12\tChampion of Chaos: The chosen unit may select which of the Chaos Boons above they receive."
+   "text": "At the start of each Battle Round, you may select 1 Chaos Space Marine unit with this special rule. That unit may roll 2D6 on the Chaos Boon table below. That unit gains the listed benefit for the rest of the game. These effects do not stack if rolled again. If you roll a result you already have, you gain no Boon that Round:\n\n2D6\tResult\n2\tWarp Surge: The chosen unit gains +1 to its Movement (M) characteristic.\n3\tThird Eye: The chosen unit gains +1 to its Ballistic Skill (BS) characteristic.\n4\tPrecognition: The chosen unit gains +1 to its Weapon Skill (WS) characteristic.\n5\tIron Muscles: The chosen unit gains +1 to its Strength (S) characteristic.\n6\tLoping Grace: The chosen unit gains the Sprint (1) special rule. If they already have the Sprint (x) special rule, increase the value of X by 1.\n7\tUnnatural Resilience: The chosen unit gains +1 to its Toughness (T) characteristic.\n8\tBlood Rage: The chosen unit gains the Furious Charge special rule. If the unit already has the Furious Charge special rule, they instead gain +1 to their Attacks (A) characteristic.\n9\tMind Fortress: The chosen unit gains the Indomitable Spirit (3+) special rule.\n10\tHyper Reflexes: The chosen unit gains +1 to Initiative (I) characteristic.\n11\tPossession: The chosen unit gains the Daemon Special rule.\n12\tChampion of Chaos: The chosen unit may select which of the Chaos Boons above they receive.",
+   "text_markup": "At the start of each Battle Round, you may select 1 <rb>Chaos Space Marine</rb> unit with this special rule. That unit may roll 2D6 on the Chaos Boon table below. That unit gains the listed benefit for the rest of the game. These effects do not stack if rolled again. If you roll a result you already have, you gain no Boon that Round:\n\n2D6\tResult\n2\tWarp Surge: The chosen unit gains +1 to its Movement (M) characteristic.\n3\tThird Eye: The chosen unit gains +1 to its Ballistic Skill (BS) characteristic.\n4\tPrecognition: The chosen unit gains +1 to its Weapon Skill (WS) characteristic.\n5\tIron Muscles: The chosen unit gains +1 to its Strength (S) characteristic.\n6\tLoping Grace: The chosen unit gains the Sprint (1) special rule. If they already have the Sprint (x) special rule, increase the value of X by 1.\n7\tUnnatural Resilience: The chosen unit gains +1 to its Toughness (T) characteristic.\n8\tBlood Rage: The chosen unit gains the Furious Charge special rule. If the unit already has the Furious Charge special rule, they instead gain +1 to their Attacks (A) characteristic.\n9\tMind Fortress: The chosen unit gains the Indomitable Spirit (3+) special rule.\n10\tHyper Reflexes: The chosen unit gains +1 to Initiative (I) characteristic.\n11\tPossession: The chosen unit gains the Daemon Special rule.\n12\tChampion of Chaos: The chosen unit may select which of the Chaos Boons above they receive."
   },
   {
    "id": "codex/chaos_space_marines/special_rules/conversion",
@@ -317,11 +317,10 @@
     "universal_special_rules/sprint",
     "special_rules/pinning",
     "special_rules/blind",
-    "special_rules/concussive",
-    "universal_special_rules/bulky"
+    "special_rules/concussive"
    ],
-   "text": "Chaos Space Marine unit with this rule gain +1 to the charge roll in the Charge Phase against a Charge Target for each of the following conditions met (to a max of +4. This is not cumulative with bonuses from the Sprint (x) special rule):\n\n- The Charge Target is Pinned.\n- The Charge Target is affected by Blind.\n- The Charge Target is affected by Concussive.\n- The Charge Target is Falling Back after failing a Panic test.\n- The Charge Target has a lower Leadership (LD) characteristic than the charging Chaos Space Marine unit.\n- The Charging Chaos Space Marine unit has more models in their unit than the Charge Target.\n\n(Bulky (x) units count as X number of models each for determining this bonus).",
-   "text_markup": "<rb>Chaos Space Marine</rb> unit with this rule gain +1 to the charge roll in the Charge Phase against a Charge Target for each of the following conditions met (to a max of +4. This is not cumulative with bonuses from the Sprint (x) special rule):\n\n- The Charge Target is Pinned.\n- The Charge Target is affected by Blind.\n- The Charge Target is affected by Concussive.\n- The Charge Target is Falling Back after failing a Panic test.\n- The Charge Target has a lower Leadership (LD) characteristic than the charging <rb>Chaos Space Marine</rb> unit.\n- The Charging <rb>Chaos Space Marine</rb> unit has more models in their unit than the Charge Target.\n\n(Bulky (x) units count as X number of models each for determining this bonus)."
+   "text": "Chaos Space Marine unit with this rule gain +1 to the charge roll in the Charge Phase against a Charge Target for each of the following conditions met (to a max of +2. This is not cumulative with bonuses from the Sprint (x) special rule. If a unit has both Sprint or a bonus from Let the Galaxy Burn, use the highest):\n\n- The Charge Target is Pinned.\n- The Charge Target is affected by Blind.\n- The Charge Target is affected by Concussive.\n- The Charge Target is Falling Back after failing a Panic test.",
+   "text_markup": "<rb>Chaos Space Marine</rb> unit with this rule gain +1 to the charge roll in the Charge Phase against a Charge Target for each of the following conditions met (to a max of +2. This is not cumulative with bonuses from the Sprint (x) special rule. If a unit has both Sprint or a bonus from Let the Galaxy Burn, use the highest):\n\n- The Charge Target is Pinned.\n- The Charge Target is affected by Blind.\n- The Charge Target is affected by Concussive.\n- The Charge Target is Falling Back after failing a Panic test."
   },
   {
    "id": "codex/chaos_space_marines/special_rules/lord_discordant",
@@ -771,7 +770,7 @@
     "universal_special_rules/psyker",
     "universal_special_rules/deny_the_witch"
    ],
-   "text": "The Chaos Lord gains the Psyker (1) and Deny the Witch special rules.\n\n- The Sorcerer Lord may gain Psyker (2) for 10pts.\n- The Sorcerer Lord may exchange their Chainsword/Power Sword for a Force Sword, Force Axe or Force Stave for 5pts.",
+   "text": "The Chaos Lord gains the Psyker (1) and Deny the Witch special rules.\n\n- The Sorcerer Lord may gain Psyker (2) for 10pts.\n- The Sorcerer Lord may exchange their Chainsword/Power Sword for a Force Sword, Force Axe or Force Stave for 10pts.",
    "effects": {
     "rules": [
      {
@@ -829,7 +828,7 @@
       {
        "id": "force_sword",
        "name": "Force Sword",
-       "points": 5,
+       "points": 10,
        "pricing": "flat",
        "exchanges": [
         {
@@ -855,7 +854,7 @@
       {
        "id": "force_axe",
        "name": "Force Axe",
-       "points": 5,
+       "points": 10,
        "pricing": "flat",
        "exchanges": [
         {
@@ -881,7 +880,7 @@
       {
        "id": "force_stave",
        "name": "Force Stave",
-       "points": 5,
+       "points": 10,
        "pricing": "flat",
        "exchanges": [
         {
