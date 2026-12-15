@@ -1,5 +1,5 @@
 {
- "data_version": "0b1b61be29ac0282",
+ "data_version": "88221bf4e6fda59c",
  "format": 1,
  "faction": "imperial_guard",
  "special_rules": [
@@ -15,7 +15,7 @@
    "id": "codex/imperial_guard/special_rules/burrowing_assault",
    "name": "Burrowing Assault",
    "kind": "datasheet",
-   "page": 88,
+   "page": 91,
    "url": "https://longwarindex.app/special_rules/burrowing_assault/",
    "references": [
     "universal_special_rules/deep_strike",
@@ -28,9 +28,39 @@
    "id": "codex/imperial_guard/special_rules/catachan_poison",
    "name": "Catachan Poison",
    "kind": "weapon",
-   "page": 125,
+   "page": 128,
    "url": "https://longwarindex.app/special_rules/catachan_poison/",
    "text": "Wounds from this weapon are treated as Instant Death Wounds."
+  },
+  {
+   "id": "codex/imperial_guard/special_rules/cheating_death",
+   "name": "Cheating Death",
+   "kind": "warlord_trait",
+   "page": 49,
+   "url": "https://longwarindex.app/special_rules/cheating_death/",
+   "references": [
+    "universal_special_rules/battle_hardened"
+   ],
+   "text": "If this unit is your Warlord, it gains the Battle-Hardened special rule. In addition, the first time this unit would be slain and removed from play, it is not. Instead it remains on the Battlefield with D3 wounds remaining.",
+   "effects": {
+    "while_warlord": {
+     "rule_grants": [
+      {
+       "filters": [
+        {
+         "is_warlord": true
+        }
+       ],
+       "rule": {
+        "rule": "universal_special_rules/battle_hardened",
+        "name": "Battle-Hardened",
+        "url": "https://longwarindex.app/universal_special_rules/battle_hardened/"
+       },
+       "quote": "If this unit is your Warlord, it gains the Battle-Hardened special rule."
+      }
+     ]
+    }
+   }
   },
   {
    "id": "codex/imperial_guard/special_rules/combat_orders",
@@ -53,16 +83,65 @@
    "id": "codex/imperial_guard/special_rules/combined_fire",
    "name": "Combined Fire",
    "kind": "army",
-   "page": 21,
+   "page": 23,
    "url": "https://longwarindex.app/special_rules/combined_fire/",
    "text": "(Shooting Phase)\n\nIssue this order to one Imperial Guard Infantry or Transport unit when it declares a Shooting Attack in the Shooting Phase. That unit may re-roll hit rolls of 1 if the target of its attack was previously attacked that shooting phase by a friendly Imperial Guard Infantry or Transport unit.",
-   "text_markup": "(Shooting Phase)\n\nIssue this order to one <rb>Imperial Guard</rb> Infantry or <rb>Transport</rb> unit when it declares a Shooting Attack in the Shooting Phase. That unit may re-roll hit rolls of 1 if the target of its attack was previously attacked that shooting phase by a friendly <rb>Imperial Guard</rb> Infantry or <rb>Transport</rb> unit."
+   "text_markup": "(Shooting Phase)\n\nIssue this order to one <rb>Imperial Guard</rb> <bb>Infantry</bb> or <rb>Transport</rb> unit when it declares a Shooting Attack in the Shooting Phase. That unit may re-roll hit rolls of 1 if the target of its attack was previously attacked that shooting phase by a friendly <rb>Imperial Guard</rb> <bb>Infantry</bb> or <rb>Transport</rb> unit."
+  },
+  {
+   "id": "codex/imperial_guard/special_rules/commander_of_the_green_vipers",
+   "name": "Commander of the Green Vipers",
+   "kind": "warlord_trait",
+   "page": 47,
+   "url": "https://longwarindex.app/special_rules/commander_of_the_green_vipers/",
+   "references": [
+    "universal_special_rules/battle_hardened",
+    "universal_special_rules/last_stand"
+   ],
+   "text": "If this unit is your Warlord, all Catachan Devil units in your army gain the Battle-Hardened and Last Stand special rule.",
+   "text_markup": "If this unit is your Warlord, all <bb>Catachan Devil</bb> units in your army gain the Battle-Hardened and Last Stand special rule.",
+   "effects": {
+    "while_warlord": {
+     "rule_grants": [
+      {
+       "filters": [
+        {
+         "datasheet_names": [
+          "Catachan Devils"
+         ]
+        }
+       ],
+       "rule": {
+        "rule": "universal_special_rules/battle_hardened",
+        "name": "Battle-Hardened",
+        "url": "https://longwarindex.app/universal_special_rules/battle_hardened/"
+       },
+       "quote": "If this unit is your Warlord, all Catachan Devil units in your army gain the Battle-Hardened and Last Stand special rule."
+      },
+      {
+       "filters": [
+        {
+         "datasheet_names": [
+          "Catachan Devils"
+         ]
+        }
+       ],
+       "rule": {
+        "rule": "universal_special_rules/last_stand",
+        "name": "Last Stand",
+        "url": "https://longwarindex.app/universal_special_rules/last_stand/"
+       },
+       "quote": "If this unit is your Warlord, all Catachan Devil units in your army gain the Battle-Hardened and Last Stand special rule."
+      }
+     ]
+    }
+   }
   },
   {
    "id": "codex/imperial_guard/special_rules/communications_vehicle",
    "name": "Communications Vehicle",
    "kind": "datasheet",
-   "page": 84,
+   "page": 87,
    "url": "https://longwarindex.app/special_rules/communications_vehicle/",
    "references": [
     "codex/imperial_guard/special_rules/transport_armageddon_pattern_centaur_rsv"
@@ -83,7 +162,7 @@
    "id": "codex/imperial_guard/special_rules/compact",
    "name": "Compact",
    "kind": "datasheet",
-   "page": 100,
+   "page": 103,
    "url": "https://longwarindex.app/special_rules/compact_imperial_guard/",
    "references": [
     "universal_special_rules/bulky"
@@ -104,7 +183,7 @@
    "id": "codex/imperial_guard/special_rules/conscript_training",
    "name": "Conscript Training",
    "kind": "datasheet",
-   "page": 58,
+   "page": 61,
    "url": "https://longwarindex.app/special_rules/conscript_training/",
    "references": [
     "codex/imperial_guard/special_rules/combat_orders"
@@ -112,10 +191,91 @@
    "text": "This unit may only be issued Orders (see Combat Orders) if it has an attached Character unit."
   },
   {
+   "id": "codex/imperial_guard/special_rules/custodian_of_cadia",
+   "name": "Custodian of Cadia",
+   "kind": "warlord_trait",
+   "page": 44,
+   "url": "https://longwarindex.app/special_rules/custodian_of_cadia/",
+   "references": [
+    "universal_special_rules/hatred",
+    "universal_special_rules/stubborn"
+   ],
+   "text": "All Cadian Shock Troopers in your army gain the Hatred (Black Legion) special rule and the Stubborn special rule.",
+   "text_markup": "All <rb>Cadian Shock Troopers</rb> in your army gain the Hatred (Black Legion) special rule and the Stubborn special rule.",
+   "effects": {
+    "while_fielded": {
+     "rule_grants": [
+      {
+       "filters": [
+        {
+         "keywords": [
+          "Cadian Shock Troopers"
+         ]
+        }
+       ],
+       "rule": {
+        "rule": "universal_special_rules/hatred",
+        "name": "Hatred",
+        "param": "Black Legion",
+        "url": "https://longwarindex.app/universal_special_rules/hatred/"
+       },
+       "quote": "All Cadian Shock Troopers in your army gain the Hatred (Black Legion) special rule and the Stubborn special rule."
+      },
+      {
+       "filters": [
+        {
+         "keywords": [
+          "Cadian Shock Troopers"
+         ]
+        }
+       ],
+       "rule": {
+        "rule": "universal_special_rules/stubborn",
+        "name": "Stubborn",
+        "url": "https://longwarindex.app/universal_special_rules/stubborn/"
+       },
+       "quote": "All Cadian Shock Troopers in your army gain the Hatred (Black Legion) special rule and the Stubborn special rule."
+      },
+      {
+       "filters": [
+        {
+         "datasheet_names": [
+          "Kasrkin Shock Troopers"
+         ]
+        }
+       ],
+       "rule": {
+        "rule": "universal_special_rules/hatred",
+        "name": "Hatred",
+        "param": "Black Legion",
+        "url": "https://longwarindex.app/universal_special_rules/hatred/"
+       },
+       "quote": "All Cadian Shock Troopers in your army gain the Hatred (Black Legion) special rule and the Stubborn special rule."
+      },
+      {
+       "filters": [
+        {
+         "datasheet_names": [
+          "Kasrkin Shock Troopers"
+         ]
+        }
+       ],
+       "rule": {
+        "rule": "universal_special_rules/stubborn",
+        "name": "Stubborn",
+        "url": "https://longwarindex.app/universal_special_rules/stubborn/"
+       },
+       "quote": "All Cadian Shock Troopers in your army gain the Hatred (Black Legion) special rule and the Stubborn special rule."
+      }
+     ]
+    }
+   }
+  },
+  {
    "id": "codex/imperial_guard/special_rules/drill_platform",
    "name": "Drill Platform",
    "kind": "datasheet",
-   "page": 88,
+   "page": 91,
    "url": "https://longwarindex.app/special_rules/drill_platform/",
    "text": "This unit may not make any attacks in the Combat Phase unless there is a friendly Infantry unit within 3\" of this unit.",
    "text_markup": "This unit may not make any attacks in the Combat Phase unless there is a friendly <bb>Infantry</bb> unit within 3\" of this unit."
@@ -124,7 +284,7 @@
    "id": "codex/imperial_guard/special_rules/drop_marker",
    "name": "Drop Marker",
    "kind": "datasheet",
-   "page": 82,
+   "page": 85,
    "url": "https://longwarindex.app/special_rules/drop_marker/",
    "text": "Friendly Elysian Drop Troopers units that arrive from Deep Strike wholly within 12\" of a unit with this special rule do not scatter and automatically arrive on target."
   },
@@ -132,7 +292,7 @@
    "id": "codex/imperial_guard/special_rules/emplaced_automata",
    "name": "Emplaced Automata",
    "kind": "datasheet",
-   "page": 121,
+   "page": 124,
    "url": "https://longwarindex.app/special_rules/emplaced_automata_imperial_guard/",
    "references": [
     "special_rules/pinning"
@@ -151,7 +311,7 @@
    "id": "codex/imperial_guard/special_rules/execution",
    "name": "Execution",
    "kind": "datasheet",
-   "page": 70,
+   "page": 73,
    "url": "https://longwarindex.app/special_rules/execution_imperial_guard/",
    "references": [
     "special_rules/pinning"
@@ -162,7 +322,7 @@
    "id": "codex/imperial_guard/special_rules/explosive_failure",
    "name": "Explosive Failure",
    "kind": "datasheet",
-   "page": 65,
+   "page": 68,
    "url": "https://longwarindex.app/special_rules/explosive_failure/",
    "text": "If this unit fails a Panic test, it suffers D3 wound with no saves allowed. It is then considered to have passed the Panic test."
   },
@@ -170,7 +330,7 @@
    "id": "codex/imperial_guard/special_rules/faithful_jurgen",
    "name": "Faithful Jurgen",
    "kind": "datasheet",
-   "page": 50,
+   "page": 52,
    "url": "https://longwarindex.app/special_rules/faithful_jurgen/",
    "text": "While Jurgen is alive and part of the unit, the unit gains the following benefits:\n\n- The unit cannot be targeted by Psychic Powers or Psychic weapons.\n- Daemon and Psyker units within 12\" may not make Invulnerable saves.",
    "text_markup": "While Jurgen is alive and part of the unit, the unit gains the following benefits:\n\n- The unit cannot be targeted by Psychic Powers or Psychic weapons.\n- <rb>Daemon</rb> and <rb>Psyker</rb> units within 12\" may not make Invulnerable saves."
@@ -179,7 +339,7 @@
    "id": "codex/imperial_guard/special_rules/field_ambulance",
    "name": "Field Ambulance",
    "kind": "datasheet",
-   "page": 84,
+   "page": 87,
    "url": "https://longwarindex.app/special_rules/field_ambulance/",
    "references": [
     "codex/imperial_guard/special_rules/transport_armageddon_pattern_centaur_rsv",
@@ -201,7 +361,7 @@
    "id": "codex/imperial_guard/special_rules/field_piece",
    "name": "Field Piece",
    "kind": "datasheet",
-   "page": 78,
+   "page": 81,
    "url": "https://longwarindex.app/special_rules/field_piece_imperial_guard/",
    "text": "This unit may only embark on the Centaur Light Carrier and may only do so if the unit size is 1 model."
   },
@@ -209,7 +369,7 @@
    "id": "codex/imperial_guard/special_rules/fighting_a_shadow",
    "name": "Fighting a Shadow",
    "kind": "datasheet",
-   "page": 125,
+   "page": 128,
    "url": "https://longwarindex.app/special_rules/fighting_a_shadow/",
    "text": "At the end of your Opponent's Charge Phase, if there are no enemy units within 3\" of this model, you may remove it and place it anywhere on the board more than 6\" away from any enemy units."
   },
@@ -217,7 +377,7 @@
    "id": "codex/imperial_guard/special_rules/firing_deck",
    "name": "Firing Deck",
    "kind": "datasheet",
-   "page": 123,
+   "page": 126,
    "url": "https://longwarindex.app/special_rules/firing_deck_imperial_guard/",
    "references": [
     "universal_special_rules/assault_vehicle"
@@ -251,7 +411,7 @@
    "page": 7,
    "url": "https://longwarindex.app/special_rules/first_rank_fire_second_rank_fire/",
    "text": "(Shooting Phase)\n\nIssue this order to one Imperial Guard Infantry unit that has not yet made a shooting attack in your Shooting Phase. All Las Guns, Hot-Shot Las Guns, Autoguns and Shotguns the unit is equipped with become Assault 3 until the end of the phase. A unit that performs this Order cannot perform a Charge in the turn it receives it.",
-   "text_markup": "(Shooting Phase)\n\nIssue this order to one <rb>Imperial Guard</rb> Infantry unit that has not yet made a shooting attack in your Shooting Phase. All Las Guns, Hot-Shot Las Guns, Autoguns and Shotguns the unit is equipped with become Assault 3 until the end of the phase. A unit that performs this Order cannot perform a Charge in the turn it receives it."
+   "text_markup": "(Shooting Phase)\n\nIssue this order to one <rb>Imperial Guard</rb> <bb>Infantry</bb> unit that has not yet made a shooting attack in your Shooting Phase. All Las Guns, Hot-Shot Las Guns, Autoguns and Shotguns the unit is equipped with become Assault 3 until the end of the phase. A unit that performs this Order cannot perform a Charge in the turn it receives it."
   },
   {
    "id": "codex/imperial_guard/special_rules/fix_bayonet",
@@ -267,7 +427,7 @@
    "name": "Garrison",
    "datasheet": "Bastion",
    "kind": "datasheet",
-   "page": 127,
+   "page": 130,
    "url": "https://longwarindex.app/special_rules/garrison_bastion/",
    "text": "This model can garrison up to 22 Infantry models embarked within it. Models embarked within this Fortification may shoot in the shooting phase as normal, drawing all visibility and range from this unit's hull.",
    "text_markup": "This model can garrison up to 22 <bb>Infantry</bb> models embarked within it. Models embarked within this Fortification may shoot in the shooting phase as normal, drawing all visibility and range from this unit's hull.",
@@ -285,7 +445,7 @@
    "name": "Garrison",
    "datasheet": "Firestorm Redoubt",
    "kind": "datasheet",
-   "page": 130,
+   "page": 133,
    "url": "https://longwarindex.app/special_rules/garrison_firestorm_redoubt_imperial_guard/",
    "text": "This model can garrison up to 42 Infantry models embarked within it. Models embarked within this Fortification may shoot in the shooting phase as normal, drawing all visibility and range from this unit's hull.",
    "text_markup": "This model can garrison up to 42 <bb>Infantry</bb> models embarked within it. Models embarked within this Fortification may shoot in the shooting phase as normal, drawing all visibility and range from this unit's hull.",
@@ -302,7 +462,7 @@
    "id": "codex/imperial_guard/special_rules/hero_of_the_imperium",
    "name": "Hero of the Imperium",
    "kind": "datasheet",
-   "page": 50,
+   "page": 52,
    "url": "https://longwarindex.app/special_rules/hero_of_the_imperium/",
    "text": "At the start of your Movement Phase, if no other friendly units in your army can draw visibility to this unit, it must conduct a Fall Back Movement as if it failed a Panic test. The unit automatically rallies if any friendly units can draw visibility to it. If this unit flees from the battlefield, you score 1 VP. This unit may never be your Warlord.",
    "effects": {
@@ -315,7 +475,7 @@
    "id": "codex/imperial_guard/special_rules/hidden_entrances",
    "name": "Hidden Entrances",
    "kind": "datasheet",
-   "page": 127,
+   "page": 130,
    "url": "https://longwarindex.app/special_rules/hidden_entrances_imperial_guard/",
    "text": "When a unit with this special rule would be destroyed. Embarked units are not required to roll for models inside being slain (see Rule 10.2 in the core rules)."
   },
@@ -323,7 +483,7 @@
    "id": "codex/imperial_guard/special_rules/icarus_defences",
    "name": "Icarus Defences",
    "kind": "datasheet",
-   "page": 127,
+   "page": 130,
    "url": "https://longwarindex.app/special_rules/icarus_defences_imperial_guard/",
    "references": [
     "special_rules/skyfire"
@@ -365,7 +525,7 @@
    "id": "codex/imperial_guard/special_rules/inspiring_presence",
    "name": "Inspiring Presence",
    "kind": "datasheet",
-   "page": 53,
+   "page": 55,
    "url": "https://longwarindex.app/special_rules/inspiring_presence/",
    "text": "All friendly Imperial Guard units within 12\" may re-roll 1 dice when making a Pinning or Panic test."
   },
@@ -373,7 +533,7 @@
    "id": "codex/imperial_guard/special_rules/just_okay_at_the_sword",
    "name": "Just okay at the Sword",
    "kind": "datasheet",
-   "page": 50,
+   "page": 52,
    "url": "https://longwarindex.app/special_rules/just_okay_at_the_sword/",
    "references": [
     "special_rules/rending"
@@ -384,15 +544,48 @@
    "id": "codex/imperial_guard/special_rules/lord_commander_solar",
    "name": "Lord Commander Solar",
    "kind": "warlord_trait",
-   "page": 40,
+   "page": 42,
    "url": "https://longwarindex.app/special_rules/lord_commander_solar/",
    "text": "This unit does not have a set Warlord Trait. Instead, this unit may choose a Warlord trait from the Imperial Guard Warlord trait section at the beginning of each Battle Round."
+  },
+  {
+   "id": "codex/imperial_guard/special_rules/lord_of_the_cadian_8th",
+   "name": "Lord of the Cadian 8th",
+   "kind": "warlord_trait",
+   "page": 43,
+   "url": "https://longwarindex.app/special_rules/lord_of_the_cadian_8th/",
+   "references": [
+    "universal_special_rules/preferred_enemy"
+   ],
+   "text": "If this unit is in your army, Kasrkin Shock Trooper units in your army gain the Preferred Enemy special rule. In addition, all Cadian Shock Trooper units in your army automatically rally while this unit is alive on the field.",
+   "text_markup": "If this unit is in your army, <bb>Kasrkin Shock Trooper</bb> units in your army gain the Preferred Enemy special rule. In addition, all <rb>Cadian Shock Trooper</rb> units in your army automatically rally while this unit is alive on the field.",
+   "effects": {
+    "while_fielded": {
+     "rule_grants": [
+      {
+       "filters": [
+        {
+         "datasheet_names": [
+          "Kasrkin Shock Troopers"
+         ]
+        }
+       ],
+       "rule": {
+        "rule": "universal_special_rules/preferred_enemy",
+        "name": "Preferred Enemy",
+        "url": "https://longwarindex.app/universal_special_rules/preferred_enemy/"
+       },
+       "quote": "If this unit is in your army, Kasrkin Shock Trooper units in your army gain the Preferred Enemy special rule."
+      }
+     ]
+    }
+   }
   },
   {
    "id": "codex/imperial_guard/special_rules/morale_officer",
    "name": "Morale Officer",
    "kind": "datasheet",
-   "page": 70,
+   "page": 73,
    "url": "https://longwarindex.app/special_rules/morale_officer_imperial_guard/",
    "references": [
     "universal_special_rules/stubborn"
@@ -412,7 +605,7 @@
    "id": "codex/imperial_guard/special_rules/motive_engine",
    "name": "Motive Engine",
    "kind": "datasheet",
-   "page": 96,
+   "page": 99,
    "url": "https://longwarindex.app/special_rules/motive_engine/",
    "text": "This unit has +2\" to its Movement (M) characteristic.",
    "effects": {
@@ -430,14 +623,14 @@
    "kind": "army",
    "page": 7,
    "url": "https://longwarindex.app/special_rules/move_move_move/",
-   "text": "(Movement Phase)\n\nIssue this order to one Imperial Guard Infantry unit when it declares it will make an Advance Move. The unit automatically adds 6\" to its Movement (M) characteristic instead of its Initiative (I) characteristic.",
-   "text_markup": "(Movement Phase)\n\nIssue this order to one <rb>Imperial Guard</rb> Infantry unit when it declares it will make an Advance Move. The unit automatically adds 6\" to its Movement (M) characteristic instead of its Initiative (I) characteristic."
+   "text": "(Movement Phase)\n\nIssue this order to one Imperial Guard Infantry or Cavalry unit when it declares it will make an Advance Move. The unit automatically adds 6\" to its Movement (M) characteristic instead of its Initiative (I) characteristic.",
+   "text_markup": "(Movement Phase)\n\nIssue this order to one <rb>Imperial Guard</rb> <bb>Infantry</bb> or <bb>Cavalry</bb> unit when it declares it will make an Advance Move. The unit automatically adds 6\" to its Movement (M) characteristic instead of its Initiative (I) characteristic."
   },
   {
    "id": "codex/imperial_guard/special_rules/nork_deddog",
    "name": "Nork Deddog",
    "kind": "datasheet",
-   "page": 32,
+   "page": 34,
    "url": "https://longwarindex.app/special_rules/nork_deddog/",
    "text": "A unit with this upgrade replaces their Ogryn Bodyguard with Nork Deddog. The Nork Deddog model gains +1 to its Weapon Skill (WS), Wounds (W), Attacks and Leadership (LD) characteristics."
   },
@@ -445,7 +638,7 @@
    "id": "codex/imperial_guard/special_rules/not_while_one_man_lives",
    "name": "Not While One Man Lives!",
    "kind": "datasheet",
-   "page": 64,
+   "page": 67,
    "url": "https://longwarindex.app/special_rules/not_while_one_man_lives/",
    "text": "All models in this count as being equipped with a Standard.",
    "effects": {
@@ -474,7 +667,7 @@
    "id": "codex/imperial_guard/allegiances/armageddon_steel_legion",
    "name": "Allegiance: Armageddon Steel Legion",
    "kind": "allegiance",
-   "page": 26,
+   "page": 28,
    "url": "https://longwarindex.app/allegiances/armageddon_steel_legion/",
    "references": [
     "special_rules/linked"
@@ -486,7 +679,7 @@
    "id": "codex/imperial_guard/allegiances/attilan_rough_riders",
    "name": "Allegiance: Attilan Rough Riders",
    "kind": "allegiance",
-   "page": 28,
+   "page": 30,
    "url": "https://longwarindex.app/allegiances/attilan_rough_riders/",
    "references": [
     "universal_special_rules/sudden_strike"
@@ -498,7 +691,7 @@
    "id": "codex/imperial_guard/allegiances/cadian_shock_troopers",
    "name": "Allegiance: Cadian Shock Troopers",
    "kind": "allegiance",
-   "page": 26,
+   "page": 28,
    "url": "https://longwarindex.app/allegiances/cadian_shock_troopers/",
    "references": [
     "universal_special_rules/preferred_enemy"
@@ -510,7 +703,7 @@
    "id": "codex/imperial_guard/allegiances/catachan_jungle_fighters",
    "name": "Allegiance: Catachan Jungle Fighters",
    "kind": "allegiance",
-   "page": 27,
+   "page": 29,
    "url": "https://longwarindex.app/allegiances/catachan_jungle_fighters/",
    "text": "All Imperial Guard units in your army replace the [Regiment] keyword with the Catachan Jungle Fighters keyword. Units with the Catachan Jungle Fighters keyword in your army gain the following special rules:\n\n- Trap Makers: During deployment, you may place D3 Trap Markers on the board anywhere outside of your opponent's Deployment Zone. All Terrain, including open Terrain within 6\" of the Trap Marker is treated as Dangerous Terrain.\n- Preferred Doctrine: If your army is not using the Infantry Company Rite of War (See Rites of War section) you do not gain the first listed benefit under the Rite of War. You may not take the Tempestus Drop Force Rite of War.",
    "text_markup": "All <rb>Imperial Guard</rb> units in your army replace the <rb>[Regiment]</rb> keyword with the <rb>Catachan Jungle Fighters</rb> keyword. Units with the <rb>Catachan Jungle Fighters</rb> keyword in your army gain the following special rules:\n\n- Trap Makers: During deployment, you may place D3 Trap Markers on the board anywhere outside of your opponent's Deployment Zone. All Terrain, including open Terrain within 6\" of the Trap Marker is treated as Dangerous Terrain.\n- Preferred Doctrine: If your army is not using the Infantry Company Rite of War (See Rites of War section) you do not gain the first listed benefit under the Rite of War. You may not take the Tempestus Drop Force Rite of War."
@@ -519,7 +712,7 @@
    "id": "codex/imperial_guard/allegiances/death_korp_of_krieg",
    "name": "Allegiance: Death Korp of Krieg",
    "kind": "allegiance",
-   "page": 27,
+   "page": 29,
    "url": "https://longwarindex.app/allegiances/death_korp_of_krieg/",
    "references": [
     "universal_special_rules/zealot"
@@ -531,7 +724,7 @@
    "id": "codex/imperial_guard/allegiances/elysian_drop_troops",
    "name": "Allegiance: Elysian Drop Troops",
    "kind": "allegiance",
-   "page": 27,
+   "page": 29,
    "url": "https://longwarindex.app/allegiances/elysian_drop_troops/",
    "text": "All Imperial Guard units in your army replace the [Regiment] keyword with the Elysian Drop Troops keyword. Units with the Elysian Drop Troops keyword in your army gain the following special rules:\n\n- Screened Drop: During the first battle round, all Elysian Drop Troops Infantry units gain a 4+ Cover Save. In addition, half of your units in reserve that have the Elysian Drop Troops Keyword may arrive during the first battle round.\n- Preferred Doctrine: If your army is not using the Airborne Company Rite of War (See Rites of War section) you do not gain the first listed benefit under the Rite of War. You may not take the Tempestus Drop Force Rite of War.",
    "text_markup": "All <rb>Imperial Guard</rb> units in your army replace the <rb>[Regiment]</rb> keyword with the <rb>Elysian Drop Troops</rb> keyword. Units with the <rb>Elysian Drop Troops</rb> keyword in your army gain the following special rules:\n\n- Screened Drop: During the first battle round, all Elysian Drop Troops Infantry units gain a 4+ Cover Save. In addition, half of your units in reserve that have the Elysian Drop Troops Keyword may arrive during the first battle round.\n- Preferred Doctrine: If your army is not using the Airborne Company Rite of War (See Rites of War section) you do not gain the first listed benefit under the Rite of War. You may not take the Tempestus Drop Force Rite of War."
@@ -540,7 +733,7 @@
    "id": "codex/imperial_guard/allegiances/mordian_iron_guard",
    "name": "Allegiance: Mordian Iron Guard",
    "kind": "allegiance",
-   "page": 27,
+   "page": 29,
    "url": "https://longwarindex.app/allegiances/mordian_iron_guard/",
    "references": [
     "universal_special_rules/stubborn"
@@ -552,7 +745,7 @@
    "id": "codex/imperial_guard/allegiances/savlar_chem_dogs",
    "name": "Allegiance: Savlar Chem Dogs",
    "kind": "allegiance",
-   "page": 28,
+   "page": 30,
    "url": "https://longwarindex.app/allegiances/savlar_chem_dogs/",
    "text": "All Imperial Guard units in your army replace the [Regiment] keyword with the Savlar Chem Dogs keyword. Units with the Savlar Chem Dogs keyword in your army gain the following special rules:\n\n- Chemical Mental Boosters: Savlar Chem Dogs units only make Panic tests in the Shooting Phase after suffering 50% casualties.\n- Penal Battalions: All units in your army gain the Expendable Keyword. Your army must include at least 2 units of Penal Squads.",
    "text_markup": "All <rb>Imperial Guard</rb> units in your army replace the <rb>[Regiment]</rb> keyword with the <rb>Savlar Chem Dogs</rb> keyword. Units with the <rb>Savlar Chem Dogs</rb> keyword in your army gain the following special rules:\n\n- Chemical Mental Boosters: Savlar Chem Dogs units only make Panic tests in the Shooting Phase after suffering 50% casualties.\n- Penal Battalions: All units in your army gain the <rb>Expendable</rb> Keyword. Your army must include at least 2 units of <bb>Penal Squads</bb>."
@@ -561,7 +754,7 @@
    "id": "codex/imperial_guard/allegiances/tallarn_desert_fighters",
    "name": "Allegiance: Tallarn Desert Fighters",
    "kind": "allegiance",
-   "page": 27,
+   "page": 29,
    "url": "https://longwarindex.app/allegiances/tallarn_desert_fighters/",
    "references": [
     "universal_special_rules/hit_and_run"
@@ -573,7 +766,7 @@
    "id": "codex/imperial_guard/allegiances/tanith_first_and_only",
    "name": "Allegiance: Tanith First & Only",
    "kind": "allegiance",
-   "page": 28,
+   "page": 30,
    "url": "https://longwarindex.app/allegiances/tanith_first_and_only/",
    "references": [
     "universal_special_rules/skirmisher"
@@ -585,7 +778,7 @@
    "id": "codex/imperial_guard/allegiances/unremembered_regiment",
    "name": "Allegiance: Unremembered Regiment",
    "kind": "allegiance",
-   "page": 26,
+   "page": 28,
    "url": "https://longwarindex.app/allegiances/unremembered_regiment/",
    "references": [
     "universal_special_rules/scout",
@@ -601,20 +794,20 @@
    "id": "codex/imperial_guard/allegiances/valhallan_ice_warriors",
    "name": "Allegiance: Valhallan Ice Warriors",
    "kind": "allegiance",
-   "page": 28,
+   "page": 30,
    "url": "https://longwarindex.app/allegiances/valhallan_ice_warriors/",
    "references": [
     "special_rules/pinning",
     "universal_special_rules/preferred_enemy"
    ],
-   "text": "All Imperial Guard units in your army replace the [Regiment] keyword with the Valhallan Ice Warriors keyword. Units with the Valhallan Ice Warriors keyword in your army gain the following special rules:\n\n- Against the Odds: Valhallan Ice Warrior units do not suffer Movement Penalties in their next Movement Phase from Going to Ground or being Pinned. In addition, they gain the Preferred Enemy (Orks) special rule.\n- Preferred Doctrine: If your army is not using the Artillery Company Rite of War (See Rites of War section) you do not gain the first listed benefit under the Rite of War. You may not take the Tempestus Drop Force Rite of War.",
-   "text_markup": "All <rb>Imperial Guard</rb> units in your army replace the <rb>[Regiment]</rb> keyword with the <rb>Valhallan Ice Warriors</rb> keyword. Units with the <rb>Valhallan Ice Warriors</rb> keyword in your army gain the following special rules:\n\n- Against the Odds: Valhallan Ice Warrior units do not suffer Movement Penalties in their next Movement Phase from Going to Ground or being Pinned. In addition, they gain the Preferred Enemy (Orks) special rule.\n- Preferred Doctrine: If your army is not using the Artillery Company Rite of War (See Rites of War section) you do not gain the first listed benefit under the Rite of War. You may not take the Tempestus Drop Force Rite of War."
+   "text": "All Imperial Guard units in your army replace the [Regiment] keyword with the Valhallan Ice Warriors keyword. Units with the Valhallan Ice Warriors keyword in your army gain the following special rules:\n\n- Against the Odds: Valhallan Ice Warrior units may go \"Go to Ground\" but are not Pinned when they do so. In addition, they gain the Preferred Enemy (Orks) special rule.\n- Preferred Doctrine: If your army is not using the Artillery Company Rite of War (See Rites of War section) you do not gain the first listed benefit under the Rite of War. You may not take the Tempestus Drop Force Rite of War.",
+   "text_markup": "All <rb>Imperial Guard</rb> units in your army replace the <rb>[Regiment]</rb> keyword with the <rb>Valhallan Ice Warriors</rb> keyword. Units with the <rb>Valhallan Ice Warriors</rb> keyword in your army gain the following special rules:\n\n- Against the Odds: <rb>Valhallan Ice Warrior</rb> units may go \"Go to Ground\" but are not Pinned when they do so. In addition, they gain the Preferred Enemy (Orks) special rule.\n- Preferred Doctrine: If your army is not using the Artillery Company Rite of War (See Rites of War section) you do not gain the first listed benefit under the Rite of War. You may not take the Tempestus Drop Force Rite of War."
   },
   {
    "id": "codex/imperial_guard/allegiances/vostroyan_first_born",
    "name": "Allegiance: Vostroyan First Born",
    "kind": "allegiance",
-   "page": 28,
+   "page": 30,
    "url": "https://longwarindex.app/allegiances/vostroyan_first_born/",
    "references": [
     "codex/imperial_guard/special_rules/officer"
@@ -623,10 +816,22 @@
    "text_markup": "All <rb>Imperial Guard</rb> units in your army replace the <rb>[Regiment]</rb> keyword with the <rb>Vostroyan First Born</rb> keyword. Units with the <rb>Vostroyan First Born</rb> keyword in your army gain the following special rules:\n\n- Heirloom Weapons: All Vostroyan First Born units increase the Strength of their Las Guns and Las Pistols by 1.\n- Classist Soldiery: During the first battle round, units with the Officer special rule do not generate any Command Points."
   },
   {
+   "id": "codex/imperial_guard/special_rules/old_grudges",
+   "name": "Old Grudges",
+   "kind": "warlord_trait",
+   "page": 45,
+   "url": "https://longwarindex.app/special_rules/old_grudges/",
+   "references": [
+    "universal_special_rules/preferred_enemy",
+    "universal_special_rules/hatred"
+   ],
+   "text": "If this unit is your Warlord, you may select a single enemy unit in your opponents army. Your Warlord gains the Preferred Enemy and Hatred special rules when attacking the designated unit."
+  },
+  {
    "id": "codex/imperial_guard/special_rules/overburdened_engine",
    "name": "Overburdened Engine",
    "kind": "datasheet",
-   "page": 112,
+   "page": 115,
    "url": "https://longwarindex.app/special_rules/overburdened_engine_imperial_guard/",
    "text": "When this unit suffers a Crew Injured Result, instead of halving this models Movement (M) characteristic, it is instead reduced to 2\"."
   },
@@ -635,7 +840,7 @@
    "name": "Psyker Attache",
    "datasheet": "Company Command Squad",
    "kind": "datasheet",
-   "page": 32,
+   "page": 34,
    "url": "https://longwarindex.app/special_rules/psyker_attache_company_command_squad/",
    "references": [
     "universal_special_rules/psyker"
@@ -658,7 +863,7 @@
    "name": "Psyker Attache",
    "datasheet": "Scion Command Squad",
    "kind": "datasheet",
-   "page": 35,
+   "page": 37,
    "url": "https://longwarindex.app/special_rules/psyker_attache_scion_command_squad/",
    "references": [
     "universal_special_rules/psyker"
@@ -685,7 +890,7 @@
    "name": "Regimental Adjustments",
    "datasheet": "Artillery Section",
    "kind": "datasheet",
-   "page": 68,
+   "page": 71,
    "url": "https://longwarindex.app/special_rules/regimental_adjustments_artillery_section/",
    "text": "The following adjustments apply based on the Regiment selected under the Allegiance section.\n\nDeath Corp of Krieg:\n\n- You may replace Field Battery with Krieg Field Battery."
   },
@@ -694,7 +899,7 @@
    "name": "Regimental Adjustments",
    "datasheet": "Command Section",
    "kind": "datasheet",
-   "page": 31,
+   "page": 33,
    "url": "https://longwarindex.app/special_rules/regimental_adjustments_command_section/",
    "references": [
     "codex/imperial_guard/allegiances/cadian_shock_troopers",
@@ -711,7 +916,7 @@
    "name": "Regimental Adjustments",
    "datasheet": "Infantry Section",
    "kind": "datasheet",
-   "page": 54,
+   "page": 57,
    "url": "https://longwarindex.app/special_rules/regimental_adjustments_infantry_section/",
    "text": "The following adjustments apply based on the Regiment selected under the Allegiance section.\n\nDeath Corp of Krieg:\n\n- Replace Guardsmen Squads with Krieg Grenadier Squads.\n- Replace Special Weapons Squads with Krieg Combat Engineer Squad.\n\nSavlar Chem Dogs:\n\n- Replace Guardsmen Squads with Penal Squads.\n\nAttilan Rough Riders:\n\n- Replace Guardsmen Squads with Attilan Rough Riders."
   },
@@ -720,7 +925,7 @@
    "name": "Regimental Adjustments",
    "datasheet": "Recon Section",
    "kind": "datasheet",
-   "page": 93,
+   "page": 96,
    "url": "https://longwarindex.app/special_rules/regimental_adjustments_recon_section/",
    "references": [
     "codex/imperial_guard/allegiances/elysian_drop_troops",
@@ -730,10 +935,23 @@
    "text": "The following adjustments apply based on the Regiment selected under the Allegiance section.\n\nElysian Drop Troopers:\n\n- Replace the Salamander Scout Tanks with Tauros.\n- Replace Hell Hound Assault Tank with Cyclops Demolition Vehicles.\n- You may not take Griffon Mortar Carriers.\n\nDeath Korp of Krieg:\n\n- Replace Rough Rider Squad with Death Riders.\n\nTallarn Desert Fighters:\n\n- Replace Rough Rider Squad with Mukaali Riders."
   },
   {
+   "id": "codex/imperial_guard/special_rules/respect_the_old_man",
+   "name": "Respect the Old Man",
+   "kind": "warlord_trait",
+   "page": 46,
+   "url": "https://longwarindex.app/special_rules/respect_the_old_man/",
+   "text": "This unit must be your Warlord if they are in your army. This unit and any attached unit never lose combat and treat all lost combats as a tied combat instead.",
+   "effects": {
+    "list_building": {
+     "mandates_warlord": true
+    }
+   }
+  },
+  {
    "id": "codex/imperial_guard/special_rules/salamander_command",
    "name": "Salamander Command",
    "kind": "datasheet",
-   "page": 96,
+   "page": 99,
    "url": "https://longwarindex.app/special_rules/salamander_command/",
    "references": [
     "codex/imperial_guard/special_rules/officer"
@@ -744,7 +962,7 @@
    "id": "codex/imperial_guard/special_rules/scholar_drilled",
    "name": "Scholar Drilled",
    "kind": "datasheet",
-   "page": 76,
+   "page": 79,
    "url": "https://longwarindex.app/special_rules/scholar_drilled/",
    "references": [
     "codex/imperial_guard/special_rules/combat_orders"
@@ -764,15 +982,24 @@
    "id": "codex/imperial_guard/special_rules/self_driving_targeting",
    "name": "Self-Driving Targeting",
    "kind": "datasheet",
-   "page": 100,
+   "page": 103,
    "url": "https://longwarindex.app/special_rules/self_driving_targeting_imperial_guard/",
    "text": "After deployment, each model in this unit is treated as its own separate unit. A unit with this special rule may never contest or hold an objective. This unit does not count for scoring objectives when it is slain and removed from play."
+  },
+  {
+   "id": "codex/imperial_guard/special_rules/send_in_the_next_wave",
+   "name": "Send in the Next Wave!",
+   "kind": "warlord_trait",
+   "page": 51,
+   "url": "https://longwarindex.app/special_rules/send_in_the_next_wave/",
+   "text": "If this unit is your Warlord, at the start of your Movement Phase, you can select up to 2 Conscript or Guardsmen Squad unit in your army within 12\" of this unit. The selected unit regains D3+1 slain models.",
+   "text_markup": "If this unit is your Warlord, at the start of your Movement Phase, you can select up to 2 <bb>Conscript</bb> or <bb>Guardsmen Squad</bb> unit in your army within 12\" of this unit. The selected unit regains D3+1 slain models."
   },
   {
    "id": "codex/imperial_guard/special_rules/sergeant_harker",
    "name": "Sergeant Harker",
    "kind": "datasheet",
-   "page": 61,
+   "page": 64,
    "url": "https://longwarindex.app/special_rules/sergeant_harker/",
    "text": "A unit which upgrades its Sergeant to be Sergeant Harker exchanges their Shotgun and Chainsword for a Heavy Bolter, Close Combat Weapon and Bionics. The units Sergeant model gains +1 to its Weapon Skill (WS), Ballistic Skill (BS), Strength (S), Wounds (W) and Leadership (LD) characteristics."
   },
@@ -780,7 +1007,7 @@
    "id": "codex/imperial_guard/special_rules/stalling_machine_spirit",
    "name": "Stalling Machine Spirit",
    "kind": "datasheet",
-   "page": 116,
+   "page": 119,
    "url": "https://longwarindex.app/special_rules/stalling_machine_spirit/",
    "text": "Each time this unit attempts to perform a Retreat Move in the Movement Phase, it must perform a Leadership test. If the test is failed, the unit may not perform the move and must remain stationary that Movement Phase. If the test is passed, the unit may perform the Retreat Move as normal."
   },
@@ -788,7 +1015,7 @@
    "id": "codex/imperial_guard/special_rules/suicide_unit",
    "name": "Suicide Unit",
    "kind": "datasheet",
-   "page": 100,
+   "page": 103,
    "url": "https://longwarindex.app/special_rules/suicide_unit_imperial_guard/",
    "text": "All attacks from this unit in the Combat Phase, automatically hit. After a model with this special rule has made all of its attacks in the Combat Phase, it is removed from play. When this unit would be slain and removed in play in the Shooting Phase or Charge Phase, all units within 6\" of this model are hit with 6 automatic hits resolved using the Cyclops Demolitions weapon."
   },
@@ -796,7 +1023,7 @@
    "id": "codex/imperial_guard/special_rules/supreme_commander",
    "name": "Supreme Commander",
    "kind": "datasheet",
-   "page": 40,
+   "page": 42,
    "url": "https://longwarindex.app/special_rules/supreme_commander/",
    "text": "If this unit is slain, your opponent gains 1 Victory Point. This unit can be included in any Imperial Guard army regardless of Allegiance.",
    "effects": {
@@ -809,7 +1036,7 @@
    "id": "codex/imperial_guard/special_rules/sworn_protector",
    "name": "Sworn Protector",
    "kind": "datasheet",
-   "page": 41,
+   "page": 43,
    "url": "https://longwarindex.app/special_rules/sworn_protector/",
    "references": [
     "special_rules/precision_hits"
@@ -820,19 +1047,19 @@
    "id": "codex/imperial_guard/special_rules/take_aim",
    "name": "Take Aim!",
    "kind": "army",
-   "page": 23,
+   "page": 25,
    "url": "https://longwarindex.app/special_rules/take_aim/",
    "references": [
     "universal_special_rules/tank_hunters"
    ],
    "text": "(Shooting Phase)\n\nIssue this order to one Imperial Guard Vehicle or Walker unit when it declares a Shooting Attack in the Shooting Phase. The unit that receives this order gains the Tank Hunter special rule until the end of the phase.",
-   "text_markup": "(Shooting Phase)\n\nIssue this order to one <rb>Imperial Guard</rb> Vehicle or Walker unit when it declares a Shooting Attack in the Shooting Phase. The unit that receives this order gains the Tank Hunter special rule until the end of the phase."
+   "text_markup": "(Shooting Phase)\n\nIssue this order to one <rb>Imperial Guard</rb> <bb>Vehicle</bb> or <bb>Walker</bb> unit when it declares a Shooting Attack in the Shooting Phase. The unit that receives this order gains the Tank Hunter special rule until the end of the phase."
   },
   {
    "id": "codex/imperial_guard/special_rules/the_legend_of_sly_marbo",
    "name": "The Legend of Sly Marbo",
    "kind": "datasheet",
-   "page": 125,
+   "page": 128,
    "url": "https://longwarindex.app/special_rules/the_legend_of_sly_marbo/",
    "text": "This unit automatically passes Pinning and Panic tests. This unit has a 4+ Invulnerable save. This unit cannot attach to any units.",
    "effects": {
@@ -843,7 +1070,7 @@
    "id": "codex/imperial_guard/special_rules/the_right_hand",
    "name": "The Right Hand",
    "kind": "datasheet",
-   "page": 52,
+   "page": 54,
    "url": "https://longwarindex.app/special_rules/the_right_hand/",
    "references": [
     "universal_special_rules/furious_charge",
@@ -853,10 +1080,28 @@
    "text": "Any Company Command Squad or Platoon Command Squad can be declared as the Right Hand. Thenia Graves is attached to that unit during deployment. This unit and its attached unit gain the Furious Charge and Hatred special rules. However, both Thenia and the command squad lose the Character special rule."
   },
   {
+   "id": "codex/imperial_guard/special_rules/the_tigers_feint",
+   "name": "The Tiger's Feint",
+   "kind": "warlord_trait",
+   "page": 56,
+   "url": "https://longwarindex.app/special_rules/the_tigers_feint/",
+   "text": "If this unit is your Warlord, at the end of your Shooting Phase, you can select a single friendly Vehicle or Walker type unit on the battlefield. That unit can either immediately Set to Smoke or perform a 6\" Normal Move.",
+   "text_markup": "If this unit is your Warlord, at the end of your Shooting Phase, you can select a single friendly <bb>Vehicle</bb> or <bb>Walker</bb> type unit on the battlefield. That unit can either immediately Set to Smoke or perform a 6\" Normal Move."
+  },
+  {
+   "id": "codex/imperial_guard/special_rules/thrice_dead_never_slain",
+   "name": "Thrice Dead, Never Slain",
+   "kind": "warlord_trait",
+   "page": 48,
+   "url": "https://longwarindex.app/special_rules/thrice_dead_never_slain/",
+   "text": "If this unit is your Warlord, up to 3 times per game, when this model would be slain and removed from play, do not. Instead, immediately return this model to the battlefield, in coherency or attached to a friendly Death Korp of Krieg Infantry unit with no wounds allocated to it. This unit does not count for VP unless it has been slain 4 times.",
+   "text_markup": "If this unit is your Warlord, up to 3 times per game, when this model would be slain and removed from play, do not. Instead, immediately return this model to the battlefield, in coherency or attached to a friendly <rb>Death Korp of Krieg</rb> <bb>Infantry</bb> unit with no wounds allocated to it. This unit does not count for VP unless it has been slain 4 times."
+  },
+  {
    "id": "codex/imperial_guard/special_rules/tight_quarters",
    "name": "Tight Quarters",
    "kind": "datasheet",
-   "page": 32,
+   "page": 34,
    "url": "https://longwarindex.app/special_rules/tight_quarters/",
    "text": "A unit that includes an Ogryn Bodyguard model may not embark on Transports.",
    "text_markup": "A unit that includes an Ogryn Bodyguard model may not embark on <rb>Transports</rb>."
@@ -865,7 +1110,7 @@
    "id": "codex/imperial_guard/special_rules/tracked_automata",
    "name": "Tracked Automata",
    "kind": "datasheet",
-   "page": 100,
+   "page": 103,
    "url": "https://longwarindex.app/special_rules/tracked_automata_imperial_guard/",
    "references": [
     "special_rules/pinning"
@@ -885,7 +1130,7 @@
    "name": "Transport",
    "datasheet": "Armageddon Pattern Centaur RSV",
    "kind": "datasheet",
-   "page": 84,
+   "page": 87,
    "url": "https://longwarindex.app/special_rules/transport_armageddon_pattern_centaur_rsv/",
    "text": "This model can transport 12 Infantry models within it.",
    "text_markup": "This model can transport 12 <bb>Infantry</bb> models within it.",
@@ -904,7 +1149,7 @@
    "name": "Transport",
    "datasheet": "Centaur Light Carrier",
    "kind": "datasheet",
-   "page": 86,
+   "page": 89,
    "url": "https://longwarindex.app/special_rules/transport_centaur_light_carrier_imperial_guard/",
    "text": "This model can transport 6 Infantry models within it or 1 Field Battery / Krieg Field Battery / Earthshaker Carriage model.",
    "text_markup": "This model can transport 6 <bb>Infantry</bb> models within it or <bb>1 Field Battery / Krieg Field Battery / Earthshaker Carriage</bb> model.",
@@ -939,7 +1184,7 @@
    "name": "Transport",
    "datasheet": "Chimera APC",
    "kind": "datasheet",
-   "page": 83,
+   "page": 86,
    "url": "https://longwarindex.app/special_rules/transport_chimera_apc_imperial_guard/",
    "text": "This model can transport 12 Infantry models within it.",
    "text_markup": "This model can transport 12 <bb>Infantry</bb> models within it.",
@@ -958,7 +1203,7 @@
    "name": "Transport",
    "datasheet": "Gorgon Transport",
    "kind": "datasheet",
-   "page": 87,
+   "page": 90,
    "url": "https://longwarindex.app/special_rules/transport_gorgon_transport/",
    "text": "This model can transport 32 Infantry models within it.",
    "text_markup": "This model can transport 32 <bb>Infantry</bb> models within it.",
@@ -977,7 +1222,7 @@
    "name": "Transport",
    "datasheet": "Taurox Armoured Car",
    "kind": "datasheet",
-   "page": 85,
+   "page": 88,
    "url": "https://longwarindex.app/special_rules/transport_taurox_armoured_car_imperial_guard/",
    "text": "This model can transport 6 Infantry models within it.",
    "text_markup": "This model can transport 6 <bb>Infantry</bb> models within it.",
@@ -996,7 +1241,7 @@
    "name": "Transport",
    "datasheet": "Taurox Prime Armoured Car",
    "kind": "datasheet",
-   "page": 77,
+   "page": 80,
    "url": "https://longwarindex.app/special_rules/transport_taurox_prime_armoured_car_imperial_guard/",
    "text": "This model can transport 6 Infantry models within it.",
    "effects": {
@@ -1014,7 +1259,7 @@
    "name": "Transport",
    "datasheet": "Valkyrie Dropship",
    "kind": "datasheet",
-   "page": 90,
+   "page": 93,
    "url": "https://longwarindex.app/special_rules/transport_valkyrie_dropship_imperial_guard/",
    "text": "This model can transport 12 Infantry models within it.",
    "text_markup": "This model can transport 12 <bb>Infantry</bb> models within it.",
@@ -1032,7 +1277,7 @@
    "id": "codex/imperial_guard/special_rules/unluckiest_man_in_the_imperium",
    "name": "(Un)luckiest man in the Imperium",
    "kind": "datasheet",
-   "page": 50,
+   "page": 52,
    "url": "https://longwarindex.app/special_rules/unluckiest_man_in_the_imperium/",
    "text": "Commissar Ciaphas Cain has a 2+ Invulnerable save in the Charge & Combat Phase. Sadly, Jurgen doesn't."
   },
@@ -1040,7 +1285,7 @@
    "id": "codex/imperial_guard/special_rules/veteran_training",
    "name": "Veteran Training",
    "kind": "datasheet",
-   "page": 56,
+   "page": 59,
    "url": "https://longwarindex.app/special_rules/veteran_training/",
    "references": [
     "codex/imperial_guard/special_rules/combat_orders",
@@ -1189,7 +1434,7 @@
    "id": "codex/imperial_guard/special_rules/weapon_battery",
    "name": "Weapon Battery",
    "kind": "datasheet",
-   "page": 121,
+   "page": 124,
    "url": "https://longwarindex.app/special_rules/weapon_battery_imperial_guard/",
    "text": "For each unit in your army with this special rule, you may include 2 additional units with the Tarantula Battery keyword in your army without taking up a Force Organization Slot.",
    "effects": {

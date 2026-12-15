@@ -1,5 +1,5 @@
 {
- "data_version": "dcab58c0ba09d57b",
+ "data_version": "9d97bdf1992f0c76",
  "format": 1,
  "faction": "imperial_guard",
  "codex": {
@@ -52,7 +52,7 @@
   ],
   "allies": {
    "printed": "The following factions listed in keywords may be taken as allies in an allied detachment if your battle plan allows the use of allied detachments:",
-   "page": 30,
+   "page": 32,
    "url": "https://longwarindex.app/allies/imperial_guard_allies/",
    "factions": [
     {
@@ -125,9 +125,14 @@
    "banned_from_parent": []
   },
   "unit_list": {
-   "page": 29,
+   "page": 31,
    "url": "https://longwarindex.app/unit_list/imperial_guard_unit_list/",
    "entries": [
+    {
+     "datasheet": "codex/imperial_guard/roster/captain_alrahem",
+     "printed": "Captain Al'rahem",
+     "role": "HQ"
+    },
     {
      "datasheet": "codex/imperial_guard/roster/colonel_iron_hand_straken",
      "printed": "Colonel “Iron Hand” Straken",
@@ -643,7 +648,7 @@
   {
    "id": "codex/imperial_guard/allegiances/armageddon_steel_legion",
    "name": "Allegiance: Armageddon Steel Legion",
-   "page": 26,
+   "page": 28,
    "url": "https://longwarindex.app/allegiances/armageddon_steel_legion/",
    "offered_by": {
     "codex": "imperial_guard"
@@ -683,7 +688,7 @@
   {
    "id": "codex/imperial_guard/allegiances/attilan_rough_riders",
    "name": "Allegiance: Attilan Rough Riders",
-   "page": 28,
+   "page": 30,
    "url": "https://longwarindex.app/allegiances/attilan_rough_riders/",
    "offered_by": {
     "codex": "imperial_guard"
@@ -743,7 +748,7 @@
   {
    "id": "codex/imperial_guard/allegiances/cadian_shock_troopers",
    "name": "Allegiance: Cadian Shock Troopers",
-   "page": 26,
+   "page": 28,
    "url": "https://longwarindex.app/allegiances/cadian_shock_troopers/",
    "offered_by": {
     "codex": "imperial_guard"
@@ -819,7 +824,7 @@
   {
    "id": "codex/imperial_guard/allegiances/catachan_jungle_fighters",
    "name": "Allegiance: Catachan Jungle Fighters",
-   "page": 27,
+   "page": 29,
    "url": "https://longwarindex.app/allegiances/catachan_jungle_fighters/",
    "offered_by": {
     "codex": "imperial_guard"
@@ -855,7 +860,7 @@
   {
    "id": "codex/imperial_guard/allegiances/death_korp_of_krieg",
    "name": "Allegiance: Death Korp of Krieg",
-   "page": 27,
+   "page": 29,
    "url": "https://longwarindex.app/allegiances/death_korp_of_krieg/",
    "offered_by": {
     "codex": "imperial_guard"
@@ -920,7 +925,7 @@
   {
    "id": "codex/imperial_guard/allegiances/elysian_drop_troops",
    "name": "Allegiance: Elysian Drop Troops",
-   "page": 27,
+   "page": 29,
    "url": "https://longwarindex.app/allegiances/elysian_drop_troops/",
    "offered_by": {
     "codex": "imperial_guard"
@@ -956,7 +961,7 @@
   {
    "id": "codex/imperial_guard/allegiances/mordian_iron_guard",
    "name": "Allegiance: Mordian Iron Guard",
-   "page": 27,
+   "page": 29,
    "url": "https://longwarindex.app/allegiances/mordian_iron_guard/",
    "offered_by": {
     "codex": "imperial_guard"
@@ -997,7 +1002,7 @@
   {
    "id": "codex/imperial_guard/allegiances/savlar_chem_dogs",
    "name": "Allegiance: Savlar Chem Dogs",
-   "page": 28,
+   "page": 30,
    "url": "https://longwarindex.app/allegiances/savlar_chem_dogs/",
    "offered_by": {
     "codex": "imperial_guard"
@@ -1050,7 +1055,7 @@
   {
    "id": "codex/imperial_guard/allegiances/tallarn_desert_fighters",
    "name": "Allegiance: Tallarn Desert Fighters",
-   "page": 27,
+   "page": 29,
    "url": "https://longwarindex.app/allegiances/tallarn_desert_fighters/",
    "offered_by": {
     "codex": "imperial_guard"
@@ -1115,7 +1120,7 @@
   {
    "id": "codex/imperial_guard/allegiances/tanith_first_and_only",
    "name": "Allegiance: Tanith First & Only",
-   "page": 28,
+   "page": 30,
    "url": "https://longwarindex.app/allegiances/tanith_first_and_only/",
    "offered_by": {
     "codex": "imperial_guard"
@@ -1180,7 +1185,7 @@
   {
    "id": "codex/imperial_guard/allegiances/unremembered_regiment",
    "name": "Allegiance: Unremembered Regiment",
-   "page": 26,
+   "page": 28,
    "url": "https://longwarindex.app/allegiances/unremembered_regiment/",
    "offered_by": {
     "codex": "imperial_guard"
@@ -1208,7 +1213,7 @@
   {
    "id": "codex/imperial_guard/allegiances/valhallan_ice_warriors",
    "name": "Allegiance: Valhallan Ice Warriors",
-   "page": 28,
+   "page": 30,
    "url": "https://longwarindex.app/allegiances/valhallan_ice_warriors/",
    "offered_by": {
     "codex": "imperial_guard"
@@ -1259,7 +1264,11 @@
     }
    ],
    "game_time": [
-    "Valhallan Ice Warrior units do not suffer Movement Penalties in their next Movement Phase from Going to Ground or being Pinned.",
+    "Valhallan Ice Warrior units may go \"Go to Ground\" but are not Pinned when they do so.",
+    "If your army is not using the Artillery Company Rite of War (See Rites of War section) you do not gain the first listed benefit under the Rite of War."
+   ],
+   "game_time_markup": [
+    "<rb>Valhallan Ice Warrior</rb> units may go \"Go to Ground\" but are not Pinned when they do so.",
     "If your army is not using the Artillery Company Rite of War (See Rites of War section) you do not gain the first listed benefit under the Rite of War."
    ],
    "unencoded": []
@@ -1267,7 +1276,7 @@
   {
    "id": "codex/imperial_guard/allegiances/vostroyan_first_born",
    "name": "Allegiance: Vostroyan First Born",
-   "page": 28,
+   "page": 30,
    "url": "https://longwarindex.app/allegiances/vostroyan_first_born/",
    "offered_by": {
     "codex": "imperial_guard"
@@ -1325,7 +1334,7 @@
   {
    "id": "codex/imperial_guard/rites_of_war/infantry_company",
    "name": "Infantry Company",
-   "page": 20,
+   "page": 22,
    "url": "https://longwarindex.app/rites_of_war/infantry_company/",
    "offered_by": {
     "codex": "imperial_guard"
@@ -1410,7 +1419,7 @@
   {
    "id": "codex/imperial_guard/rites_of_war/mechanized_company",
    "name": "Mechanized Company",
-   "page": 21,
+   "page": 23,
    "url": "https://longwarindex.app/rites_of_war/mechanized_company/",
    "offered_by": {
     "codex": "imperial_guard"
@@ -1501,7 +1510,7 @@
   {
    "id": "codex/imperial_guard/rites_of_war/artillery_company",
    "name": "Artillery Company",
-   "page": 22,
+   "page": 24,
    "url": "https://longwarindex.app/rites_of_war/artillery_company/",
    "offered_by": {
     "codex": "imperial_guard"
@@ -1639,7 +1648,7 @@
   {
    "id": "codex/imperial_guard/rites_of_war/armoured_company",
    "name": "Armoured Company",
-   "page": 23,
+   "page": 25,
    "url": "https://longwarindex.app/rites_of_war/armoured_company/",
    "offered_by": {
     "codex": "imperial_guard"
@@ -1734,7 +1743,7 @@
   {
    "id": "codex/imperial_guard/rites_of_war/airborne_company",
    "name": "Airborne Company",
-   "page": 24,
+   "page": 26,
    "url": "https://longwarindex.app/rites_of_war/airborne_company/",
    "offered_by": {
     "codex": "imperial_guard"
@@ -1844,7 +1853,7 @@
   {
    "id": "codex/imperial_guard/rites_of_war/tempestus_drop_force",
    "name": "Tempestus Drop Force",
-   "page": 25,
+   "page": 27,
    "url": "https://longwarindex.app/rites_of_war/tempestus_drop_force/",
    "offered_by": {
     "codex": "imperial_guard"

@@ -1,12 +1,12 @@
 {
- "data_version": "21b4d0d3f0044d2d",
+ "data_version": "afc3c1baee77b287",
  "format": 1,
  "faction": "imperial_guard",
  "units": [
   {
    "id": "codex/imperial_guard/roster/aegis_defence_line",
    "name": "Aegis Defence Line",
-   "page": 128,
+   "page": 131,
    "url": "https://longwarindex.app/roster/aegis_defence_line_imperial_guard/",
    "source": "Codex: Imperial Guard",
    "role": "Fortification",
@@ -26,7 +26,7 @@
   {
    "id": "codex/imperial_guard/roster/air_section",
    "name": "Air Section",
-   "page": 89,
+   "page": 92,
    "url": "https://longwarindex.app/roster/air_section/",
    "source": "Codex: Imperial Guard",
    "role": "Flyer",
@@ -123,7 +123,7 @@
   {
    "id": "codex/imperial_guard/roster/armageddon_pattern_centaur_rsv",
    "name": "Armageddon Pattern Centaur RSV",
-   "page": 84,
+   "page": 87,
    "url": "https://longwarindex.app/roster/armageddon_pattern_centaur_rsv/",
    "source": "Codex: Imperial Guard",
    "role": "Dedicated Transport",
@@ -275,7 +275,7 @@
   {
    "id": "codex/imperial_guard/roster/armageddon_storm_troopers",
    "name": "Armageddon Storm Troopers",
-   "page": 60,
+   "page": 63,
    "url": "https://longwarindex.app/roster/armageddon_storm_troopers/",
    "source": "Codex: Imperial Guard",
    "role": "Troops",
@@ -831,7 +831,7 @@
   {
    "id": "codex/imperial_guard/roster/artillery_section",
    "name": "Artillery Section",
-   "page": 68,
+   "page": 71,
    "url": "https://longwarindex.app/roster/artillery_section/",
    "source": "Codex: Imperial Guard",
    "role": "Elites",
@@ -958,7 +958,7 @@
   {
    "id": "codex/imperial_guard/roster/attilan_rough_riders",
    "name": "Attilan Rough Riders",
-   "page": 66,
+   "page": 69,
    "url": "https://longwarindex.app/roster/attilan_rough_riders/",
    "source": "Codex: Imperial Guard",
    "role": "Troops",
@@ -1463,7 +1463,7 @@
   {
    "id": "codex/imperial_guard/roster/baneblade_super_heavy_tank",
    "name": "Baneblade Super Heavy Tank",
-   "page": 123,
+   "page": 126,
    "url": "https://longwarindex.app/roster/baneblade_super_heavy_tank_imperial_guard/",
    "source": "Codex: Imperial Guard",
    "role": "Lords of War",
@@ -2104,7 +2104,7 @@
   {
    "id": "codex/imperial_guard/roster/basilisk_artillery_gun",
    "name": "Basilisk Artillery Gun",
-   "page": 111,
+   "page": 114,
    "url": "https://longwarindex.app/roster/basilisk_artillery_gun_imperial_guard/",
    "source": "Codex: Imperial Guard",
    "role": "Heavy Support",
@@ -2281,7 +2281,7 @@
   {
    "id": "codex/imperial_guard/roster/bastion",
    "name": "Bastion",
-   "page": 127,
+   "page": 130,
    "url": "https://longwarindex.app/roster/bastion_imperial_guard/",
    "source": "Codex: Imperial Guard",
    "role": "Fortification",
@@ -2430,9 +2430,133 @@
    ]
   },
   {
+   "id": "codex/imperial_guard/roster/captain_alrahem",
+   "name": "Captain Al'rahem",
+   "page": 56,
+   "url": "https://longwarindex.app/roster/captain_alrahem/",
+   "source": "Codex: Imperial Guard",
+   "role": "HQ",
+   "points": 90,
+   "unit_type": "Infantry",
+   "profiles": [
+    {
+     "id": "captain_alrahem",
+     "name": "Captain Al'rahem",
+     "template": "unit",
+     "characteristics": {
+      "M": "6\"",
+      "WS": 4,
+      "BS": 4,
+      "S": 3,
+      "T": 3,
+      "W": 4,
+      "A": 4,
+      "I": 3,
+      "Ld": 9,
+      "Sv": "4+"
+     },
+     "wargear": [
+      {
+       "kind": "wargear",
+       "id": "carapace_armour"
+      },
+      {
+       "kind": "weapon",
+       "id": "plasma_pistol"
+      },
+      {
+       "kind": "weapon",
+       "id": "frag_grenades"
+      },
+      {
+       "kind": "weapon",
+       "id": "close_combat_weapons"
+      },
+      {
+       "kind": "weapon",
+       "id": "tigers_claw"
+      },
+      {
+       "kind": "wargear",
+       "id": "refractor_field"
+      }
+     ]
+    }
+   ],
+   "composition": [
+    {
+     "profile": "captain_alrahem",
+     "count": 1
+    }
+   ],
+   "rules": [
+    {
+     "rule": "codex/imperial_guard/allegiances/tallarn_desert_fighters",
+     "name": "Tallarn Desert Fighters",
+     "printed": "Allegiance: Tallarn Desert Fighters",
+     "url": "https://longwarindex.app/allegiances/tallarn_desert_fighters/"
+    },
+    {
+     "rule": "codex/imperial_guard/special_rules/officer",
+     "name": "Officer",
+     "param": "2",
+     "url": "https://longwarindex.app/special_rules/officer/"
+    },
+    {
+     "rule": "universal_special_rules/skirmisher",
+     "name": "Skirmisher",
+     "url": "https://longwarindex.app/universal_special_rules/skirmisher/"
+    },
+    {
+     "rule": "universal_special_rules/sudden_strike",
+     "name": "Sudden Strike",
+     "url": "https://longwarindex.app/universal_special_rules/sudden_strike/"
+    },
+    {
+     "rule": "universal_special_rules/character",
+     "name": "Character",
+     "url": "https://longwarindex.app/universal_special_rules/character/"
+    },
+    {
+     "rule": "battlefield_roles/limited",
+     "name": "18.3 - Limited",
+     "param": "1 Per Army",
+     "printed": "Limited: 1 Per Army",
+     "url": "https://longwarindex.app/battlefield_roles/limited/"
+    },
+    {
+     "rule": "codex/imperial_guard/special_rules/the_tigers_feint",
+     "name": "The Tiger's Feint",
+     "url": "https://longwarindex.app/special_rules/the_tigers_feint/"
+    }
+   ],
+   "optional_rules": [],
+   "keywords": [
+    "Imperium",
+    "Imperial Guard",
+    "Tallarn Desert Fighters",
+    "Captain Al'rahem",
+    "Unique",
+    "M41"
+   ],
+   "printed": {
+    "rules": [
+     "Allegiance: Tallarn Desert Fighters",
+     "Officer (2)",
+     "Skirmisher",
+     "Sudden Strike",
+     "Character",
+     "Limited: 1 Per Army"
+    ]
+   },
+   "preset_allegiance": "codex/imperial_guard/allegiances/tallarn_desert_fighters",
+   "stocks": [],
+   "options": []
+  },
+  {
    "id": "codex/imperial_guard/roster/catachan_devils",
    "name": "Catachan Devils",
-   "page": 61,
+   "page": 64,
    "url": "https://longwarindex.app/roster/catachan_devils/",
    "source": "Codex: Imperial Guard",
    "role": "Troops",
@@ -3261,7 +3385,7 @@
   {
    "id": "codex/imperial_guard/roster/centaur_light_carrier",
    "name": "Centaur Light Carrier",
-   "page": 86,
+   "page": 89,
    "url": "https://longwarindex.app/roster/centaur_light_carrier_imperial_guard/",
    "source": "Codex: Imperial Guard",
    "role": "Dedicated Transport",
@@ -3368,7 +3492,7 @@
   {
    "id": "codex/imperial_guard/roster/chimera_apc",
    "name": "Chimera APC",
-   "page": 83,
+   "page": 86,
    "url": "https://longwarindex.app/roster/chimera_apc_imperial_guard/",
    "source": "Codex: Imperial Guard",
    "role": "Dedicated Transport",
@@ -3693,7 +3817,7 @@
   {
    "id": "codex/imperial_guard/roster/colonel_iron_hand_straken",
    "name": "Colonel “Iron Hand” Straken",
-   "page": 45,
+   "page": 47,
    "url": "https://longwarindex.app/roster/colonel_iron_hand_straken/",
    "source": "Codex: Imperial Guard",
    "role": "HQ",
@@ -3806,6 +3930,11 @@
      "param": "1 Per Army",
      "printed": "Limited: 1 Per Army",
      "url": "https://longwarindex.app/battlefield_roles/limited/"
+    },
+    {
+     "rule": "codex/imperial_guard/special_rules/commander_of_the_green_vipers",
+     "name": "Commander of the Green Vipers",
+     "url": "https://longwarindex.app/special_rules/commander_of_the_green_vipers/"
     }
    ],
    "optional_rules": [],
@@ -3817,6 +3946,18 @@
     "Unique",
     "M41"
    ],
+   "printed": {
+    "rules": [
+     "Allegiance: Catachan Jungle Fighters",
+     "Officer (2)",
+     "Monster Hunter",
+     "Furious Charge",
+     "Counter Attack",
+     "Stubborn",
+     "Character",
+     "Limited: 1 Per Army"
+    ]
+   },
    "preset_allegiance": "codex/imperial_guard/allegiances/catachan_jungle_fighters",
    "stocks": [],
    "options": []
@@ -3824,7 +3965,7 @@
   {
    "id": "codex/imperial_guard/roster/colossus_bombard",
    "name": "Colossus Bombard",
-   "page": 120,
+   "page": 123,
    "url": "https://longwarindex.app/roster/colossus_bombard/",
    "source": "Codex: Imperial Guard",
    "role": "Heavy Support",
@@ -3971,7 +4112,7 @@
   {
    "id": "codex/imperial_guard/roster/command_section",
    "name": "Command Section",
-   "page": 31,
+   "page": 33,
    "url": "https://longwarindex.app/roster/command_section/",
    "source": "Codex: Imperial Guard",
    "role": "HQ",
@@ -4253,7 +4394,7 @@
   {
    "id": "codex/imperial_guard/roster/commander_kubrik_chenkov",
    "name": "Commander Kubrik Chenkov",
-   "page": 49,
+   "page": 51,
    "url": "https://longwarindex.app/roster/commander_kubrik_chenkov/",
    "source": "Codex: Imperial Guard",
    "role": "HQ",
@@ -4344,6 +4485,11 @@
      "param": "1 Per Army",
      "printed": "Limited: 1 Per Army",
      "url": "https://longwarindex.app/battlefield_roles/limited/"
+    },
+    {
+     "rule": "codex/imperial_guard/special_rules/send_in_the_next_wave",
+     "name": "Send in the Next Wave!",
+     "url": "https://longwarindex.app/special_rules/send_in_the_next_wave/"
     }
    ],
    "optional_rules": [],
@@ -4355,6 +4501,16 @@
     "Unique",
     "M41"
    ],
+   "printed": {
+    "rules": [
+     "Allegiance: Valhallan Ice Warriors",
+     "Officer (2)",
+     "Zealot",
+     "Stubborn",
+     "Character",
+     "Limited: 1 Per Army"
+    ]
+   },
    "preset_allegiance": "codex/imperial_guard/allegiances/valhallan_ice_warriors",
    "stocks": [],
    "options": []
@@ -4362,7 +4518,7 @@
   {
    "id": "codex/imperial_guard/roster/commissar_ciaphas_cain_and_jurgen",
    "name": "Commissar Ciaphas Cain & Jurgen",
-   "page": 50,
+   "page": 52,
    "url": "https://longwarindex.app/roster/commissar_ciaphas_cain_and_jurgen/",
    "source": "Codex: Imperial Guard",
    "role": "HQ",
@@ -4551,7 +4707,7 @@
   {
    "id": "codex/imperial_guard/roster/commissar_ibram_gaunt",
    "name": "Commissar Ibram Gaunt",
-   "page": 51,
+   "page": 53,
    "url": "https://longwarindex.app/roster/commissar_ibram_gaunt/",
    "source": "Codex: Imperial Guard",
    "role": "HQ",
@@ -4647,6 +4803,11 @@
      "param": "1 Per Army",
      "printed": "Limited: 1 Per Army",
      "url": "https://longwarindex.app/battlefield_roles/limited/"
+    },
+    {
+     "rule": "codex/imperial_guard/warlord_traits/master_of_command",
+     "name": "Master of Command",
+     "url": "https://longwarindex.app/warlord_traits/master_of_command/"
     }
    ],
    "optional_rules": [],
@@ -4659,6 +4820,17 @@
     "Unique",
     "M41"
    ],
+   "printed": {
+    "rules": [
+     "Allegiance: Tanith First & Only",
+     "Officer (2)",
+     "Execution",
+     "Morale Officer",
+     "Sword of Hieronymo Sondar",
+     "Character",
+     "Limited: 1 Per Army"
+    ]
+   },
    "preset_allegiance": "codex/imperial_guard/allegiances/tanith_first_and_only",
    "stocks": [],
    "options": [
@@ -4702,7 +4874,7 @@
   {
    "id": "codex/imperial_guard/roster/commissar_thenia_graves",
    "name": "Commissar Thenia Graves",
-   "page": 52,
+   "page": 54,
    "url": "https://longwarindex.app/roster/commissar_thenia_graves/",
    "source": "Codex: Imperial Guard",
    "role": "HQ",
@@ -4800,6 +4972,11 @@
      "param": "1 Per Army",
      "printed": "Limited: 1 Per Army",
      "url": "https://longwarindex.app/battlefield_roles/limited/"
+    },
+    {
+     "rule": "codex/imperial_guard/warlord_traits/draconian_disciplinarian",
+     "name": "Draconian Disciplinarian",
+     "url": "https://longwarindex.app/warlord_traits/draconian_disciplinarian/"
     }
    ],
    "optional_rules": [],
@@ -4812,6 +4989,18 @@
     "Unique",
     "M41"
    ],
+   "printed": {
+    "rules": [
+     "Allegiance: Armageddon Steel Legion",
+     "Officer (1)",
+     "Execution",
+     "Morale Officer",
+     "The Right Hand",
+     "Vigilance",
+     "Character",
+     "Limited: 1 Per Army"
+    ]
+   },
    "preset_allegiance": "codex/imperial_guard/allegiances/armageddon_steel_legion",
    "stocks": [],
    "options": [
@@ -4840,7 +5029,7 @@
   {
    "id": "codex/imperial_guard/roster/commissar_thenia_graves_on_vigilance",
    "name": "Commissar Thenia Graves on Vigilance",
-   "page": 53,
+   "page": 55,
    "url": "https://longwarindex.app/roster/commissar_thenia_graves_on_vigilance/",
    "source": "Codex: Imperial Guard",
    "role": "HQ",
@@ -4963,6 +5152,11 @@
      "rule": "universal_special_rules/character",
      "name": "Character",
      "url": "https://longwarindex.app/universal_special_rules/character/"
+    },
+    {
+     "rule": "codex/imperial_guard/warlord_traits/draconian_disciplinarian",
+     "name": "Draconian Disciplinarian",
+     "url": "https://longwarindex.app/warlord_traits/draconian_disciplinarian/"
     }
    ],
    "optional_rules": [],
@@ -4975,6 +5169,19 @@
     "Unique",
     "M41"
    ],
+   "printed": {
+    "rules": [
+     "Allegiance: Armageddon Steel Legion",
+     "Officer (1)",
+     "Morale Officer",
+     "Relentless",
+     "Hammer of Wrath (2)",
+     "Firing Protocols (All)",
+     "Fade & Fire",
+     "Inspiring Presence",
+     "Character"
+    ]
+   },
    "preset_allegiance": "codex/imperial_guard/allegiances/armageddon_steel_legion",
    "stocks": [],
    "options": []
@@ -4982,7 +5189,7 @@
   {
    "id": "codex/imperial_guard/roster/commissar_yarrick",
    "name": "Commissar Yarrick",
-   "page": 44,
+   "page": 46,
    "url": "https://longwarindex.app/roster/commissar_yarrick/",
    "source": "Codex: Imperial Guard",
    "role": "HQ",
@@ -5084,6 +5291,11 @@
      "param": "1 Per Army",
      "printed": "Limited: 1 Per Army",
      "url": "https://longwarindex.app/battlefield_roles/limited/"
+    },
+    {
+     "rule": "codex/imperial_guard/special_rules/respect_the_old_man",
+     "name": "Respect the Old Man",
+     "url": "https://longwarindex.app/special_rules/respect_the_old_man/"
     }
    ],
    "optional_rules": [],
@@ -5096,6 +5308,18 @@
     "Unique",
     "M31"
    ],
+   "printed": {
+    "rules": [
+     "Allegiance: Armageddon Steel Legion",
+     "Officer (2)",
+     "Execution",
+     "Morale Officer",
+     "Hatred (Orks)",
+     "Battle-Hardened",
+     "Character",
+     "Limited: 1 Per Army"
+    ]
+   },
    "preset_allegiance": "codex/imperial_guard/allegiances/armageddon_steel_legion",
    "stocks": [],
    "options": []
@@ -5103,7 +5327,7 @@
   {
    "id": "codex/imperial_guard/roster/company_command_squad",
    "name": "Company Command Squad",
-   "page": 32,
+   "page": 34,
    "url": "https://longwarindex.app/roster/company_command_squad/",
    "source": "Codex: Imperial Guard",
    "role": "HQ",
@@ -6329,7 +6553,7 @@
   {
    "id": "codex/imperial_guard/roster/company_preacher",
    "name": "Company Preacher",
-   "page": 71,
+   "page": 74,
    "url": "https://longwarindex.app/roster/company_preacher/",
    "source": "Codex: Imperial Guard",
    "role": "Elites",
@@ -6553,7 +6777,7 @@
   {
    "id": "codex/imperial_guard/roster/conscript_squad",
    "name": "Conscript Squad",
-   "page": 58,
+   "page": 61,
    "url": "https://longwarindex.app/roster/conscript_squad/",
    "source": "Codex: Imperial Guard",
    "role": "Troops",
@@ -6686,7 +6910,7 @@
   {
    "id": "codex/imperial_guard/roster/cyclops_demolition_vehicle",
    "name": "Cyclops Demolition Vehicle",
-   "page": 100,
+   "page": 103,
    "url": "https://longwarindex.app/roster/cyclops_demolition_vehicle_imperial_guard/",
    "source": "Codex: Imperial Guard",
    "role": "Fast Attack",
@@ -6815,7 +7039,7 @@
   {
    "id": "codex/imperial_guard/roster/death_rider_command_squad",
    "name": "Death Rider Command Squad",
-   "page": 48,
+   "page": 50,
    "url": "https://longwarindex.app/roster/death_rider_command_squad/",
    "source": "Codex: Imperial Guard",
    "role": "HQ",
@@ -7475,7 +7699,7 @@
   {
    "id": "codex/imperial_guard/roster/deathstrike_missile_launcher",
    "name": "Deathstrike Missile Launcher",
-   "page": 119,
+   "page": 122,
    "url": "https://longwarindex.app/roster/deathstrike_missile_launcher/",
    "source": "Codex: Imperial Guard",
    "role": "Heavy Support",
@@ -7622,7 +7846,7 @@
   {
    "id": "codex/imperial_guard/roster/earthshaker_carriage",
    "name": "Earthshaker Carriage",
-   "page": 79,
+   "page": 82,
    "url": "https://longwarindex.app/roster/earthshaker_carriage_imperial_guard/",
    "source": "Codex: Imperial Guard",
    "role": "Elites",
@@ -7738,7 +7962,7 @@
   {
    "id": "codex/imperial_guard/roster/elysian_pathfinder_squad",
    "name": "Elysian Pathfinder Squad",
-   "page": 82,
+   "page": 85,
    "url": "https://longwarindex.app/roster/elysian_pathfinder_squad/",
    "source": "Codex: Imperial Guard",
    "role": "Elites",
@@ -7994,7 +8218,7 @@
   {
    "id": "codex/imperial_guard/roster/elysian_sniper_team",
    "name": "Elysian Sniper Team",
-   "page": 82,
+   "page": 85,
    "url": "https://longwarindex.app/roster/elysian_sniper_team/",
    "source": "Codex: Imperial Guard",
    "role": "Elites",
@@ -8110,7 +8334,7 @@
   {
    "id": "codex/imperial_guard/roster/field_battery",
    "name": "Field Battery",
-   "page": 78,
+   "page": 81,
    "url": "https://longwarindex.app/roster/field_battery/",
    "source": "Codex: Imperial Guard",
    "role": "Elites",
@@ -8252,7 +8476,7 @@
   {
    "id": "codex/imperial_guard/roster/firestorm_redoubt",
    "name": "Firestorm Redoubt",
-   "page": 130,
+   "page": 133,
    "url": "https://longwarindex.app/roster/firestorm_redoubt_imperial_guard/",
    "source": "Codex: Imperial Guard",
    "role": "Fortification",
@@ -8319,7 +8543,7 @@
   {
    "id": "codex/imperial_guard/roster/fortification_section",
    "name": "Fortification Section",
-   "page": 126,
+   "page": 129,
    "url": "https://longwarindex.app/roster/fortification_section/",
    "source": "Codex: Imperial Guard",
    "role": "Fortification",
@@ -8477,7 +8701,7 @@
   {
    "id": "codex/imperial_guard/roster/gorgon_transport",
    "name": "Gorgon Transport",
-   "page": 87,
+   "page": 90,
    "url": "https://longwarindex.app/roster/gorgon_transport/",
    "source": "Codex: Imperial Guard",
    "role": "Dedicated Transport",
@@ -8683,7 +8907,7 @@
   {
    "id": "codex/imperial_guard/roster/griffon_mortar_carrier",
    "name": "Griffon Mortar Carrier",
-   "page": 98,
+   "page": 101,
    "url": "https://longwarindex.app/roster/griffon_mortar_carrier/",
    "source": "Codex: Imperial Guard",
    "role": "Fast Attack",
@@ -8886,7 +9110,7 @@
   {
    "id": "codex/imperial_guard/roster/guardsmen_squad",
    "name": "Guardsmen Squad",
-   "page": 55,
+   "page": 58,
    "url": "https://longwarindex.app/roster/guardsmen_squad/",
    "source": "Codex: Imperial Guard",
    "role": "Troops",
@@ -9687,7 +9911,7 @@
   {
    "id": "codex/imperial_guard/roster/hades_breaching_drill",
    "name": "Hades Breaching Drill",
-   "page": 88,
+   "page": 91,
    "url": "https://longwarindex.app/roster/hades_breaching_drill/",
    "source": "Codex: Imperial Guard",
    "role": "Dedicated Transport",
@@ -9786,7 +10010,7 @@
   {
    "id": "codex/imperial_guard/roster/heavy_weapon_squad",
    "name": "Heavy Weapon Squad",
-   "page": 107,
+   "page": 110,
    "url": "https://longwarindex.app/roster/heavy_weapon_squad/",
    "source": "Codex: Imperial Guard",
    "role": "Heavy Support",
@@ -9966,7 +10190,7 @@
   {
    "id": "codex/imperial_guard/roster/hell_hound_assault_tank",
    "name": "Hell Hound Assault Tank",
-   "page": 95,
+   "page": 98,
    "url": "https://longwarindex.app/roster/hell_hound_assault_tank_imperial_guard/",
    "source": "Codex: Imperial Guard",
    "role": "Fast Attack",
@@ -10256,11 +10480,11 @@
   {
    "id": "codex/imperial_guard/roster/hippogriff_afv",
    "name": "Hippogriff AFV",
-   "page": 97,
+   "page": 100,
    "url": "https://longwarindex.app/roster/hippogriff_afv/",
    "source": "Codex: Imperial Guard",
    "role": "Fast Attack",
-   "points": 75,
+   "points": 65,
    "unit_type": "Vehicle",
    "profiles": [
     {
@@ -10273,8 +10497,8 @@
       "BS": 3,
       "S": 5,
       "Front": 11,
-      "Side": 11,
-      "Rear": 11,
+      "Side": 10,
+      "Rear": 10,
       "A": 3,
       "I": 3,
       "Ld": 7,
@@ -10338,11 +10562,6 @@
      "rule": "universal_special_rules/fade_and_fire",
      "name": "Fade & Fire",
      "url": "https://longwarindex.app/universal_special_rules/fade_and_fire/"
-    },
-    {
-     "rule": "universal_special_rules/scout",
-     "name": "Scout",
-     "url": "https://longwarindex.app/universal_special_rules/scout/"
     },
     {
      "rule": "universal_special_rules/outflank",
@@ -10487,7 +10706,7 @@
   {
    "id": "codex/imperial_guard/roster/hydra_flak_tank",
    "name": "Hydra Flak Tank",
-   "page": 109,
+   "page": 112,
    "url": "https://longwarindex.app/roster/hydra_flak_tank_imperial_guard/",
    "source": "Codex: Imperial Guard",
    "role": "Heavy Support",
@@ -10628,7 +10847,7 @@
   {
    "id": "codex/imperial_guard/roster/infantry_section",
    "name": "Infantry Section",
-   "page": 54,
+   "page": 57,
    "url": "https://longwarindex.app/roster/infantry_section/",
    "source": "Codex: Imperial Guard",
    "role": "Troops",
@@ -10813,7 +11032,7 @@
   {
    "id": "codex/imperial_guard/roster/kasrkin_shock_troopers",
    "name": "Kasrkin Shock Troopers",
-   "page": 59,
+   "page": 62,
    "url": "https://longwarindex.app/roster/kasrkin_shock_troopers/",
    "source": "Codex: Imperial Guard",
    "role": "Troops",
@@ -11388,7 +11607,7 @@
   {
    "id": "codex/imperial_guard/roster/knight_commander_pask_in_leman_russ_tank",
    "name": "Knight Commander Pask in Leman Russ Tank",
-   "page": 43,
+   "page": 45,
    "url": "https://longwarindex.app/roster/knight_commander_pask_in_leman_russ_tank/",
    "source": "Codex: Imperial Guard",
    "role": "HQ",
@@ -11511,6 +11730,11 @@
      "param": "1 Per Army",
      "printed": "Limited: 1 Per Army",
      "url": "https://longwarindex.app/battlefield_roles/limited/"
+    },
+    {
+     "rule": "codex/imperial_guard/special_rules/old_grudges",
+     "name": "Old Grudges",
+     "url": "https://longwarindex.app/special_rules/old_grudges/"
     }
    ],
    "optional_rules": [],
@@ -11524,6 +11748,20 @@
     "Unique",
     "M31"
    ],
+   "printed": {
+    "rules": [
+     "Allegiance: Cadian Shock Troopers",
+     "Officer (1)",
+     "Relentless",
+     "Hammer of Wrath (1)",
+     "Firing Protocols (All)",
+     "Fade & Fire",
+     "Hatred (T'au)",
+     "Tank Hunter",
+     "Character",
+     "Limited: 1 Per Army"
+    ]
+   },
    "preset_allegiance": "codex/imperial_guard/allegiances/cadian_shock_troopers",
    "stocks": [],
    "options": [
@@ -11841,7 +12079,7 @@
   {
    "id": "codex/imperial_guard/roster/krieg_combat_engineer_squad",
    "name": "Krieg Combat Engineer Squad",
-   "page": 63,
+   "page": 66,
    "url": "https://longwarindex.app/roster/krieg_combat_engineer_squad/",
    "source": "Codex: Imperial Guard",
    "role": "Troops",
@@ -12351,7 +12589,7 @@
   {
    "id": "codex/imperial_guard/roster/krieg_death_riders",
    "name": "Krieg Death Riders",
-   "page": 103,
+   "page": 106,
    "url": "https://longwarindex.app/roster/krieg_death_riders/",
    "source": "Codex: Imperial Guard",
    "role": "Fast Attack",
@@ -12975,7 +13213,7 @@
   {
    "id": "codex/imperial_guard/roster/krieg_field_battery",
    "name": "Krieg Field Battery",
-   "page": 81,
+   "page": 84,
    "url": "https://longwarindex.app/roster/krieg_field_battery/",
    "source": "Codex: Imperial Guard",
    "role": "Elites",
@@ -13150,7 +13388,7 @@
   {
    "id": "codex/imperial_guard/roster/krieg_grenadier_squad",
    "name": "Krieg Grenadier Squad",
-   "page": 62,
+   "page": 65,
    "url": "https://longwarindex.app/roster/krieg_grenadier_squad/",
    "source": "Codex: Imperial Guard",
    "role": "Troops",
@@ -13680,7 +13918,7 @@
   {
    "id": "codex/imperial_guard/roster/krieg_quartermaster",
    "name": "Krieg Quartermaster",
-   "page": 80,
+   "page": 83,
    "url": "https://longwarindex.app/roster/krieg_quartermaster/",
    "source": "Codex: Imperial Guard",
    "role": "Elites",
@@ -13882,7 +14120,7 @@
   {
    "id": "codex/imperial_guard/roster/leman_russ_battle_tank",
    "name": "Leman Russ Battle Tank",
-   "page": 108,
+   "page": 111,
    "url": "https://longwarindex.app/roster/leman_russ_battle_tank_imperial_guard/",
    "source": "Codex: Imperial Guard",
    "role": "Heavy Support",
@@ -14334,7 +14572,7 @@
   {
    "id": "codex/imperial_guard/roster/leman_russ_tank_commander",
    "name": "Leman Russ Tank Commander",
-   "page": 38,
+   "page": 40,
    "url": "https://longwarindex.app/roster/leman_russ_tank_commander/",
    "source": "Codex: Imperial Guard",
    "role": "HQ",
@@ -14773,7 +15011,7 @@
   {
    "id": "codex/imperial_guard/roster/lord_castellan_creed_and_colour_sergeant_kell",
    "name": "Lord Castellan Creed & Colour Sergeant Kell",
-   "page": 41,
+   "page": 43,
    "url": "https://longwarindex.app/roster/lord_castellan_creed_and_colour_sergeant_kell/",
    "source": "Codex: Imperial Guard",
    "role": "HQ",
@@ -14896,6 +15134,11 @@
      "param": "1 Per Army",
      "printed": "Limited: 1 Per Army",
      "url": "https://longwarindex.app/battlefield_roles/limited/"
+    },
+    {
+     "rule": "codex/imperial_guard/special_rules/lord_of_the_cadian_8th",
+     "name": "Lord of the Cadian 8th",
+     "url": "https://longwarindex.app/special_rules/lord_of_the_cadian_8th/"
     }
    ],
    "optional_rules": [],
@@ -14907,6 +15150,16 @@
     "Unique",
     "M41"
    ],
+   "printed": {
+    "rules": [
+     "Allegiance: Cadian Shock Troopers",
+     "Officer (4)",
+     "Supreme Commander",
+     "Sworn Protector",
+     "Character",
+     "Limited: 1 Per Army"
+    ]
+   },
    "preset_allegiance": "codex/imperial_guard/allegiances/cadian_shock_troopers",
    "stocks": [],
    "options": []
@@ -14914,7 +15167,7 @@
   {
    "id": "codex/imperial_guard/roster/lord_castellan_ursula_creed",
    "name": "Lord Castellan Ursula Creed",
-   "page": 42,
+   "page": 44,
    "url": "https://longwarindex.app/roster/lord_castellan_ursula_creed/",
    "source": "Codex: Imperial Guard",
    "role": "HQ",
@@ -14993,6 +15246,11 @@
      "param": "1 Per Army",
      "printed": "Limited: 1 Per Army",
      "url": "https://longwarindex.app/battlefield_roles/limited/"
+    },
+    {
+     "rule": "codex/imperial_guard/special_rules/custodian_of_cadia",
+     "name": "Custodian of Cadia",
+     "url": "https://longwarindex.app/special_rules/custodian_of_cadia/"
     }
    ],
    "optional_rules": [],
@@ -15004,6 +15262,15 @@
     "Unique",
     "M41"
    ],
+   "printed": {
+    "rules": [
+     "Allegiance: Cadian Shock Troopers",
+     "Officer (2)",
+     "Supreme Commander",
+     "Character",
+     "Limited: 1 Per Army"
+    ]
+   },
    "preset_allegiance": "codex/imperial_guard/allegiances/cadian_shock_troopers",
    "stocks": [],
    "options": []
@@ -15011,7 +15278,7 @@
   {
    "id": "codex/imperial_guard/roster/lord_marshal_varnan_dreir",
    "name": "Lord Marshal Varnan Dreir",
-   "page": 47,
+   "page": 49,
    "url": "https://longwarindex.app/roster/lord_marshal_varnan_dreir/",
    "source": "Codex: Imperial Guard",
    "role": "HQ",
@@ -15133,6 +15400,11 @@
      "param": "1 Per Army",
      "printed": "Limited: 1 Per Army",
      "url": "https://longwarindex.app/battlefield_roles/limited/"
+    },
+    {
+     "rule": "codex/imperial_guard/special_rules/cheating_death",
+     "name": "Cheating Death",
+     "url": "https://longwarindex.app/special_rules/cheating_death/"
     }
    ],
    "optional_rules": [],
@@ -15144,6 +15416,21 @@
     "Unique",
     "M42"
    ],
+   "printed": {
+    "rules": [
+     "Allegiance: Death Korp of Krieg",
+     "Officer (2)",
+     "Fleet",
+     "Relentless",
+     "Hammer of Wrath (1)",
+     "Outflank",
+     "Fade & Fire",
+     "Feel No Pain (5+)",
+     "Regeneration",
+     "Character",
+     "Limited: 1 Per Army"
+    ]
+   },
    "preset_allegiance": "codex/imperial_guard/allegiances/death_korp_of_krieg",
    "stocks": [],
    "options": []
@@ -15151,7 +15438,7 @@
   {
    "id": "codex/imperial_guard/roster/lord_solar_leontus",
    "name": "Lord Solar Leontus",
-   "page": 40,
+   "page": 42,
    "url": "https://longwarindex.app/roster/lord_solar_leontus/",
    "source": "Codex: Imperial Guard",
    "role": "HQ",
@@ -15274,7 +15561,7 @@
   {
    "id": "codex/imperial_guard/roster/macharius_heavy_tank",
    "name": "Macharius Heavy Tank",
-   "page": 115,
+   "page": 118,
    "url": "https://longwarindex.app/roster/macharius_heavy_tank_imperial_guard/",
    "source": "Codex: Imperial Guard",
    "role": "Heavy Support",
@@ -15557,7 +15844,7 @@
   {
    "id": "codex/imperial_guard/roster/malcador_annihilator_tank",
    "name": "Malcador Annihilator Tank",
-   "page": 113,
+   "page": 116,
    "url": "https://longwarindex.app/roster/malcador_annihilator_tank_imperial_guard/",
    "source": "Codex: Imperial Guard",
    "role": "Heavy Support",
@@ -15741,7 +16028,7 @@
   {
    "id": "codex/imperial_guard/roster/malcador_assault_tank",
    "name": "Malcador Assault Tank",
-   "page": 112,
+   "page": 115,
    "url": "https://longwarindex.app/roster/malcador_assault_tank_imperial_guard/",
    "source": "Codex: Imperial Guard",
    "role": "Heavy Support",
@@ -15950,7 +16237,7 @@
   {
    "id": "codex/imperial_guard/roster/malcador_defender_tank",
    "name": "Malcador Defender Tank",
-   "page": 114,
+   "page": 117,
    "url": "https://longwarindex.app/roster/malcador_defender_tank_imperial_guard/",
    "source": "Codex: Imperial Guard",
    "role": "Heavy Support",
@@ -16134,7 +16421,7 @@
   {
    "id": "codex/imperial_guard/roster/manticore_missile_launcher",
    "name": "Manticore Missile Launcher",
-   "page": 118,
+   "page": 121,
    "url": "https://longwarindex.app/roster/manticore_missile_launcher/",
    "source": "Codex: Imperial Guard",
    "role": "Heavy Support",
@@ -16281,7 +16568,7 @@
   {
    "id": "codex/imperial_guard/roster/marauder_bomber",
    "name": "Marauder Bomber",
-   "page": 92,
+   "page": 95,
    "url": "https://longwarindex.app/roster/marauder_bomber/",
    "source": "Codex: Imperial Guard",
    "role": "Flyer",
@@ -16534,7 +16821,7 @@
   {
    "id": "codex/imperial_guard/roster/marshal_karis_venner",
    "name": "Marshal Karis Venner",
-   "page": 46,
+   "page": 48,
    "url": "https://longwarindex.app/roster/marshal_karis_venner/",
    "source": "Codex: Imperial Guard",
    "role": "HQ",
@@ -16639,6 +16926,11 @@
      "param": "1 Per Army",
      "printed": "Limited: 1 Per Army",
      "url": "https://longwarindex.app/battlefield_roles/limited/"
+    },
+    {
+     "rule": "codex/imperial_guard/special_rules/thrice_dead_never_slain",
+     "name": "Thrice Dead, Never Slain",
+     "url": "https://longwarindex.app/special_rules/thrice_dead_never_slain/"
     }
    ],
    "optional_rules": [],
@@ -16650,6 +16942,17 @@
     "Unique",
     "M41"
    ],
+   "printed": {
+    "rules": [
+     "Allegiance: Death Korp of Krieg",
+     "Officer (2)",
+     "Relentless",
+     "Feel No Pain (5+)",
+     "Battle-Hardened",
+     "Character",
+     "Limited: 1 Per Army"
+    ]
+   },
    "preset_allegiance": "codex/imperial_guard/allegiances/death_korp_of_krieg",
    "stocks": [],
    "options": []
@@ -16657,7 +16960,7 @@
   {
    "id": "codex/imperial_guard/roster/master_of_ordnance",
    "name": "Master of Ordnance",
-   "page": 72,
+   "page": 75,
    "url": "https://longwarindex.app/roster/master_of_ordnance/",
    "source": "Codex: Imperial Guard",
    "role": "Elites",
@@ -16784,7 +17087,7 @@
   {
    "id": "codex/imperial_guard/roster/master_of_the_fleet",
    "name": "Master of the Fleet",
-   "page": 73,
+   "page": 76,
    "url": "https://longwarindex.app/roster/master_of_the_fleet/",
    "source": "Codex: Imperial Guard",
    "role": "Elites",
@@ -16915,7 +17218,7 @@
   {
    "id": "codex/imperial_guard/roster/mobile_artillery_section",
    "name": "Mobile Artillery Section",
-   "page": 105,
+   "page": 108,
    "url": "https://longwarindex.app/roster/mobile_artillery_section/",
    "source": "Codex: Imperial Guard",
    "role": "Heavy Support",
@@ -17038,7 +17341,7 @@
   {
    "id": "codex/imperial_guard/roster/mordian_honour_guard",
    "name": "Mordian Honour Guard",
-   "page": 64,
+   "page": 67,
    "url": "https://longwarindex.app/roster/mordian_honour_guard/",
    "source": "Codex: Imperial Guard",
    "role": "Troops",
@@ -17794,7 +18097,7 @@
   {
    "id": "codex/imperial_guard/roster/ogryn_squad",
    "name": "Ogryn Squad",
-   "page": 74,
+   "page": 77,
    "url": "https://longwarindex.app/roster/ogryn_squad/",
    "source": "Codex: Imperial Guard",
    "role": "Elites",
@@ -18091,7 +18394,7 @@
   {
    "id": "codex/imperial_guard/roster/penal_squad",
    "name": "Penal Squad",
-   "page": 65,
+   "page": 68,
    "url": "https://longwarindex.app/roster/penal_squad/",
    "source": "Codex: Imperial Guard",
    "role": "Troops",
@@ -18307,7 +18610,7 @@
   {
    "id": "codex/imperial_guard/roster/platoon_command_squad",
    "name": "Platoon Command Squad",
-   "page": 34,
+   "page": 36,
    "url": "https://longwarindex.app/roster/platoon_command_squad/",
    "source": "Codex: Imperial Guard",
    "role": "HQ",
@@ -19185,7 +19488,7 @@
   {
    "id": "codex/imperial_guard/roster/point_defence_turrets",
    "name": "Point Defence Turrets",
-   "page": 129,
+   "page": 132,
    "url": "https://longwarindex.app/roster/point_defence_turrets/",
    "source": "Codex: Imperial Guard",
    "role": "Fortification",
@@ -19344,7 +19647,7 @@
   {
    "id": "codex/imperial_guard/roster/ratling_squad",
    "name": "Ratling Squad",
-   "page": 75,
+   "page": 78,
    "url": "https://longwarindex.app/roster/ratling_squad/",
    "source": "Codex: Imperial Guard",
    "role": "Elites",
@@ -19511,7 +19814,7 @@
   {
    "id": "codex/imperial_guard/roster/recon_section",
    "name": "Recon Section",
-   "page": 93,
+   "page": 96,
    "url": "https://longwarindex.app/roster/recon_section/",
    "source": "Codex: Imperial Guard",
    "role": "Fast Attack",
@@ -19631,15 +19934,15 @@
       {
        "id": "hippogriff_afv",
        "name": "Hippogriff AFV",
-       "points": 75,
+       "points": 65,
        "pricing": "each",
        "max": 2,
        "add_unit": {
         "datasheet": "codex/imperial_guard/roster/hippogriff_afv",
         "count": 1
        },
-       "print_defect": "The book prints \"Hippogriff AFV for 100pts each\". The Hippogriff AFV datasheet costs 75 Points. This data reads this as 75pts each.",
-       "member_points": 75
+       "print_defect": "The book prints \"Hippogriff AFV for 75pts each\". The Hippogriff AFV datasheet costs 65 Points. This data reads this as 65pts each.",
+       "member_points": 65
       }
      ]
     },
@@ -19698,7 +20001,7 @@
   {
    "id": "codex/imperial_guard/roster/regimental_commissar",
    "name": "Regimental Commissar",
-   "page": 70,
+   "page": 73,
    "url": "https://longwarindex.app/roster/regimental_commissar/",
    "source": "Codex: Imperial Guard",
    "role": "Elites",
@@ -20109,7 +20412,7 @@
   {
    "id": "codex/imperial_guard/roster/regimental_primaris_psyker",
    "name": "Regimental Primaris Psyker",
-   "page": 71,
+   "page": 74,
    "url": "https://longwarindex.app/roster/regimental_primaris_psyker/",
    "source": "Codex: Imperial Guard",
    "role": "Elites",
@@ -20238,7 +20541,7 @@
   {
    "id": "codex/imperial_guard/roster/regimental_tech_priest",
    "name": "Regimental Tech-Priest",
-   "page": 72,
+   "page": 75,
    "url": "https://longwarindex.app/roster/regimental_tech_priest/",
    "source": "Codex: Imperial Guard",
    "role": "Elites",
@@ -20319,7 +20622,7 @@
   {
    "id": "codex/imperial_guard/roster/rogal_dorn_heavy_tank",
    "name": "Rogal Dorn Heavy Tank",
-   "page": 116,
+   "page": 119,
    "url": "https://longwarindex.app/roster/rogal_dorn_heavy_tank/",
    "source": "Codex: Imperial Guard",
    "role": "Heavy Support",
@@ -20561,7 +20864,7 @@
   {
    "id": "codex/imperial_guard/roster/rogal_dorn_heavy_tank_commander",
    "name": "Rogal Dorn Heavy Tank Commander",
-   "page": 39,
+   "page": 41,
    "url": "https://longwarindex.app/roster/rogal_dorn_heavy_tank_commander/",
    "source": "Codex: Imperial Guard",
    "role": "HQ",
@@ -20855,7 +21158,7 @@
   {
    "id": "codex/imperial_guard/roster/rough_rider_command_squad",
    "name": "Rough Rider Command Squad",
-   "page": 37,
+   "page": 39,
    "url": "https://longwarindex.app/roster/rough_rider_command_squad/",
    "source": "Codex: Imperial Guard",
    "role": "HQ",
@@ -21494,7 +21797,7 @@
   {
    "id": "codex/imperial_guard/roster/rough_rider_squad",
    "name": "Rough Rider Squad",
-   "page": 99,
+   "page": 102,
    "url": "https://longwarindex.app/roster/rough_rider_squad/",
    "source": "Codex: Imperial Guard",
    "role": "Fast Attack",
@@ -22093,7 +22396,7 @@
   {
    "id": "codex/imperial_guard/roster/salamander_scout_tank",
    "name": "Salamander Scout Tank",
-   "page": 96,
+   "page": 99,
    "url": "https://longwarindex.app/roster/salamander_scout_tank/",
    "source": "Codex: Imperial Guard",
    "role": "Fast Attack",
@@ -22369,7 +22672,7 @@
   {
    "id": "codex/imperial_guard/roster/scion_command_squad",
    "name": "Scion Command Squad",
-   "page": 35,
+   "page": 37,
    "url": "https://longwarindex.app/roster/scion_command_squad/",
    "source": "Codex: Imperial Guard",
    "role": "HQ",
@@ -23310,7 +23613,7 @@
   {
    "id": "codex/imperial_guard/roster/sentinel",
    "name": "Sentinel",
-   "page": 94,
+   "page": 97,
    "url": "https://longwarindex.app/roster/sentinel_imperial_guard/",
    "source": "Codex: Imperial Guard",
    "role": "Fast Attack",
@@ -23721,7 +24024,7 @@
   {
    "id": "codex/imperial_guard/roster/sly_marbo",
    "name": "Sly Marbo",
-   "page": 125,
+   "page": 128,
    "url": "https://longwarindex.app/roster/sly_marbo/",
    "source": "Codex: Imperial Guard",
    "role": "Lords of War",
@@ -23871,7 +24174,7 @@
   {
    "id": "codex/imperial_guard/roster/special_weapon_squad",
    "name": "Special Weapon Squad",
-   "page": 69,
+   "page": 72,
    "url": "https://longwarindex.app/roster/special_weapon_squad/",
    "source": "Codex: Imperial Guard",
    "role": "Elites",
@@ -24133,7 +24436,7 @@
   {
    "id": "codex/imperial_guard/roster/storm_trooper_section",
    "name": "Storm Trooper Section",
-   "page": 67,
+   "page": 70,
    "url": "https://longwarindex.app/roster/storm_trooper_section/",
    "source": "Codex: Imperial Guard",
    "role": "Elites",
@@ -24257,7 +24560,7 @@
   {
    "id": "codex/imperial_guard/roster/super_heavy_tank_section",
    "name": "Super Heavy Tank Section",
-   "page": 122,
+   "page": 125,
    "url": "https://longwarindex.app/roster/super_heavy_tank_section/",
    "source": "Codex: Imperial Guard",
    "role": "Lords of War",
@@ -24315,7 +24618,7 @@
   {
    "id": "codex/imperial_guard/roster/tallarn_mukaali_riders",
    "name": "Tallarn Mukaali Riders",
-   "page": 104,
+   "page": 107,
    "url": "https://longwarindex.app/roster/tallarn_mukaali_riders/",
    "source": "Codex: Imperial Guard",
    "role": "Fast Attack",
@@ -24927,7 +25230,7 @@
   {
    "id": "codex/imperial_guard/roster/tank_section",
    "name": "Tank Section",
-   "page": 106,
+   "page": 109,
    "url": "https://longwarindex.app/roster/tank_section/",
    "source": "Codex: Imperial Guard",
    "role": "Heavy Support",
@@ -25099,15 +25402,15 @@
       {
        "id": "hippogriff_afv",
        "name": "Hippogriff AFV",
-       "points": 75,
+       "points": 65,
        "pricing": "each",
        "max": 3,
        "add_unit": {
         "datasheet": "codex/imperial_guard/roster/hippogriff_afv",
         "count": 1
        },
-       "print_defect": "The book prints \"Hippogriff AFV for 100pts each\". The Hippogriff AFV datasheet costs 75 Points. This data reads this as 75pts each.",
-       "member_points": 75
+       "print_defect": "The book prints \"Hippogriff AFV for 100pts each\". The Hippogriff AFV datasheet costs 65 Points. This data reads this as 65pts each.",
+       "member_points": 65
       }
      ]
     }
@@ -25116,7 +25419,7 @@
   {
    "id": "codex/imperial_guard/roster/tarantula_battery",
    "name": "Tarantula Battery",
-   "page": 121,
+   "page": 124,
    "url": "https://longwarindex.app/roster/tarantula_battery_imperial_guard/",
    "source": "Codex: Imperial Guard",
    "role": "Heavy Support",
@@ -25382,7 +25685,7 @@
   {
    "id": "codex/imperial_guard/roster/tauros",
    "name": "Tauros",
-   "page": 102,
+   "page": 105,
    "url": "https://longwarindex.app/roster/tauros/",
    "source": "Codex: Imperial Guard",
    "role": "Fast Attack",
@@ -25680,7 +25983,7 @@
   {
    "id": "codex/imperial_guard/roster/taurox_armoured_car",
    "name": "Taurox Armoured Car",
-   "page": 85,
+   "page": 88,
    "url": "https://longwarindex.app/roster/taurox_armoured_car_imperial_guard/",
    "source": "Codex: Imperial Guard",
    "role": "Dedicated Transport",
@@ -25846,7 +26149,7 @@
   {
    "id": "codex/imperial_guard/roster/taurox_prime_armoured_car",
    "name": "Taurox Prime Armoured Car",
-   "page": 77,
+   "page": 80,
    "url": "https://longwarindex.app/roster/taurox_prime_armoured_car_imperial_guard/",
    "source": "Codex: Imperial Guard",
    "role": "Elites",
@@ -26105,7 +26408,7 @@
   {
    "id": "codex/imperial_guard/roster/tempestus_scion_aquilon_squad",
    "name": "Tempestus Scion Aquilon Squad",
-   "page": 101,
+   "page": 104,
    "url": "https://longwarindex.app/roster/tempestus_scion_aquilon_squad_imperial_guard/",
    "source": "Codex: Imperial Guard",
    "role": "Fast Attack",
@@ -26738,7 +27041,7 @@
   {
    "id": "codex/imperial_guard/roster/tempestus_scion_squad",
    "name": "Tempestus Scion Squad",
-   "page": 76,
+   "page": 79,
    "url": "https://longwarindex.app/roster/tempestus_scion_squad_imperial_guard/",
    "source": "Codex: Imperial Guard",
    "role": "Elites",
@@ -27345,7 +27648,7 @@
   {
    "id": "codex/imperial_guard/roster/thunderer_siege_tank",
    "name": "Thunderer Siege Tank",
-   "page": 117,
+   "page": 120,
    "url": "https://longwarindex.app/roster/thunderer_siege_tank/",
    "source": "Codex: Imperial Guard",
    "role": "Heavy Support",
@@ -27528,7 +27831,7 @@
   {
    "id": "codex/imperial_guard/roster/valkyrie_dropship",
    "name": "Valkyrie Dropship",
-   "page": 90,
+   "page": 93,
    "url": "https://longwarindex.app/roster/valkyrie_dropship_imperial_guard/",
    "source": "Codex: Imperial Guard",
    "role": "Flyer",
@@ -27790,7 +28093,7 @@
   {
    "id": "codex/imperial_guard/roster/veteran_squad",
    "name": "Veteran Squad",
-   "page": 56,
+   "page": 59,
    "url": "https://longwarindex.app/roster/veteran_squad_imperial_guard/",
    "source": "Codex: Imperial Guard",
    "role": "Troops",
@@ -28670,7 +28973,7 @@
   {
    "id": "codex/imperial_guard/roster/vulture_gunship",
    "name": "Vulture Gunship",
-   "page": 91,
+   "page": 94,
    "url": "https://longwarindex.app/roster/vulture_gunship/",
    "source": "Codex: Imperial Guard",
    "role": "Flyer",
@@ -28932,7 +29235,7 @@
   {
    "id": "codex/imperial_guard/roster/wyrdvane_psykers",
    "name": "Wyrdvane Psykers",
-   "page": 75,
+   "page": 78,
    "url": "https://longwarindex.app/roster/wyrdvane_psykers/",
    "source": "Codex: Imperial Guard",
    "role": "Elites",
@@ -29032,7 +29335,7 @@
   {
    "id": "codex/imperial_guard/roster/wyvern_suppression_tank",
    "name": "Wyvern Suppression Tank",
-   "page": 110,
+   "page": 113,
    "url": "https://longwarindex.app/roster/wyvern_suppression_tank_imperial_guard/",
    "source": "Codex: Imperial Guard",
    "role": "Heavy Support",

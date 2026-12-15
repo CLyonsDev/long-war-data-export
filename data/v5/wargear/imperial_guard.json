@@ -1,5 +1,5 @@
 {
- "data_version": "f28e6fa2c234878a",
+ "data_version": "e006cd86b6fe646c",
  "format": 1,
  "faction": "imperial_guard",
  "wargear": [
@@ -93,7 +93,10 @@
    "section": "Wargear",
    "page": 8,
    "url": "https://longwarindex.app/wargear/slab_shield/",
-   "text": "A model with this Wargear has a 2+ Armour save if they remained stationary in the movement phase. In addition, any charges against a unit which contains 2 or more models with this wargear is considered a Disordered Charge."
+   "text": "A model with this Wargear has a 2+ Armour save. In addition, any charges against a unit which contains 2 or more models with this wargear is considered a Disordered Charge.",
+   "effects": {
+    "armour_save": "2+"
+   }
   },
   {
    "id": "grav_chute",
@@ -134,7 +137,7 @@
    "id": "artificer_refractor_helm",
    "name": "Artificer Refractor Helm",
    "section": "Wargear",
-   "page": 40,
+   "page": 42,
    "url": "https://longwarindex.app/wargear/artificer_refractor_helm/",
    "text": "A model with this wargear has a 3+ Invulnerable save.",
    "effects": {
@@ -243,8 +246,8 @@
    "section": "Relics",
    "page": 9,
    "url": "https://longwarindex.app/wargear/the_deathmask_of_ollanius/",
-   "text": "One unit in your army with the Character special rule and Infantry type that does not have the Unique keyword and no other Relic Wargear may purchase this wargear. A model equipped with this relic wargear gains a 4+ Invulnerable save and the Feel no Pain (5+) and Battle-Hardened special rules.",
-   "text_markup": "One unit in your army with the Character special rule and Infantry type that does not have the <rb>Unique</rb> keyword and no other Relic Wargear may purchase this wargear. A model equipped with this relic wargear gains a 4+ Invulnerable save and the Feel no Pain (5+) and Battle-Hardened special rules.",
+   "text": "One unit in your army with the Character special rule and Infantry or Cavalry type that does not have the Unique keyword and no other Relic Wargear may purchase this wargear. A model equipped with this relic wargear gains a 4+ Invulnerable save and the Feel no Pain (5+) and Battle-Hardened special rules.",
+   "text_markup": "One unit in your army with the Character special rule and <bb>Infantry</bb> or <bb>Cavalry</bb> type that does not have the <rb>Unique</rb> keyword and no other Relic Wargear may purchase this wargear. A model equipped with this relic wargear gains a 4+ Invulnerable save and the Feel no Pain (5+) and Battle-Hardened special rules.",
    "effects": {
     "invulnerable_save": "4+",
     "rules": [
@@ -263,11 +266,105 @@
    }
   },
   {
+   "id": "aquilan_eye",
+   "name": "Aquilan Eye",
+   "section": "Relics",
+   "page": 9,
+   "url": "https://longwarindex.app/wargear/aquilan_eye/",
+   "text": "One unit in your army with the Character special rule and Infantry or Cavalry type that does not have the Unique keyword and no other Relic Wargear may purchase this wargear. A model equipped with this relic wargear can select a single enemy unit on the battlefield at the start of each Shooting Phase. All Imperial Guard units with a Vox Caster can re-roll Wound and Penetration rolls against the selected target that Phase.",
+   "text_markup": "One unit in your army with the Character special rule and <bb>Infantry</bb> or <bb>Cavalry</bb> type that does not have the <rb>Unique</rb> keyword and no other Relic Wargear may purchase this wargear. A model equipped with this relic wargear can select a single enemy unit on the battlefield at the start of each Shooting Phase. All <rb>Imperial Guard</rb> units with a Vox Caster can re-roll Wound and Penetration rolls against the selected target that Phase."
+  },
+  {
+   "id": "armour_of_armageddon",
+   "name": "Armour of Armageddon",
+   "section": "Relics",
+   "page": 10,
+   "url": "https://longwarindex.app/wargear/armour_of_armageddon/",
+   "text": "One unit in your army with the Character special rule and Infantry or Cavalry type that does not have the Unique keyword and no other Relic Wargear may purchase this wargear. A model equipped with this relic wargear gains a 2+ Armour Save and can re-roll Invulnerable saves against weapons with the Blast (x) or Spray special rules.",
+   "text_markup": "One unit in your army with the Character special rule and <bb>Infantry</bb> or <bb>Cavalry</bb> type that does not have the <rb>Unique</rb> keyword and no other Relic Wargear may purchase this wargear. A model equipped with this relic wargear gains a 2+ Armour Save and can re-roll Invulnerable saves against weapons with the Blast (x) or Spray special rules.",
+   "effects": {
+    "armour_save": "2+"
+   }
+  },
+  {
+   "id": "kurovs_aquila",
+   "name": "Kurov's Aquila",
+   "section": "Relics",
+   "page": 10,
+   "url": "https://longwarindex.app/wargear/kurovs_aquila/",
+   "text": "One unit in your army with the Character special rule that does not have the Unique keyword and no other Relic Wargear may purchase this wargear. If a model with this relic wargear is included in your army, generate an additional 2 Command Points each Battle Round.",
+   "text_markup": "One unit in your army with the Character special rule that does not have the <rb>Unique</rb> keyword and no other Relic Wargear may purchase this wargear. If a model with this relic wargear is included in your army, generate an additional 2 Command Points each Battle Round."
+  },
+  {
+   "id": "laurels_of_command",
+   "name": "Laurels of Command",
+   "section": "Relics",
+   "page": 10,
+   "url": "https://longwarindex.app/wargear/laurels_of_command/",
+   "text": "One unit in your army with the Character special rule that does not have the Unique keyword and no other Relic Wargear may purchase this wargear. A model equipped with this relic wargear and any attached unit automatically pass Pinning and Panic tests.",
+   "text_markup": "One unit in your army with the Character special rule that does not have the <rb>Unique</rb> keyword and no other Relic Wargear may purchase this wargear. A model equipped with this relic wargear and any attached unit automatically pass Pinning and Panic tests."
+  },
+  {
+   "id": "shield_of_sturnn",
+   "name": "Shield of Sturnn",
+   "section": "Relics",
+   "page": 10,
+   "url": "https://longwarindex.app/wargear/shield_of_sturnn/",
+   "text": "One unit in your army with the Character special rule and Infantry or Cavalry type that does not have the Unique keyword and no other Relic Wargear may purchase this wargear. A model equipped with this relic wargear gains a 3+ Armour Save and the Battle-Hardened special rule.",
+   "text_markup": "One unit in your army with the Character special rule and <bb>Infantry</bb> or <bb>Cavalry</bb> type that does not have the <rb>Unique</rb> keyword and no other Relic Wargear may purchase this wargear. A model equipped with this relic wargear gains a 3+ Armour Save and the Battle-Hardened special rule.",
+   "effects": {
+    "armour_save": "3+",
+    "rules": [
+     {
+      "rule": "universal_special_rules/battle_hardened",
+      "name": "Battle-Hardened",
+      "url": "https://longwarindex.app/universal_special_rules/battle_hardened/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "barbicants_key",
+   "name": "Barbicant's Key",
+   "section": "Relics",
+   "page": 11,
+   "url": "https://longwarindex.app/wargear/barbicants_key/",
+   "text": "One unit in your army with the Character special rule and Infantry or Cavalry type that does not have the Unique keyword and no other Relic Wargear may purchase this wargear. Once per game, a model with this relic wargear (this includes its whole unit if it is a Company Command Squad or Platoon Command Squad), at the start of your Movement Phase can be removed from the battlefield and placed back on the battlefield anywhere more than 9\" away from any enemy models.",
+   "text_markup": "One unit in your army with the Character special rule and <bb>Infantry</bb> or <bb>Cavalry</bb> type that does not have the <rb>Unique</rb> keyword and no other Relic Wargear may purchase this wargear. Once per game, a model with this relic wargear (this includes its whole unit if it is a <bb>Company Command Squad</bb> or <bb>Platoon Command Squad</bb>), at the start of your Movement Phase can be removed from the battlefield and placed back on the battlefield anywhere more than 9\" away from any enemy models."
+  },
+  {
+   "id": "medal_of_macharia",
+   "name": "Medal of Macharia",
+   "section": "Relics",
+   "page": 11,
+   "url": "https://longwarindex.app/wargear/medal_of_macharia/",
+   "text": "One unit in your army with the Character special rule that does not have the Unique keyword and no other Relic Wargear may purchase this wargear. A model with this relic wargear gains +1 to their Leadership (LD) characteristic and the Officer (1) special rule. If the unit already has the Officer (x) special rule, increase it by +1.",
+   "text_markup": "One unit in your army with the Character special rule that does not have the <rb>Unique</rb> keyword and no other Relic Wargear may purchase this wargear. A model with this relic wargear gains +1 to their Leadership (LD) characteristic and the Officer (1) special rule. If the unit already has the Officer (x) special rule, increase it by +1.",
+   "effects": {
+    "stat_mods": [
+     {
+      "characteristic": "Ld",
+      "delta": 1
+     }
+    ],
+    "rules": [
+     {
+      "rule": "codex/imperial_guard/special_rules/officer",
+      "name": "Officer",
+      "param": "1",
+      "url": "https://longwarindex.app/special_rules/officer/",
+      "mode": "raise_or_grant",
+      "by": 1
+     }
+    ]
+   }
+  },
+  {
    "id": "re_breather_mask",
    "name": "Re-Breather Mask",
    "section": "Datasheet",
    "datasheet": "Armageddon Storm Troopers",
-   "page": 60,
+   "page": 63,
    "url": "https://longwarindex.app/wargear/re_breather_mask/",
    "text": "A model with this wargear may re-roll save rolls (Armour only) against wounds caused by weapons with the Poison (x) special rule."
   },
@@ -276,7 +373,7 @@
    "name": "Carcass Shells",
    "section": "Datasheet",
    "datasheet": "Krieg Combat Engineer Squad",
-   "page": 63,
+   "page": 66,
    "url": "https://longwarindex.app/wargear/carcass_shells/",
    "text": "A unit with this upgrade gains the Poison (2+) special rule on all equipped Shotguns.",
    "effects": {
@@ -302,7 +399,7 @@
    "name": "Shield Plate",
    "section": "Datasheet",
    "datasheet": "Field Battery",
-   "page": 78,
+   "page": 81,
    "url": "https://longwarindex.app/wargear/shield_plate/",
    "text": "A model with this wargear has a 4+ Armour save. A model with this wargear may re-roll all save rolls (Armour saves only) against weapons with the Blast, Large Blast and Spray special rules.",
    "effects": {
@@ -314,7 +411,7 @@
    "name": "Trip Wire Traps",
    "section": "Datasheet",
    "datasheet": "Ratling Squad",
-   "page": 75,
+   "page": 78,
    "url": "https://longwarindex.app/wargear/trip_wire_traps/",
    "text": "A unit that includes a model equipped with this wargear treats all charges against this unit as Disordered Charges."
   },
@@ -323,7 +420,7 @@
    "name": "Las Gun Array",
    "section": "Datasheet",
    "datasheet": "Chimera APC",
-   "page": 83,
+   "page": 86,
    "url": "https://longwarindex.app/wargear/lasgun_array_imperial_guard/",
    "text": "If this unit is transporting Embarked models, it may make an additional 6 Attacks in the Combat Phase at its normal initiative with its Guard Crew Weapons."
   },
@@ -332,7 +429,7 @@
    "name": "Jump Pack",
    "section": "Datasheet",
    "datasheet": "Tempestus Scion Aquilon Squad",
-   "page": 101,
+   "page": 104,
    "url": "https://longwarindex.app/wargear/jump_pack_imperial_guard/",
    "text": "A unit that is equipped with a Jump Pack increases its Movement (M) characteristic to 12\". The model gains the Hammer of Wrath (1), Bulky (2), Fly, and Deep Strike special rules.",
    "effects": {
@@ -373,7 +470,7 @@
    "name": "Galvanic Generator",
    "section": "Datasheet",
    "datasheet": "Tauros",
-   "page": 102,
+   "page": 105,
    "url": "https://longwarindex.app/wargear/galvanic_generator/",
    "text": "A model with this wargear has a 5+ Invulnerable save.",
    "effects": {
@@ -385,7 +482,7 @@
    "name": "Target Finder",
    "section": "Datasheet",
    "datasheet": "Baneblade Super Heavy Tank",
-   "page": 123,
+   "page": 126,
    "url": "https://longwarindex.app/wargear/target_finder_imperial_guard/",
    "text": "A model equipped with this wargear gains +1 to their Ballistic Skill (BS) characteristic. Per the core rules, multiple of this effect do not stack.",
    "effects": {
@@ -402,7 +499,7 @@
    "name": "Sensor Relay",
    "section": "Datasheet",
    "datasheet": "Bastion",
-   "page": 127,
+   "page": 130,
    "url": "https://longwarindex.app/wargear/sensor_relay_imperial_guard/",
    "text": "Enemy units may not arrive from Deep Strike within 9\" of a model equipped with this Wargear."
   },
@@ -411,7 +508,7 @@
    "name": "Air Defence Relay",
    "section": "Datasheet",
    "datasheet": "Tarantula Battery",
-   "page": 121,
+   "page": 124,
    "url": "https://longwarindex.app/wargear/air_defence_relay_imperial_guard/",
    "text": "If a unit has a model equipped with this wargear, the entire unit gains the Skyfire special rule on all shooting weapons they are equipped with. In addition, this unit may always target enemy units with the Fly special rule even if it is not the closest visible unit in range."
   }
