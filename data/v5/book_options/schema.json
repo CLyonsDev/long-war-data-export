@@ -643,6 +643,15 @@
            "type": "string",
            "pattern": "^[2-6]\\+$",
            "description": "The save of the model that takes the choice."
+          },
+          "text": {
+           "type": "string",
+           "minLength": 1,
+           "description": "Optional. The sentence of the page that tells what the nested choice does (for example a choice of Paragon of their Chapter). The sentence is book text."
+          },
+          "text_markup": {
+           "type": "string",
+           "description": "text with the colour tags of the page: <rb>...</rb> marks a red keyword and <bb>...</bb> a blue unit name. Without these tags it is equal to text, character for character. No tag contains another tag, and no tag continues past a line break. Absent if the page marks no word of the sentence."
           }
          }
         }

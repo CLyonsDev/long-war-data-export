@@ -435,6 +435,10 @@
       "null"
      ],
      "description": "The name that the book prints when it is another name than the item, for example \"Daemon Engine Plate\". null: the book does not print this item in this kit, but this data adds it."
+    },
+    "rule": {
+     "$ref": "#/$defs/rule_entry",
+     "description": "Only for a {name} item: the unit special rule that the kit line names (for example Firing Deck). The key gives the unit no rule. The unit has the rule from rules or optional_rules."
     }
    },
    "oneOf": [
@@ -442,7 +446,12 @@
      "required": [
       "kind",
       "id"
-     ]
+     ],
+     "not": {
+      "required": [
+       "rule"
+      ]
+     }
     },
     {
      "required": [
