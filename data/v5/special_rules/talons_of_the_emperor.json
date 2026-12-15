@@ -1,5 +1,5 @@
 {
- "data_version": "a36a665d91b2e912",
+ "data_version": "6aadd8ab3edba16d",
  "format": 1,
  "faction": "talons_of_the_emperor",
  "special_rules": [
@@ -426,7 +426,9 @@
           "quote": "All Custodes Infantry and Walker type units in your army gain the Sweeping (1) special rule on all Melee weapons they are equipped with"
          }
         ]
-       }
+       },
+       "text": "All Custodes Infantry and Walker type units in your army gain the Sweeping (1) special rule on all Melee weapons they are equipped with except for 'Close Combat Weapons' or 'Custodes Crew Weapons'.",
+       "text_markup": "All <rb>Custodes</rb> Infantry and Walker type units in your army gain the Sweeping (1) special rule on all Melee weapons they are equipped with except for 'Close Combat Weapons' or 'Custodes Crew Weapons'."
       },
       {
        "id": "emissaries_imperatus",
@@ -435,19 +437,23 @@
        "pricing": "flat",
        "army": {
         "extra_allied_detachments": 1
-       }
+       },
+       "text": "Your army may take a second Allied Detachment during the 'Mustering the army' step of the game in addition to any allowed by your Battlepack."
       },
       {
        "id": "shadowkeepers",
        "name": "Shadowkeepers",
        "points": 0,
-       "pricing": "flat"
+       "pricing": "flat",
+       "text": "Custodes units in your army count as controlling an objective so long as there is 1 model from a Custodes unit within 12\" of the Objective.",
+       "text_markup": "<rb>Custodes</rb> units in your army count as controlling an objective so long as there is 1 model from a <rb>Custodes</rb> unit within 12\" of the Objective."
       },
       {
        "id": "solar_watch",
        "name": "Solar Watch",
        "points": 0,
-       "pricing": "flat"
+       "pricing": "flat",
+       "text": "Custodes units in your army in your deployment zone automatically pass all Pinning and Panic tests."
       }
      ]
     }

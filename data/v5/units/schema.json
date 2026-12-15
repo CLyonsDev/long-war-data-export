@@ -1162,6 +1162,15 @@
      "type": "string",
      "description": "The unit type of the model that takes the choice. It replaces the unit type of each item that the choice adds and of each rule that the model holds. Apply it after the item effects."
     },
+    "text": {
+     "type": "string",
+     "minLength": 1,
+     "description": "Optional. The sentence of the page that tells what the choice does, when the other keys of the choice do not tell it (for example a Shield Host of Tribune of the Shield Host). The sentence is book text."
+    },
+    "text_markup": {
+     "type": "string",
+     "description": "text with the colour tags of the page: <rb>...</rb> marks a red keyword and <bb>...</bb> a blue unit name. Without these tags it is equal to text, character for character. No tag contains another tag, and no tag continues past a line break. Absent if the page marks no word of the sentence."
+    },
     "army": {
      "type": "object",
      "additionalProperties": false,
