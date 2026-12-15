@@ -1,5 +1,5 @@
 {
- "data_version": "0a33744c385d416e",
+ "data_version": "a36a665d91b2e912",
  "format": 1,
  "faction": "talons_of_the_emperor",
  "special_rules": [
@@ -7,7 +7,7 @@
    "id": "codex/talons_of_the_emperor/special_rules/anathema",
    "name": "Anathema",
    "kind": "army",
-   "page": 4,
+   "page": 5,
    "url": "https://longwarindex.app/special_rules/anathema/",
    "references": [
     "special_rules/psychic_weapon"
@@ -19,7 +19,7 @@
    "id": "codex/talons_of_the_emperor/special_rules/binding",
    "name": "Binding",
    "kind": "weapon",
-   "page": 12,
+   "page": 14,
    "url": "https://longwarindex.app/special_rules/binding_talons_of_the_emperor/",
    "references": [
     "special_rules/pinning"
@@ -31,7 +31,7 @@
    "id": "codex/talons_of_the_emperor/special_rules/emperors_own",
    "name": "Emperor's Own",
    "kind": "army",
-   "page": 4,
+   "page": 5,
    "url": "https://longwarindex.app/special_rules/emperors_own/",
    "references": [
     "universal_special_rules/stubborn"
@@ -51,7 +51,7 @@
    "id": "codex/talons_of_the_emperor/special_rules/ex_oblivio",
    "name": "Ex Oblivio",
    "kind": "datasheet",
-   "page": 25,
+   "page": 28,
    "url": "https://longwarindex.app/special_rules/ex_oblivio/",
    "references": [
     "special_rules/bane"
@@ -62,7 +62,7 @@
    "id": "codex/talons_of_the_emperor/special_rules/heralding_rider",
    "name": "Heralding Rider",
    "kind": "datasheet",
-   "page": 27,
+   "page": 30,
    "url": "https://longwarindex.app/special_rules/heralding_rider/",
    "references": [
     "universal_special_rules/outflank"
@@ -74,7 +74,7 @@
    "name": "Machine Spirit",
    "datasheet": "Coronus Grav-Carrier",
    "kind": "datasheet",
-   "page": 39,
+   "page": 42,
    "url": "https://longwarindex.app/special_rules/machine_spirit_coronus_grav_carrier/",
    "text": "This unit may always set to Overwatch, even if it made a shooting attack in the Shooting phase. However, it may only perform the attack with one weapon it is equipped with if it did so."
   },
@@ -83,15 +83,29 @@
    "name": "Machine Spirit",
    "datasheet": "Orion Assault Dropship",
    "kind": "datasheet",
-   "page": 52,
+   "page": 55,
    "url": "https://longwarindex.app/special_rules/machine_spirit_orion_assault_dropship/",
    "text": "This unit may always set to Overwatch, even if it made a shooting attack in the Shooting phase."
+  },
+  {
+   "id": "codex/talons_of_the_emperor/special_rules/martial_katah",
+   "name": "Martial Ka'tah",
+   "kind": "datasheet",
+   "page": 26,
+   "url": "https://longwarindex.app/special_rules/martial_katah/",
+   "references": [
+    "special_rules/sweeping",
+    "universal_special_rules/tank_hunters",
+    "universal_special_rules/monster_hunter",
+    "special_rules/murderous_strike"
+   ],
+   "text": "A model with this special rule may select 1 of the following Ka'tah to use at the start of their Movement Phase. The effects last until the start of your next Movement Phase.\n\n- Calistus: The Shield Captain and their attached unit automatically set to Overwatch at the start of the opponent's Charge Phase.\n- Dacatari: The Shield Captain gains the Sweeping (1) special rule on all weapons they are equipped with. If they already have the Sweeping (x) special rule improve by 1.\n- Kaptaris: Enemy units engaged with the Shield Captain may not perform Retreat Moves and may not Fall Back as part of failing a Panic Test.\n- Rendax: The Shield Captain gains the Tank Hunter or Monster Hunter special rule.\n- Salvus: The Shield Captain gains the Murderous Strike (5+) special rule on all weapons they are equipped with."
   },
   {
    "id": "codex/talons_of_the_emperor/special_rules/marked_for_death",
    "name": "Marked for Death",
    "kind": "datasheet",
-   "page": 37,
+   "page": 40,
    "url": "https://longwarindex.app/special_rules/marked_for_death/",
    "references": [
     "special_rules/rending"
@@ -102,7 +116,7 @@
    "id": "codex/talons_of_the_emperor/special_rules/psyk_out",
    "name": "Psyk-Out",
    "kind": "weapon",
-   "page": 9,
+   "page": 11,
    "url": "https://longwarindex.app/special_rules/psyk_out_talons_of_the_emperor/",
    "text": "Any time a Psyker unit suffers a hit from a weapon with this special rule, they automatically suffer a Perils of the Warp after the hit is resolved.",
    "text_markup": "Any time a <rb>Psyker</rb> unit suffers a hit from a weapon with this special rule, they automatically suffer a Perils of the Warp after the hit is resolved."
@@ -111,7 +125,7 @@
    "id": "codex/talons_of_the_emperor/special_rules/raptor_cry",
    "name": "Raptor Cry",
    "kind": "datasheet",
-   "page": 45,
+   "page": 48,
    "url": "https://longwarindex.app/special_rules/raptor_cry/",
    "references": [
     "universal_special_rules/outflank"
@@ -122,7 +136,7 @@
    "id": "codex/talons_of_the_emperor/special_rules/relentless_tracker",
    "name": "Relentless Tracker",
    "kind": "datasheet",
-   "page": 45,
+   "page": 48,
    "url": "https://longwarindex.app/special_rules/relentless_tracker/",
    "text": "If this unit includes a Cyber Mastiff model, it may move an additional D3\" when the unit Advances."
   },
@@ -130,7 +144,7 @@
    "id": "codex/talons_of_the_emperor/special_rules/reliable_machine_spirit",
    "name": "Reliable Machine Spirit",
    "kind": "datasheet",
-   "page": 38,
+   "page": 41,
    "url": "https://longwarindex.app/special_rules/reliable_machine_spirit_talons_of_the_emperor/",
    "text": "When a unit with this special rule would be destroyed. Embarked units are not required to roll for models inside being slain (see Rule 10.2 in the core rules)."
   },
@@ -138,7 +152,7 @@
    "id": "codex/talons_of_the_emperor/special_rules/savage_fighter",
    "name": "Savage Fighter",
    "kind": "datasheet",
-   "page": 45,
+   "page": 48,
    "url": "https://longwarindex.app/special_rules/savage_fighter/",
    "references": [
     "universal_special_rules/furious_charge"
@@ -163,16 +177,16 @@
    "id": "codex/talons_of_the_emperor/special_rules/the_captain_general_of_the_ten_thousand",
    "name": "The Captain General of the Ten Thousand",
    "kind": "warlord_trait",
-   "page": 28,
+   "page": 31,
    "url": "https://longwarindex.app/special_rules/the_captain_general_of_the_ten_thousand/",
-   "text": "Any friendly Imperium unit which can draw visibility to this unit adds 1 to the number of wounds inflicted in the Combat Phase for the purposes of combat resolution and determining who won combat.",
-   "text_markup": "Any friendly <rb>Imperium</rb> unit which can draw visibility to this unit adds 1 to the number of wounds inflicted in the Combat Phase for the purposes of combat resolution and determining who won combat."
+   "text": "Any friendly Imperium unit which can draw visibility to this unit adds 2 to the number of wounds inflicted in the Combat Phase for the purposes of combat resolution and determining who won combat.",
+   "text_markup": "Any friendly <rb>Imperium</rb> unit which can draw visibility to this unit adds 2 to the number of wounds inflicted in the Combat Phase for the purposes of combat resolution and determining who won combat."
   },
   {
    "id": "codex/talons_of_the_emperor/special_rules/the_sodality",
    "name": "The Sodality",
    "kind": "army",
-   "page": 4,
+   "page": 5,
    "url": "https://longwarindex.app/special_rules/the_sodality/",
    "text": "Coherency for units with this special rule is 3\" horizontal and 9\" vertical instead of 2\" horizontal and 6\" vertical. In addition, units with this special rule always count as outnumbering enemy models when contesting objectives regardless of the number of enemy models that are actually contesting the objective."
   },
@@ -180,7 +194,7 @@
    "id": "codex/talons_of_the_emperor/special_rules/toughened_scale",
    "name": "Toughened Scale",
    "kind": "datasheet",
-   "page": 45,
+   "page": 48,
    "url": "https://longwarindex.app/special_rules/toughened_scale/",
    "references": [
     "universal_special_rules/feel_no_pain"
@@ -205,14 +219,14 @@
    "name": "Transport",
    "datasheet": "Coronus Grav-Carrier",
    "kind": "datasheet",
-   "page": 39,
+   "page": 42,
    "url": "https://longwarindex.app/special_rules/transport_coronus_grav_carrier/",
-   "text": "This model can transport 6 Infantry models.",
-   "text_markup": "This model can transport 6 <bb>Infantry</bb> models.",
+   "text": "This model can transport 12 Infantry models.",
+   "text_markup": "This model can transport 12 <bb>Infantry</bb> models.",
    "effects": {
     "transport_capacity": {
      "type": "shared",
-     "n": 6,
+     "n": 12,
      "unit_types": [
       "Infantry"
      ]
@@ -224,7 +238,7 @@
    "name": "Transport",
    "datasheet": "Kharon Pattern Acquisitor",
    "kind": "datasheet",
-   "page": 40,
+   "page": 43,
    "url": "https://longwarindex.app/special_rules/transport_kharon_pattern_acquisitor/",
    "references": [
     "universal_special_rules/bulky"
@@ -254,7 +268,7 @@
    "name": "Transport",
    "datasheet": "Land Raider",
    "kind": "datasheet",
-   "page": 48,
+   "page": 51,
    "url": "https://longwarindex.app/special_rules/transport_land_raider_talons_of_the_emperor/",
    "text": "This model can transport 10 Infantry models.",
    "text_markup": "This model can transport 10 <bb>Infantry</bb> models.",
@@ -273,7 +287,7 @@
    "name": "Transport",
    "datasheet": "Null Maiden Rhino APC",
    "kind": "datasheet",
-   "page": 38,
+   "page": 41,
    "url": "https://longwarindex.app/special_rules/transport_null_maiden_rhino_apc/",
    "references": [
     "universal_special_rules/bulky"
@@ -303,16 +317,16 @@
    "name": "Transport",
    "datasheet": "Orion Assault Dropship",
    "kind": "datasheet",
-   "page": 52,
+   "page": 55,
    "url": "https://longwarindex.app/special_rules/transport_orion_assault_dropship/",
-   "text": "This model can transport 10 Infantry models. It may also Transport 1 Dreadnought model.",
-   "text_markup": "This model can transport 10 <bb>Infantry</bb> models. It may also Transport 1 Dreadnought model.",
+   "text": "This model can transport 14 Infantry models. It may also Transport 1 Dreadnought model.",
+   "text_markup": "This model can transport 14 <bb>Infantry</bb> models. It may also Transport 1 Dreadnought model.",
    "effects": {
     "transport_capacity": {
      "type": "per_unit_type",
      "limits": [
       {
-       "n": 10,
+       "n": 14,
        "unit_types": [
         "Infantry"
        ]
@@ -336,10 +350,114 @@
    }
   },
   {
+   "id": "codex/talons_of_the_emperor/special_rules/tribune_of_the_shield_host",
+   "name": "Tribune of the Shield Host",
+   "kind": "datasheet",
+   "page": 26,
+   "url": "https://longwarindex.app/special_rules/tribune_of_the_shield_host/",
+   "references": [
+    "special_rules/sweeping",
+    "special_rules/pinning"
+   ],
+   "text": "If a model with this special rule is your Warlord, select one of the following traits to represent your Shield Host. All Custodes models with this special rule gain the special rule for the remainder of the battle even if the Shield Captain is slain. This Shield Host is selected when building your army:\n\n- The Dread Host: All Custodes Infantry and Walker type units in your army gain the Sweeping (1) special rule on all Melee weapons they are equipped with except for 'Close Combat Weapons' or 'Custodes Crew Weapons'.\n- Emissaries Imperatus: Your army may take a second Allied Detachment during the 'Mustering the army' step of the game in addition to any allowed by your Battlepack.\n- Shadowkeepers: Custodes units in your army count as controlling an objective so long as there is 1 model from a Custodes unit within 12\" of the Objective.\n- Solar Watch: Custodes units in your army in your deployment zone automatically pass all Pinning and Panic tests.",
+   "text_markup": "If a model with this special rule is your Warlord, select one of the following traits to represent your Shield Host. All <rb>Custodes</rb> models with this special rule gain the special rule for the remainder of the battle even if the Shield Captain is slain. This Shield Host is selected when building your army:\n\n- The Dread Host: All <rb>Custodes</rb> Infantry and Walker type units in your army gain the Sweeping (1) special rule on all Melee weapons they are equipped with except for 'Close Combat Weapons' or 'Custodes Crew Weapons'.\n- Emissaries Imperatus: Your army may take a second Allied Detachment during the 'Mustering the army' step of the game in addition to any allowed by your Battlepack.\n- Shadowkeepers: <rb>Custodes</rb> units in your army count as controlling an objective so long as there is 1 model from a <rb>Custodes</rb> unit within 12\" of the Objective.\n- Solar Watch: Custodes units in your army in your deployment zone automatically pass all Pinning and Panic tests.",
+   "options": [
+    {
+     "id": "shield_host",
+     "label": "select one of the following traits to represent your Shield Host.",
+     "printed": "If a model with this special rule is your Warlord, select one of the following traits to represent your Shield Host.",
+     "takers": {
+      "scope": "model"
+     },
+     "requires": [
+      {
+       "warlord": true
+      }
+     ],
+     "pick": {
+      "min": 1,
+      "max": 1
+     },
+     "choices": [
+      {
+       "id": "the_dread_host",
+       "name": "The Dread Host",
+       "points": 0,
+       "pricing": "flat",
+       "army": {
+        "weapon_rule_grants": [
+         {
+          "filters": [
+           {
+            "keywords": [
+             "Custodes"
+            ]
+           },
+           {
+            "unit_types": [
+             "Infantry",
+             "Walker"
+            ]
+           }
+          ],
+          "rule": {
+           "rule": "special_rules/sweeping",
+           "name": "Sweeping",
+           "param": "1",
+           "url": "https://longwarindex.app/special_rules/sweeping/"
+          },
+          "weapon_types": [
+           "Melee"
+          ],
+          "except_weapons": [
+           {
+            "kind": "weapon",
+            "id": "close_combat_weapon"
+           },
+           {
+            "kind": "weapon",
+            "id": "dreadnought_close_combat_weapon"
+           },
+           {
+            "kind": "weapon",
+            "id": "custodes_crew_weapons"
+           }
+          ],
+          "quote": "All Custodes Infantry and Walker type units in your army gain the Sweeping (1) special rule on all Melee weapons they are equipped with"
+         }
+        ]
+       }
+      },
+      {
+       "id": "emissaries_imperatus",
+       "name": "Emissaries Imperatus",
+       "points": 0,
+       "pricing": "flat",
+       "army": {
+        "extra_allied_detachments": 1
+       }
+      },
+      {
+       "id": "shadowkeepers",
+       "name": "Shadowkeepers",
+       "points": 0,
+       "pricing": "flat"
+      },
+      {
+       "id": "solar_watch",
+       "name": "Solar Watch",
+       "points": 0,
+       "pricing": "flat"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "codex/talons_of_the_emperor/special_rules/twice_victor_of_the_blood_games",
    "name": "Twice Victor of the Blood Games",
    "kind": "datasheet",
-   "page": 28,
+   "page": 31,
    "url": "https://longwarindex.app/special_rules/twice_victor_of_the_blood_games/",
    "references": [
     "universal_special_rules/scout"
@@ -350,7 +468,7 @@
    "id": "codex/talons_of_the_emperor/special_rules/void_knights",
    "name": "Void Knights",
    "kind": "datasheet",
-   "page": 35,
+   "page": 38,
    "url": "https://longwarindex.app/special_rules/void_knights/",
    "text": "All friendly units within 6\" of this unit cannot be targeted by Psychic Powers and or Psychic Weapons. In addition, enemy units within 3\" of allied units under this effect do not gain the benefit of Psychic Powers. Only one unit in your army may be upgraded to be Void Knights.",
    "effects": {

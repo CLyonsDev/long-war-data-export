@@ -1948,6 +1948,113 @@
     "unit_type": {
      "type": "string",
      "description": "The unit type of the model that takes the choice. It replaces the unit type of each item that the choice adds and of each rule that the model holds. Apply it after the item effects."
+    },
+    "army": {
+     "type": "object",
+     "additionalProperties": false,
+     "minProperties": 1,
+     "description": "The effects of the choice on the whole army. They apply while the holder meets the requires of the group (for example, while the unit is the Warlord).",
+     "properties": {
+      "extra_allied_detachments": {
+       "type": "integer",
+       "minimum": 1,
+       "description": "The army may take this number of Allied Detachments in addition to the number that the battle pack allows. With two or more held choices, the largest value applies. A rule that forbids Allied Detachments still forbids them."
+      },
+      "weapon_rule_grants": {
+       "type": "array",
+       "minItems": 1,
+       "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "filters",
+         "rule",
+         "quote"
+        ],
+        "properties": {
+         "filters": {
+          "type": "array",
+          "minItems": 1,
+          "description": "A unit of the army matches if it matches every filter.",
+          "items": {
+           "type": "object",
+           "additionalProperties": false,
+           "minProperties": 1,
+           "properties": {
+            "keywords": {
+             "type": "array",
+             "items": {
+              "type": "string"
+             },
+             "description": "The unit has all these keywords."
+            },
+            "any_keywords": {
+             "type": "array",
+             "items": {
+              "type": "string"
+             },
+             "description": "The unit has one of these keywords."
+            },
+            "unit_types": {
+             "type": "array",
+             "items": {
+              "type": "string"
+             },
+             "description": "Each model of the unit has one of these unit types."
+            },
+            "roles": {
+             "type": "array",
+             "items": {
+              "type": "string"
+             }
+            },
+            "datasheet_names": {
+             "type": "array",
+             "items": {
+              "type": "string"
+             }
+            },
+            "not": {
+             "const": true
+            }
+           }
+          }
+         },
+         "rule": {
+          "$ref": "#/$defs/rule_entry"
+         },
+         "weapon_types": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+           "enum": [
+            "Pistol",
+            "Rapid Fire",
+            "Assault",
+            "Heavy",
+            "Grenade",
+            "Melee"
+           ]
+          },
+          "description": "Only the weapon profiles of these types get the rule."
+         },
+         "except_weapons": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+           "$ref": "#/$defs/kit_item"
+          },
+          "description": "These weapons do not get the rule."
+         },
+         "quote": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The sentence of the text that states the grant."
+         }
+        }
+       }
+      }
+     }
     }
    }
   },
@@ -2071,6 +2178,10 @@
     "not_keyword": {
      "type": "string",
      "description": "The model does not have the keyword."
+    },
+    "warlord": {
+     "const": true,
+     "description": "The unit is the Warlord."
     }
    }
   },

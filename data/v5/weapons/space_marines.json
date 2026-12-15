@@ -1,5 +1,5 @@
 {
- "data_version": "62c9bb1f8a06ac5b",
+ "data_version": "e3e286a7ebb23d4e",
  "format": 1,
  "faction": "space_marines",
  "weapons": [
@@ -2417,6 +2417,30 @@
      "type": "Assault 1",
      "range": "24\"",
      "strength": "4",
+     "ap": "5",
+     "rules": [
+      {
+       "rule": "special_rules/blast",
+       "name": "Blast",
+       "param": "Small",
+       "url": "https://longwarindex.app/special_rules/blast/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "havoc_launcher",
+   "name": "Havoc Launcher",
+   "section": "armoury",
+   "subtype": "Grenade Weapons",
+   "page": 20,
+   "url": "https://longwarindex.app/weapons/havoc_launcher_space_marines/",
+   "profiles": [
+    {
+     "type": "Heavy 1",
+     "range": "24\"",
+     "strength": "5",
      "ap": "5",
      "rules": [
       {

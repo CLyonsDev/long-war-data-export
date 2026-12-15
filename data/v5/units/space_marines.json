@@ -1,5 +1,5 @@
 {
- "data_version": "11b9f1a64bbadbcc",
+ "data_version": "d0e50645b1189266",
  "format": 1,
  "faction": "space_marines",
  "units": [
@@ -4219,15 +4219,16 @@
      "count": 2,
      "groups": [
       "flamer",
-      "arm"
+      "arm",
+      "storm_bolter"
      ]
     }
    ],
    "options": [
     {
      "id": "flamer",
-     "label": "A Contemptor Dreadnought may exchange any of its Storm Bolters for a Flamer",
-     "printed": "A Contemptor Dreadnought may exchange any of its Storm Bolters for a Flamer.",
+     "label": "A Dreadnought may exchange any of its Storm Bolters for Flamers",
+     "printed": "A Dreadnought may exchange any of its Storm Bolters for Flamers.",
      "takers": {
       "scope": "model"
      },
@@ -4237,7 +4238,7 @@
      "choices": [
       {
        "id": "flamer",
-       "name": "Flamer",
+       "name": "Flamers",
        "points": 5,
        "pricing": "flat",
        "exchanges": [
@@ -4269,8 +4270,8 @@
     },
     {
      "id": "arm",
-     "label": "A Contemptor Dreadnought may exchange either of its Dreadnought Close Combat weapons & Storm Bolter for one of the following:",
-     "printed": "A Contemptor Dreadnought may exchange either of its Dreadnought Close Combat weapons & Storm Bolter for one of the following:",
+     "label": "A Dreadnought may exchange either of its Dreadnought Close Combat weapons & Storm Bolter for one of the following:",
+     "printed": "A Dreadnought may exchange either of its Dreadnought Close Combat weapons & Storm Bolter for one of the following:",
      "takers": {
       "scope": "model"
      },
@@ -4278,7 +4279,7 @@
      "choices": [
       {
        "id": "assault_cannon",
-       "name": "Assault Cannon",
+       "name": "An Assault Cannon",
        "points": 5,
        "pricing": "flat",
        "exchanges": [
@@ -4312,7 +4313,7 @@
       },
       {
        "id": "multi_melta",
-       "name": "Multi-Melta",
+       "name": "A Multi-Melta",
        "points": 10,
        "pricing": "flat",
        "exchanges": [
@@ -4346,7 +4347,7 @@
       },
       {
        "id": "linked_lascannon",
-       "name": "Linked Lascannon",
+       "name": "A Linked Lascannon",
        "points": 10,
        "pricing": "flat",
        "exchanges": [
@@ -4380,7 +4381,7 @@
       },
       {
        "id": "plasma_cannon",
-       "name": "Plasma Cannon",
+       "name": "A Plasma Cannon",
        "points": 10,
        "pricing": "flat",
        "exchanges": [
@@ -4414,7 +4415,7 @@
       },
       {
        "id": "linked_autocannon",
-       "name": "Linked Autocannon",
+       "name": "A Linked Autocannon",
        "points": 5,
        "pricing": "flat",
        "exchanges": [
@@ -4448,7 +4449,7 @@
       },
       {
        "id": "linked_heavy_bolter",
-       "name": "Linked Heavy Bolter",
+       "name": "A Linked Heavy Bolter",
        "points": 0,
        "pricing": "flat",
        "exchanges": [
@@ -4482,7 +4483,7 @@
       },
       {
        "id": "heavy_flamer",
-       "name": "Heavy Flamer",
+       "name": "A Heavy Flamer",
        "points": 0,
        "pricing": "flat",
        "exchanges": [
@@ -4513,6 +4514,207 @@
         "count": 1
        },
        "max": 2
+      }
+     ]
+    },
+    {
+     "id": "storm_bolter",
+     "label": "A model with a Dreadnought Close Combat Weapon may exchange its Storm Bolter for one of the following:",
+     "printed": "A model with a Dreadnought Close Combat Weapon may exchange its Storm Bolter for one of the following:",
+     "takers": {
+      "scope": "model"
+     },
+     "requires": [
+      {
+       "holds": [
+        {
+         "kind": "weapon",
+         "id": "dreadnought_close_combat_weapon"
+        }
+       ]
+      }
+     ],
+     "pick": {},
+     "choices": [
+      {
+       "id": "plasma_blaster",
+       "name": "Plasma Blaster",
+       "points": 10,
+       "pricing": "flat",
+       "exchanges": [
+        {
+         "remove": [
+          {
+           "kind": "weapon",
+           "id": "storm_bolter"
+          }
+         ],
+         "add": [
+          {
+           "kind": "weapon",
+           "id": "plasma_blaster"
+          }
+         ]
+        }
+       ],
+       "spends": {
+        "item": {
+         "kind": "weapon",
+         "id": "storm_bolter"
+        },
+        "count": 1
+       },
+       "max": 2
+      },
+      {
+       "id": "flamer",
+       "name": "Flamer",
+       "points": 5,
+       "pricing": "flat",
+       "exchanges": [
+        {
+         "remove": [
+          {
+           "kind": "weapon",
+           "id": "storm_bolter"
+          }
+         ],
+         "add": [
+          {
+           "kind": "weapon",
+           "id": "flamer"
+          }
+         ]
+        }
+       ],
+       "spends": {
+        "item": {
+         "kind": "weapon",
+         "id": "storm_bolter"
+        },
+        "count": 1
+       },
+       "max": 2
+      },
+      {
+       "id": "meltagun",
+       "name": "Meltagun",
+       "points": 15,
+       "pricing": "flat",
+       "exchanges": [
+        {
+         "remove": [
+          {
+           "kind": "weapon",
+           "id": "storm_bolter"
+          }
+         ],
+         "add": [
+          {
+           "kind": "weapon",
+           "id": "meltagun"
+          }
+         ]
+        }
+       ],
+       "spends": {
+        "item": {
+         "kind": "weapon",
+         "id": "storm_bolter"
+        },
+        "count": 1
+       },
+       "max": 2
+      },
+      {
+       "id": "grav_gun",
+       "name": "Grav Gun",
+       "points": 10,
+       "pricing": "flat",
+       "exchanges": [
+        {
+         "remove": [
+          {
+           "kind": "weapon",
+           "id": "storm_bolter"
+          }
+         ],
+         "add": [
+          {
+           "kind": "weapon",
+           "id": "grav_gun"
+          }
+         ]
+        }
+       ],
+       "spends": {
+        "item": {
+         "kind": "weapon",
+         "id": "storm_bolter"
+        },
+        "count": 1
+       },
+       "max": 2
+      }
+     ]
+    },
+    {
+     "id": "havoc_launcher",
+     "label": "The unit may take a Havoc Launcher",
+     "printed": "The unit may take a Havoc Launcher.",
+     "takers": {
+      "scope": "model"
+     },
+     "pick": {
+      "max": 1
+     },
+     "choices": [
+      {
+       "id": "havoc_launcher",
+       "name": "Havoc Launcher",
+       "points": 5,
+       "pricing": "flat",
+       "items": [
+        {
+         "kind": "weapon",
+         "id": "havoc_launcher"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "chainfist",
+     "label": "A model may exchange its Dreadnought Close Combat Weapon for a Chainfist",
+     "printed": "A model may exchange its Dreadnought Close Combat Weapon for a Chainfist.",
+     "takers": {
+      "scope": "model"
+     },
+     "pick": {
+      "max": 1
+     },
+     "choices": [
+      {
+       "id": "chainfist",
+       "name": "Chainfist",
+       "points": 10,
+       "pricing": "flat",
+       "exchanges": [
+        {
+         "remove": [
+          {
+           "kind": "weapon",
+           "id": "dreadnought_close_combat_weapon"
+          }
+         ],
+         "add": [
+          {
+           "kind": "weapon",
+           "id": "chainfist"
+          }
+         ]
+        }
+       ]
       }
      ]
     }

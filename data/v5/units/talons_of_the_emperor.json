@@ -1,12 +1,12 @@
 {
- "data_version": "453c2f17415f38fb",
+ "data_version": "3adca2637e9deba9",
  "format": 1,
  "faction": "talons_of_the_emperor",
  "units": [
   {
    "id": "codex/talons_of_the_emperor/roster/agamatus_custodians",
    "name": "Agamatus Custodians",
-   "page": 43,
+   "page": 46,
    "url": "https://longwarindex.app/roster/agamatus_custodians/",
    "source": "Codex: Talons of the Emperor",
    "role": "Fast Attack",
@@ -219,7 +219,7 @@
   {
    "id": "codex/talons_of_the_emperor/roster/allarus_terminator_custodes",
    "name": "Allarus Terminator Custodes",
-   "page": 31,
+   "page": 34,
    "url": "https://longwarindex.app/roster/allarus_terminator_custodes/",
    "source": "Codex: Talons of the Emperor",
    "role": "Elites",
@@ -382,19 +382,19 @@
    },
    "size": {
     "min": 3,
-    "max": 5
+    "max": 9
    },
    "stocks": [],
    "options": [
     {
      "id": "additional_allarus_terminator_custodian",
-     "label": "You may include an additional 2 Allarus Terminator Custodian models in this unit",
-     "printed": "You may include an additional 2 Allarus Terminator Custodian models in this unit",
+     "label": "You may include an additional 6 Allarus Terminator Custodian models in this unit",
+     "printed": "You may include an additional 6 Allarus Terminator Custodian models in this unit",
      "takers": {
       "scope": "unit"
      },
      "pick": {
-      "max": 2
+      "max": 6
      },
      "choices": [
       {
@@ -402,7 +402,7 @@
        "name": "Allarus Terminator Custodian",
        "points": 85,
        "pricing": "each",
-       "max": 2,
+       "max": 6,
        "add_model": {
         "profile": "allarus_terminator_custodian",
         "count": 1
@@ -530,7 +530,7 @@
   {
    "id": "codex/talons_of_the_emperor/roster/aquilon_terminator_custodes",
    "name": "Aquilon Terminator Custodes",
-   "page": 32,
+   "page": 35,
    "url": "https://longwarindex.app/roster/aquilon_terminator_custodes/",
    "source": "Codex: Talons of the Emperor",
    "role": "Elites",
@@ -642,19 +642,19 @@
    },
    "size": {
     "min": 3,
-    "max": 5
+    "max": 9
    },
    "stocks": [],
    "options": [
     {
      "id": "additional_aquilon_terminator_custodian",
-     "label": "You may include an additional 2 Aquilon Terminator Custodes models in this unit",
-     "printed": "You may include an additional 2 Aquilon Terminator Custodes models in this unit",
+     "label": "You may include an additional 6 Aquilon Terminator Custodes models in this unit",
+     "printed": "You may include an additional 6 Aquilon Terminator Custodes models in this unit",
      "takers": {
       "scope": "unit"
      },
      "pick": {
-      "max": 2
+      "max": 6
      },
      "choices": [
       {
@@ -662,7 +662,7 @@
        "name": "Aquilon Terminator Custodes",
        "points": 90,
        "pricing": "each",
-       "max": 2,
+       "max": 6,
        "add_model": {
         "profile": "aquilon_terminator_custodian",
         "count": 1
@@ -767,7 +767,7 @@
   {
    "id": "codex/talons_of_the_emperor/roster/ares_gunship",
    "name": "Ares Gunship",
-   "page": 53,
+   "page": 56,
    "url": "https://longwarindex.app/roster/ares_gunship/",
    "source": "Codex: Talons of the Emperor",
    "role": "Lords of War",
@@ -903,7 +903,7 @@
   {
    "id": "codex/talons_of_the_emperor/roster/caladius_grav_tank",
    "name": "Caladius Grav-Tank",
-   "page": 49,
+   "page": 52,
    "url": "https://longwarindex.app/roster/caladius_grav_tank/",
    "source": "Codex: Talons of the Emperor",
    "role": "Heavy Support",
@@ -1057,7 +1057,7 @@
   {
    "id": "codex/talons_of_the_emperor/roster/captain_general_trajann_valoris",
    "name": "Captain General Trajann Valoris",
-   "page": 28,
+   "page": 31,
    "url": "https://longwarindex.app/roster/captain_general_trajann_valoris/",
    "source": "Codex: Talons of the Emperor",
    "role": "HQ",
@@ -1178,7 +1178,7 @@
   {
    "id": "codex/talons_of_the_emperor/roster/coronus_grav_carrier",
    "name": "Coronus Grav-Carrier",
-   "page": 39,
+   "page": 42,
    "url": "https://longwarindex.app/roster/coronus_grav_carrier/",
    "source": "Codex: Talons of the Emperor",
    "role": "Dedicated Transport",
@@ -1200,7 +1200,7 @@
       "A": 4,
       "I": 5,
       "Ld": 9,
-      "Transport Capacity": 6
+      "Transport Capacity": 12
      },
      "wargear": [
       {
@@ -1225,7 +1225,10 @@
        "id": "linked_lastrum_bolt_cannon",
        "mount": "primary"
       }
-     ]
+     ],
+     "printed": {
+      "Transport Capacity": 6
+     }
     }
    ],
    "composition": [
@@ -1297,7 +1300,7 @@
   {
    "id": "codex/talons_of_the_emperor/roster/custodes_contemptor_dreadnought",
    "name": "Custodes Contemptor Dreadnought",
-   "page": 33,
+   "page": 36,
    "url": "https://longwarindex.app/roster/custodes_contemptor_dreadnought/",
    "source": "Codex: Talons of the Emperor",
    "role": "Elites",
@@ -1467,11 +1470,21 @@
     "Space Marine",
     "Veteran",
     "[Chapter]",
+    "Custodes",
     "Dreadnought",
     "Contemptor",
     "M31"
    ],
    "printed": {
+    "keywords": [
+     "Imperium",
+     "Space Marine",
+     "Veteran",
+     "[Chapter]",
+     "Dreadnought",
+     "Contemptor",
+     "M31"
+    ],
     "rules": [
      "Emperor's Own",
      "Solidarity",
@@ -1955,7 +1968,7 @@
   {
    "id": "codex/talons_of_the_emperor/roster/custodian_guard",
    "name": "Custodian Guard",
-   "page": 29,
+   "page": 32,
    "url": "https://longwarindex.app/roster/custodian_guard/",
    "source": "Codex: Talons of the Emperor",
    "role": "Troops",
@@ -2085,19 +2098,19 @@
    ],
    "size": {
     "min": 3,
-    "max": 5
+    "max": 9
    },
    "stocks": [],
    "options": [
     {
      "id": "additional_custodian_guard",
-     "label": "You may include an additional 2 Custodian Guard models in this unit",
-     "printed": "You may include an additional 2 Custodian Guard models in this unit",
+     "label": "You may include an additional 6 Custodian Guard models in this unit",
+     "printed": "You may include an additional 6 Custodian Guard models in this unit",
      "takers": {
       "scope": "unit"
      },
      "pick": {
-      "max": 2
+      "max": 6
      },
      "choices": [
       {
@@ -2105,7 +2118,7 @@
        "name": "Custodian Guard",
        "points": 65,
        "pricing": "each",
-       "max": 2,
+       "max": 6,
        "add_model": {
         "profile": "custodian_guard",
         "count": 1
@@ -2127,7 +2140,7 @@
       {
        "id": "sentinel_blade_storm_shield",
        "name": "Sentinel Blade and Storm Shield",
-       "points": 10,
+       "points": 5,
        "pricing": "flat",
        "exchanges": [
         {
@@ -2167,6 +2180,203 @@
           {
            "kind": "weapon",
            "id": "castellan_axe"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "two_sentinel_blades",
+       "name": "2 Sentinel Blades",
+       "points": 5,
+       "pricing": "flat",
+       "exchanges": [
+        {
+         "remove": [
+          {
+           "kind": "weapon",
+           "id": "guardian_spear"
+          }
+         ],
+         "add": [
+          {
+           "kind": "weapon",
+           "id": "sentinel_blade",
+           "count": 2
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "klaimor",
+       "name": "Klaimor",
+       "points": 10,
+       "pricing": "flat",
+       "exchanges": [
+        {
+         "remove": [
+          {
+           "kind": "weapon",
+           "id": "guardian_spear"
+          }
+         ],
+         "add": [
+          {
+           "kind": "weapon",
+           "id": "klaimor"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "nemis",
+       "name": "Nemis",
+       "points": 5,
+       "pricing": "flat",
+       "exchanges": [
+        {
+         "remove": [
+          {
+           "kind": "weapon",
+           "id": "guardian_spear"
+          }
+         ],
+         "add": [
+          {
+           "kind": "weapon",
+           "id": "nemis"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "klaimor_nemis",
+       "name": "Klaimor and Nemis",
+       "points": 15,
+       "pricing": "flat",
+       "exchanges": [
+        {
+         "remove": [
+          {
+           "kind": "weapon",
+           "id": "guardian_spear"
+          }
+         ],
+         "add": [
+          {
+           "kind": "weapon",
+           "id": "klaimor"
+          },
+          {
+           "kind": "weapon",
+           "id": "nemis"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "klaimor_storm_shield",
+       "name": "Klaimor and Storm Shield",
+       "points": 15,
+       "pricing": "flat",
+       "exchanges": [
+        {
+         "remove": [
+          {
+           "kind": "weapon",
+           "id": "guardian_spear"
+          }
+         ],
+         "add": [
+          {
+           "kind": "weapon",
+           "id": "klaimor"
+          },
+          {
+           "kind": "wargear",
+           "id": "storm_shield"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "nemis_storm_shield",
+       "name": "Nemis and Storm Shield",
+       "points": 10,
+       "pricing": "flat",
+       "exchanges": [
+        {
+         "remove": [
+          {
+           "kind": "weapon",
+           "id": "guardian_spear"
+          }
+         ],
+         "add": [
+          {
+           "kind": "weapon",
+           "id": "nemis"
+          },
+          {
+           "kind": "wargear",
+           "id": "storm_shield"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "nemis_lastrum_storm_bolter",
+       "name": "Nemis and Lastrum Storm Bolter",
+       "points": 5,
+       "pricing": "flat",
+       "exchanges": [
+        {
+         "remove": [
+          {
+           "kind": "weapon",
+           "id": "guardian_spear"
+          }
+         ],
+         "add": [
+          {
+           "kind": "weapon",
+           "id": "nemis"
+          },
+          {
+           "kind": "weapon",
+           "id": "lastrum_storm_bolter"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "nemis_kinetic_destroyer",
+       "name": "Nemis and Kinetic Destroyer",
+       "points": 10,
+       "pricing": "flat",
+       "exchanges": [
+        {
+         "remove": [
+          {
+           "kind": "weapon",
+           "id": "guardian_spear"
+          }
+         ],
+         "add": [
+          {
+           "kind": "weapon",
+           "id": "nemis"
+          },
+          {
+           "kind": "weapon",
+           "id": "kinetic_destroyer"
           }
          ]
         }
@@ -2295,7 +2505,7 @@
   {
    "id": "codex/talons_of_the_emperor/roster/eradicators",
    "name": "Eradicators",
-   "page": 36,
+   "page": 39,
    "url": "https://longwarindex.app/roster/eradicators/",
    "source": "Codex: Talons of the Emperor",
    "role": "Elites",
@@ -2809,7 +3019,7 @@
   {
    "id": "codex/talons_of_the_emperor/roster/expurgators",
    "name": "Expurgators",
-   "page": 51,
+   "page": 54,
    "url": "https://longwarindex.app/roster/expurgators/",
    "source": "Codex: Talons of the Emperor",
    "role": "Heavy Support",
@@ -3307,7 +3517,7 @@
   {
    "id": "codex/talons_of_the_emperor/roster/kharon_pattern_acquisitor",
    "name": "Kharon Pattern Acquisitor",
-   "page": 40,
+   "page": 43,
    "url": "https://longwarindex.app/roster/kharon_pattern_acquisitor/",
    "source": "Codex: Talons of the Emperor",
    "role": "Dedicated Transport",
@@ -3465,7 +3675,7 @@
   {
    "id": "codex/talons_of_the_emperor/roster/knight_centura",
    "name": "Knight Centura",
-   "page": 25,
+   "page": 28,
    "url": "https://longwarindex.app/roster/knight_centura/",
    "source": "Codex: Talons of the Emperor",
    "role": "HQ",
@@ -3879,7 +4089,7 @@
   {
    "id": "codex/talons_of_the_emperor/roster/land_raider",
    "name": "Land Raider",
-   "page": 48,
+   "page": 51,
    "url": "https://longwarindex.app/roster/land_raider_talons_of_the_emperor/",
    "source": "Codex: Talons of the Emperor",
    "role": "Heavy Support",
@@ -4149,7 +4359,7 @@
   {
    "id": "codex/talons_of_the_emperor/roster/null_maiden_rhino_apc",
    "name": "Null Maiden Rhino APC",
-   "page": 38,
+   "page": 41,
    "url": "https://longwarindex.app/roster/null_maiden_rhino_apc/",
    "source": "Codex: Talons of the Emperor",
    "role": "Dedicated Transport",
@@ -4263,7 +4473,7 @@
   {
    "id": "codex/talons_of_the_emperor/roster/null_maidens",
    "name": "Null Maidens",
-   "page": 30,
+   "page": 33,
    "url": "https://longwarindex.app/roster/null_maidens/",
    "source": "Codex: Talons of the Emperor",
    "role": "Troops",
@@ -4984,7 +5194,7 @@
   {
    "id": "codex/talons_of_the_emperor/roster/oblivion_knights",
    "name": "Oblivion Knights",
-   "page": 35,
+   "page": 38,
    "url": "https://longwarindex.app/roster/oblivion_knights/",
    "source": "Codex: Talons of the Emperor",
    "role": "Elites",
@@ -5444,7 +5654,7 @@
   {
    "id": "codex/talons_of_the_emperor/roster/orion_assault_dropship",
    "name": "Orion Assault Dropship",
-   "page": 52,
+   "page": 55,
    "url": "https://longwarindex.app/roster/orion_assault_dropship/",
    "source": "Codex: Talons of the Emperor",
    "role": "Lords of War",
@@ -5466,7 +5676,7 @@
       "A": 0,
       "I": 1,
       "Ld": 9,
-      "Transport Capacity": "10/1"
+      "Transport Capacity": "14/1"
      },
      "wargear": [
       {
@@ -5495,7 +5705,10 @@
        "count": 2,
        "mount": "secondary"
       }
-     ]
+     ],
+     "printed": {
+      "Transport Capacity": "10/1"
+     }
     }
    ],
    "composition": [
@@ -5587,7 +5800,7 @@
   {
    "id": "codex/talons_of_the_emperor/roster/pallas_grav_attack",
    "name": "Pallas Grav-Attack",
-   "page": 44,
+   "page": 47,
    "url": "https://longwarindex.app/roster/pallas_grav_attack/",
    "source": "Codex: Talons of the Emperor",
    "role": "Fast Attack",
@@ -5761,7 +5974,7 @@
   {
    "id": "codex/talons_of_the_emperor/roster/pursuers",
    "name": "Pursuers",
-   "page": 45,
+   "page": 48,
    "url": "https://longwarindex.app/roster/pursuers/",
    "source": "Codex: Talons of the Emperor",
    "role": "Fast Attack",
@@ -6412,7 +6625,7 @@
   {
    "id": "codex/talons_of_the_emperor/roster/sagittarum_guard",
    "name": "Sagittarum Guard",
-   "page": 17,
+   "page": 19,
    "url": "https://longwarindex.app/roster/sagittarum_guard/",
    "source": "Codex: Talons of the Emperor",
    "role": "Troops",
@@ -6450,7 +6663,7 @@
       },
       {
        "kind": "weapon",
-       "id": "close_combat_weapon"
+       "id": "misericordia"
       },
       {
        "kind": "weapon",
@@ -6602,7 +6815,7 @@
   {
    "id": "codex/talons_of_the_emperor/roster/sanctioners",
    "name": "Sanctioners",
-   "page": 37,
+   "page": 40,
    "url": "https://longwarindex.app/roster/sanctioners/",
    "source": "Codex: Talons of the Emperor",
    "role": "Elites",
@@ -7039,11 +7252,11 @@
   {
    "id": "codex/talons_of_the_emperor/roster/shield_captain",
    "name": "Shield Captain",
-   "page": 24,
+   "page": 26,
    "url": "https://longwarindex.app/roster/shield_captain/",
    "source": "Codex: Talons of the Emperor",
    "role": "HQ",
-   "points": 105,
+   "points": 125,
    "unit_type": "Infantry",
    "profiles": [
     {
@@ -7110,6 +7323,16 @@
      "url": "https://longwarindex.app/universal_special_rules/last_stand/"
     },
     {
+     "rule": "codex/talons_of_the_emperor/special_rules/martial_katah",
+     "name": "Martial Ka'tah",
+     "url": "https://longwarindex.app/special_rules/martial_katah/"
+    },
+    {
+     "rule": "codex/talons_of_the_emperor/special_rules/tribune_of_the_shield_host",
+     "name": "Tribune of the Shield Host",
+     "url": "https://longwarindex.app/special_rules/tribune_of_the_shield_host/"
+    },
+    {
      "rule": "universal_special_rules/bulky",
      "name": "Bulky",
      "param": "2",
@@ -7141,6 +7364,8 @@
      "Emperor's Own",
      "Sodality",
      "Last Stand",
+     "Martial Ka'tah",
+     "Tribune of the Shield Host",
      "Bulky (2)",
      "Captain",
      "Limit: 1 Per Army"
@@ -7160,9 +7385,9 @@
      },
      "choices": [
       {
-       "id": "sentinel_blade_storm_shield",
-       "name": "Sentinel Blade and Storm Shield",
-       "points": 10,
+       "id": "sentinel_blade",
+       "name": "Sentinel Blade",
+       "points": 0,
        "pricing": "flat",
        "exchanges": [
         {
@@ -7176,10 +7401,6 @@
           {
            "kind": "weapon",
            "id": "sentinel_blade"
-          },
-          {
-           "kind": "wargear",
-           "id": "storm_shield"
           }
          ]
         }
@@ -7204,6 +7425,227 @@
            "id": "castellan_axe"
           }
          ]
+        }
+       ]
+      },
+      {
+       "id": "solarite_power_talon",
+       "name": "Solarite Power Talon",
+       "points": 10,
+       "pricing": "flat",
+       "exchanges": [
+        {
+         "remove": [
+          {
+           "kind": "weapon",
+           "id": "guardian_spear"
+          }
+         ],
+         "add": [
+          {
+           "kind": "weapon",
+           "id": "solarite_power_talon"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "solarite_power_gauntlet",
+       "name": "Solarite Power Gauntlet",
+       "points": 15,
+       "pricing": "flat",
+       "exchanges": [
+        {
+         "remove": [
+          {
+           "kind": "weapon",
+           "id": "guardian_spear"
+          }
+         ],
+         "add": [
+          {
+           "kind": "weapon",
+           "id": "solarite_power_gauntlet"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "solarite_hammer",
+       "name": "Solarite Hammer",
+       "points": 20,
+       "pricing": "flat",
+       "exchanges": [
+        {
+         "remove": [
+          {
+           "kind": "weapon",
+           "id": "guardian_spear"
+          }
+         ],
+         "add": [
+          {
+           "kind": "weapon",
+           "id": "solarite_hammer"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "klaimor",
+       "name": "Klaimor",
+       "points": 15,
+       "pricing": "flat",
+       "exchanges": [
+        {
+         "remove": [
+          {
+           "kind": "weapon",
+           "id": "guardian_spear"
+          }
+         ],
+         "add": [
+          {
+           "kind": "weapon",
+           "id": "klaimor"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "eternity_blade",
+       "name": "Eternity Blade",
+       "points": 30,
+       "pricing": "flat",
+       "exchanges": [
+        {
+         "remove": [
+          {
+           "kind": "weapon",
+           "id": "guardian_spear"
+          }
+         ],
+         "add": [
+          {
+           "kind": "weapon",
+           "id": "eternity_blade"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "additional_wargear",
+     "label": "Any model not equipped with a Castellan Axe or Guardian Spear can take one of the following:",
+     "printed": "Any model not equipped with a [[Castellan Axe]] or [[Guardian Spear]] can take one of the following:",
+     "takers": {
+      "scope": "unit"
+     },
+     "requires": [
+      {
+       "lacks": [
+        {
+         "kind": "weapon",
+         "id": "castellan_axe"
+        },
+        {
+         "kind": "weapon",
+         "id": "guardian_spear"
+        }
+       ]
+      }
+     ],
+     "pick": {
+      "max": 1
+     },
+     "choices": [
+      {
+       "id": "storm_shield",
+       "name": "Storm Shield",
+       "points": 5,
+       "pricing": "flat",
+       "items": [
+        {
+         "kind": "wargear",
+         "id": "storm_shield"
+        }
+       ]
+      },
+      {
+       "id": "misericordia",
+       "name": "Misericordia",
+       "points": 0,
+       "pricing": "flat",
+       "items": [
+        {
+         "kind": "weapon",
+         "id": "misericordia"
+        }
+       ]
+      },
+      {
+       "id": "sentinel_blade",
+       "name": "Sentinel Blade",
+       "points": 2,
+       "pricing": "flat",
+       "items": [
+        {
+         "kind": "weapon",
+         "id": "sentinel_blade"
+        }
+       ]
+      },
+      {
+       "id": "nemis",
+       "name": "Nemis",
+       "points": 5,
+       "pricing": "flat",
+       "items": [
+        {
+         "kind": "weapon",
+         "id": "nemis"
+        }
+       ]
+      },
+      {
+       "id": "solarite_power_talon",
+       "name": "Solarite Power Talon",
+       "points": 10,
+       "pricing": "flat",
+       "items": [
+        {
+         "kind": "weapon",
+         "id": "solarite_power_talon"
+        }
+       ]
+      },
+      {
+       "id": "solarite_power_gauntlet",
+       "name": "Solarite Power Gauntlet",
+       "points": 15,
+       "pricing": "flat",
+       "items": [
+        {
+         "kind": "weapon",
+         "id": "solarite_power_gauntlet"
+        }
+       ]
+      },
+      {
+       "id": "adrastus_bolt_caliver",
+       "name": "Adrastus Bolt Caliver",
+       "points": 5,
+       "pricing": "flat",
+       "items": [
+        {
+         "kind": "weapon",
+         "id": "adrastus_bolt_caliver"
         }
        ]
       }
@@ -7371,7 +7813,7 @@
   {
    "id": "codex/talons_of_the_emperor/roster/silent_fury",
    "name": "Silent Fury",
-   "page": 27,
+   "page": 30,
    "url": "https://longwarindex.app/roster/silent_fury/",
    "source": "Codex: Talons of the Emperor",
    "role": "HQ",
@@ -7821,7 +8263,7 @@
   {
    "id": "codex/talons_of_the_emperor/roster/silent_judge",
    "name": "Silent Judge",
-   "page": 26,
+   "page": 29,
    "url": "https://longwarindex.app/roster/silent_judge/",
    "source": "Codex: Talons of the Emperor",
    "role": "HQ",
@@ -8189,7 +8631,7 @@
   {
    "id": "codex/talons_of_the_emperor/roster/subjugators",
    "name": "Subjugators",
-   "page": 47,
+   "page": 50,
    "url": "https://longwarindex.app/roster/subjugators/",
    "source": "Codex: Talons of the Emperor",
    "role": "Fast Attack",
@@ -8710,7 +9152,7 @@
   {
    "id": "codex/talons_of_the_emperor/roster/telemon_heavy_dreadnought",
    "name": "Telemon Heavy Dreadnought",
-   "page": 50,
+   "page": 53,
    "url": "https://longwarindex.app/roster/telemon_heavy_dreadnought/",
    "source": "Codex: Talons of the Emperor",
    "role": "Heavy Support",
@@ -8973,7 +9415,7 @@
   {
    "id": "codex/talons_of_the_emperor/roster/venatari_custodians",
    "name": "Venatari Custodians",
-   "page": 41,
+   "page": 44,
    "url": "https://longwarindex.app/roster/venatari_custodians/",
    "source": "Codex: Talons of the Emperor",
    "role": "Fast Attack",
@@ -9089,14 +9531,14 @@
    ],
    "size": {
     "min": 3,
-    "max": 5
+    "max": 9
    },
    "stocks": [],
    "options": [
     {
      "id": "additional_models",
-     "label": "You may include an additional 2 Venatari Custodian models in this unit",
-     "printed": "You may include an additional 2 Venatari Custodian models in this unit",
+     "label": "You may include an additional 6 Venatari Custodian models in this unit",
+     "printed": "You may include an additional 6 Venatari Custodian models in this unit",
      "takers": {
       "scope": "unit"
      },
@@ -9109,7 +9551,7 @@
        "name": "Venatari Custodian",
        "points": 68,
        "pricing": "each",
-       "max": 2,
+       "max": 6,
        "add_model": {
         "profile": "venatari_custodian",
         "count": 1
@@ -9165,7 +9607,7 @@
   {
    "id": "codex/talons_of_the_emperor/roster/vertus_praetors",
    "name": "Vertus Praetors",
-   "page": 42,
+   "page": 45,
    "url": "https://longwarindex.app/roster/vertus_praetors/",
    "source": "Codex: Talons of the Emperor",
    "role": "Fast Attack",
