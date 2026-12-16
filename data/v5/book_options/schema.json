@@ -79,6 +79,10 @@
      "type": "string",
      "description": "printed with the colour tags of the page: <rb>...</rb> marks a red keyword and <bb>...</bb> a blue unit name. Without these tags it is equal to printed, character for character. No tag contains another tag, and no tag continues past a line break. Absent if the page marks no word of the sentence."
     },
+    "printed_hypertext": {
+     "type": "string",
+     "description": "printed with the colour tags of printed_markup and a link tag <lk ref=\"<ref>\" url=\"<url>\">label</lk> around the words of each link of the page that goes to a record of this export. Without the link tags it is equal to printed_markup (or to printed if printed_markup is absent), character for character. The attributes are ref then url, in double quotes. No attribute value contains a double quote, <, >, & or a space. url is a page of the site (it starts with the site url, https://longwarindex.app/). The label is plain text: no tag and no line break. A colour tag can contain a whole link tag. A link tag contains no other tag. ref names one export record: weapons/<faction>/<id> (the weapon <id> of weapons/<faction>.json), wargear/<faction>/<id> (the item <id> of wargear/<faction>.json), factions/<faction> (the faction of factions/index.json), or the id of a record of special_rules, units, army_construction (allegiances, rites_of_war), glossary, unit_types, weapon_types or battle_packs. Absent if the sentence has no such link."
+    },
     "page": {
      "type": "integer"
     },
@@ -199,6 +203,14 @@
     "printed": {
      "type": "string",
      "description": "The book's sentence of this choice."
+    },
+    "printed_markup": {
+     "type": "string",
+     "description": "printed with the colour tags of the page: <rb>...</rb> marks a red keyword and <bb>...</bb> a blue unit name. Without these tags it is equal to printed, character for character. No tag contains another tag, and no tag continues past a line break. Absent if the page marks no word of the sentence."
+    },
+    "printed_hypertext": {
+     "type": "string",
+     "description": "printed with the colour tags of printed_markup and a link tag <lk ref=\"<ref>\" url=\"<url>\">label</lk> around the words of each link of the page that goes to a record of this export. Without the link tags it is equal to printed_markup (or to printed if printed_markup is absent), character for character. The attributes are ref then url, in double quotes. No attribute value contains a double quote, <, >, & or a space. url is a page of the site (it starts with the site url, https://longwarindex.app/). The label is plain text: no tag and no line break. A colour tag can contain a whole link tag. A link tag contains no other tag. ref names one export record: weapons/<faction>/<id> (the weapon <id> of weapons/<faction>.json), wargear/<faction>/<id> (the item <id> of wargear/<faction>.json), factions/<faction> (the faction of factions/index.json), or the id of a record of special_rules, units, army_construction (allegiances, rites_of_war), glossary, unit_types, weapon_types or battle_packs. Absent if the sentence has no such link."
     },
     "page": {
      "type": "integer"
