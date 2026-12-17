@@ -1,5 +1,5 @@
 {
- "data_version": "d0e50645b1189266",
+ "data_version": "c12e9c14f83d57dd",
  "format": 1,
  "faction": "space_marines",
  "units": [
@@ -7596,7 +7596,7 @@
    "url": "https://longwarindex.app/roster/gravis_support_squad/",
    "source": "Codex: Space Marines",
    "role": "Heavy Support",
-   "points": 105,
+   "points": 70,
    "unit_type": "Infantry",
    "profiles": [
     {
@@ -7622,7 +7622,7 @@
       },
       {
        "kind": "weapon",
-       "id": "meltagun"
+       "id": "heavy_bolter"
       },
       {
        "kind": "weapon",
@@ -7654,7 +7654,7 @@
       },
       {
        "kind": "weapon",
-       "id": "meltagun"
+       "id": "heavy_bolter"
       },
       {
        "kind": "weapon",
@@ -7726,7 +7726,7 @@
       {
        "id": "gravis_marine",
        "name": "Gravis Marine",
-       "points": 35,
+       "points": 20,
        "pricing": "each",
        "max": 6,
        "add_model": {
@@ -7737,9 +7737,9 @@
      ]
     },
     {
-     "id": "boltstorm_gauntlets",
-     "label": "All models in the unit may exchange their Meltagun for 2 Boltstorm Gauntlets and Fragstorm Grenade Launcher",
-     "printed": "All models in the unit may exchange their Meltagun for 2 Boltstorm Gauntlets and Fragstorm Grenade Launcher.",
+     "id": "heavy_bolter",
+     "label": "All models in the unit may exchange their Heavy Bolter for",
+     "printed": "All models in the unit may exchange their Heavy Bolter for",
      "takers": {
       "scope": "unit"
      },
@@ -7750,14 +7750,14 @@
       {
        "id": "boltstorm_gauntlets",
        "name": "2 Boltstorm Gauntlets and Fragstorm Grenade Launcher",
-       "points": 15,
+       "points": 10,
        "pricing": "per_model",
        "exchanges": [
         {
          "remove": [
           {
            "kind": "weapon",
-           "id": "meltagun"
+           "id": "heavy_bolter"
           }
          ],
          "add": [
@@ -7772,46 +7772,48 @@
           }
          ]
         }
-       ],
-       "options": [
+       ]
+      },
+      {
+       "id": "flamestorm_gauntlets",
+       "name": "2 Flamestorm Gauntlets",
+       "points": 5,
+       "pricing": "per_model",
+       "exchanges": [
         {
-         "id": "flamestorm_gauntlets",
-         "label": "Any model in the unit may exchange its 2 Boltstorm Gauntlets and Fragstorm Grenade Launchers for 2 Flamestorm Gauntlets",
-         "printed": "Any model in the unit may exchange its 2 Boltstorm Gauntlets and Fragstorm Grenade Launchers for 2 Flamestorm Gauntlets.",
-         "takers": {
-          "scope": "each_model"
-         },
-         "pick": {
-          "max": 1
-         },
-         "choices": [
+         "remove": [
           {
+           "kind": "weapon",
+           "id": "heavy_bolter"
+          }
+         ],
+         "add": [
+          {
+           "kind": "weapon",
            "id": "flamestorm_gauntlets",
-           "name": "2 Flamestorm Gauntlets",
-           "points": 0,
-           "pricing": "flat",
-           "exchanges": [
-            {
-             "remove": [
-              {
-               "kind": "weapon",
-               "id": "boltstorm_gauntlet",
-               "count": 2
-              },
-              {
-               "kind": "weapon",
-               "id": "fragstorm_grenade_launcher"
-              }
-             ],
-             "add": [
-              {
-               "kind": "weapon",
-               "id": "flamestorm_gauntlets",
-               "count": 2
-              }
-             ]
-            }
-           ]
+           "count": 2
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "meltagun",
+       "name": "Meltagun",
+       "points": 15,
+       "pricing": "per_model",
+       "exchanges": [
+        {
+         "remove": [
+          {
+           "kind": "weapon",
+           "id": "heavy_bolter"
+          }
+         ],
+         "add": [
+          {
+           "kind": "weapon",
+           "id": "meltagun"
           }
          ]
         }

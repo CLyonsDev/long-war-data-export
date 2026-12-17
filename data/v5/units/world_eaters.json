@@ -1,5 +1,5 @@
 {
- "data_version": "a0555b990deabc8a",
+ "data_version": "26cdc5cb8cebab36",
  "format": 1,
  "faction": "world_eaters",
  "units": [
@@ -2604,6 +2604,115 @@
      ]
     }
    ]
+  },
+  {
+   "id": "codex/world_eaters/roster/kytan_ravager",
+   "name": "Kytan Ravager",
+   "page": 28,
+   "url": "https://longwarindex.app/roster/kytan_ravager/",
+   "source": "Codex Supplement: World Eaters",
+   "role": "Lords of War",
+   "points": 300,
+   "unit_type": "Monster",
+   "profiles": [
+    {
+     "id": "kytan_ravager",
+     "name": "Kytan Ravager",
+     "template": "unit",
+     "characteristics": {
+      "M": "9\"",
+      "WS": 4,
+      "BS": 4,
+      "S": 8,
+      "T": 8,
+      "W": 10,
+      "A": 3,
+      "I": 4,
+      "Ld": 10,
+      "Sv": "3+"
+     },
+     "wargear": [
+      {
+       "kind": "wargear",
+       "id": "daemon_engine_armour",
+       "faction": "chaos_space_marines"
+      },
+      {
+       "kind": "weapon",
+       "id": "kytan_gatling_cannon"
+      },
+      {
+       "kind": "weapon",
+       "id": "great_cleaver_of_khorne"
+      },
+      {
+       "kind": "wargear",
+       "id": "the_mark_of_khorne",
+       "faction": "chaos_space_marines"
+      }
+     ]
+    }
+   ],
+   "composition": [
+    {
+     "profile": "kytan_ravager",
+     "count": 1
+    }
+   ],
+   "rules": [
+    {
+     "rule": "codex/chaos_space_marines/special_rules/daemon",
+     "name": "Daemon",
+     "url": "https://longwarindex.app/special_rules/daemon_chaos_space_marines/"
+    },
+    {
+     "rule": "universal_special_rules/regeneration",
+     "name": "Regeneration",
+     "url": "https://longwarindex.app/universal_special_rules/regeneration/"
+    },
+    {
+     "rule": "universal_special_rules/move_through_cover",
+     "name": "Move Through Cover",
+     "url": "https://longwarindex.app/universal_special_rules/move_through_cover/"
+    },
+    {
+     "rule": "universal_special_rules/hammer_of_wrath",
+     "name": "Hammer of Wrath",
+     "param": "2",
+     "url": "https://longwarindex.app/universal_special_rules/hammer_of_wrath/"
+    },
+    {
+     "rule": "universal_special_rules/frenzy",
+     "name": "Frenzy",
+     "url": "https://longwarindex.app/universal_special_rules/frenzy/"
+    },
+    {
+     "rule": "universal_special_rules/furious_charge",
+     "name": "Furious Charge",
+     "url": "https://longwarindex.app/universal_special_rules/furious_charge/"
+    },
+    {
+     "rule": "universal_special_rules/adamantium_will",
+     "name": "Adamantium Will",
+     "url": "https://longwarindex.app/universal_special_rules/adamantium_will/"
+    },
+    {
+     "rule": "universal_special_rules/relentless",
+     "name": "Relentless",
+     "url": "https://longwarindex.app/universal_special_rules/relentless/"
+    }
+   ],
+   "optional_rules": [],
+   "keywords": [
+    "Chaos",
+    "Chaos Space Marines",
+    "World Eaters",
+    "Daemon",
+    "Daemon Engine",
+    "Kytan Ravager"
+   ],
+   "stocks": [],
+   "options": []
   },
   {
    "id": "codex/world_eaters/roster/lord_invocatus",

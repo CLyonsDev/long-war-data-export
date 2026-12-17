@@ -1,5 +1,5 @@
 {
- "data_version": "fb04e19a1326ee47",
+ "data_version": "1223bb41cd061771",
  "format": 1,
  "faction": "renegades_and_heretics",
  "codex": {
@@ -253,6 +253,11 @@
     {
      "datasheet": "codex/renegades_and_heretics/roster/cultist_heavy_weapon_team",
      "printed": "Cultist Heavy Weapon Team",
+     "role": "Heavy Support"
+    },
+    {
+     "datasheet": "codex/renegades_and_heretics/roster/decimator",
+     "printed": "Decimator",
      "role": "Heavy Support"
     },
     {
@@ -877,8 +882,8 @@
    "offered_by": {
     "codex": "renegades_and_heretics"
    },
-   "text": "Restrictions\n\n- Your army must contain at least 2 Knight type unit.\n- Your Warlord must be a Knight type model.\n- Your Warlord may only select Traits from the Chaos Knights Warlord Traits.\n\nBenefit\n\n- You gain access to Knight War Dogs (see Below).\n- You gain access to Knight Tyrants (see below).\n- You gain access to the Knight Cerastus (see below).\n- You gain access to the Knight Acastus (see below).\n- You may field Knight Despoilers as Heavy Support Choices or HQ choices.\n- You gain access to the Warlord traits below.\n\nChaos Knight Warlord Traits\n\n- Aura of Dread\n- Infernal Quest\n- Warp-Haunted Hull",
-   "text_markup": "Restrictions\n\n- Your army must contain at least 2 <bb>Knight</bb> type unit.\n- Your Warlord must be a <bb>Knight</bb> type model.\n- Your Warlord may only select Traits from the Chaos Knights Warlord Traits.\n\nBenefit\n\n- You gain access to <bb>Knight War Dogs</bb> (see Below).\n- You gain access to <bb>Knight Tyrants</bb> (see below).\n- You gain access to the <bb>Knight Cerastus</bb> (see below).\n- You gain access to the <bb>Knight Acastus</bb> (see below).\n- You may field <bb>Knight Despoiler</bb>s as Heavy Support Choices or HQ choices.\n- You gain access to the Warlord traits below.\n\nChaos Knight Warlord Traits\n\n- Aura of Dread\n- Infernal Quest\n- Warp-Haunted Hull",
+   "text": "Restrictions\n\n- Your army must contain at least 2 Knight type unit.\n- Your Warlord must be a Knight type model.\n- Your Warlord may only select Traits from the Chaos Knights Warlord Traits.\n\nBenefit\n\n- You gain access to Knight War Dogs (see Below).\n- You gain access to Knight Tyrants (see below).\n- You gain access to the Knight Cerastus (see below).\n- You gain access to the Knight Acastus (see below).\n- You may field Knight Despoilers as Heavy Support Choices or HQ choices.\n- You gain access to the Warlord traits below and any Knight unit fielded as a HQ gains the Character special rule.\n\nChaos Knight Warlord Traits\n\n- Aura of Dread\n- Infernal Quest\n- Warp-Haunted Hull",
+   "text_markup": "Restrictions\n\n- Your army must contain at least 2 <bb>Knight</bb> type unit.\n- Your Warlord must be a <bb>Knight</bb> type model.\n- Your Warlord may only select Traits from the Chaos Knights Warlord Traits.\n\nBenefit\n\n- You gain access to <bb>Knight War Dogs</bb> (see Below).\n- You gain access to <bb>Knight Tyrants</bb> (see below).\n- You gain access to the <bb>Knight Cerastus</bb> (see below).\n- You gain access to the <bb>Knight Acastus</bb> (see below).\n- You may field <bb>Knight Despoiler</bb>s as Heavy Support Choices or HQ choices.\n- You gain access to the Warlord traits below and any Knight unit fielded as a HQ gains the Character special rule.\n\nChaos Knight Warlord Traits\n\n- Aura of Dread\n- Infernal Quest\n- Warp-Haunted Hull",
    "restrictions": [
     {
      "id": "knight_min",
@@ -970,13 +975,34 @@
     },
     {
      "id": "chaos_knight_warlord_traits_access",
-     "printed": "You gain access to the Warlord traits below.",
+     "printed": "You gain access to the Warlord traits below and any Knight unit fielded as a HQ gains the Character special rule.",
      "options": [
       {
        "book_options": "renegades_and_heretics",
        "group": "chaos_knight_warlord_traits"
       }
      ]
+    },
+    {
+     "id": "knight_hq_character",
+     "printed": "You gain access to the Warlord traits below and any Knight unit fielded as a HQ gains the Character special rule.",
+     "rules": {
+      "conditions": [
+       {
+        "unit_type": "Knight"
+       },
+       {
+        "role": "HQ"
+       }
+      ],
+      "rules": [
+       {
+        "rule": "universal_special_rules/character",
+        "name": "Character",
+        "url": "https://longwarindex.app/universal_special_rules/character/"
+       }
+      ]
+     }
     },
     {
      "id": "knight_despoiler_hq",

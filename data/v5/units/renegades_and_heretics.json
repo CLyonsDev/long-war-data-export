@@ -1,5 +1,5 @@
 {
- "data_version": "23a6fefb91983033",
+ "data_version": "be6d80ef9127e11d",
  "format": 1,
  "faction": "renegades_and_heretics",
  "units": [
@@ -596,7 +596,7 @@
   {
    "id": "codex/renegades_and_heretics/roster/baneblade_super_heavy_tank",
    "name": "Baneblade Super Heavy Tank",
-   "page": 97,
+   "page": 98,
    "url": "https://longwarindex.app/roster/baneblade_super_heavy_tank_renegades_and_heretics/",
    "source": "Codex: Renegades & Heretics",
    "role": "Lords of War",
@@ -2405,7 +2405,7 @@
   {
    "id": "codex/renegades_and_heretics/roster/chaos_bastion",
    "name": "Chaos Bastion",
-   "page": 104,
+   "page": 105,
    "url": "https://longwarindex.app/roster/chaos_bastion/",
    "source": "Codex: Renegades & Heretics",
    "role": "Fortification",
@@ -6197,6 +6197,279 @@
    ]
   },
   {
+   "id": "codex/renegades_and_heretics/roster/decimator",
+   "name": "Decimator",
+   "page": 97,
+   "url": "https://longwarindex.app/roster/decimator/",
+   "source": "Codex: Renegades & Heretics",
+   "role": "Heavy Support",
+   "points": 140,
+   "unit_type": "Monster",
+   "profiles": [
+    {
+     "id": "decimator",
+     "name": "Decimator",
+     "template": "unit",
+     "characteristics": {
+      "M": "9\"",
+      "WS": 4,
+      "BS": 4,
+      "S": 7,
+      "T": 8,
+      "W": 5,
+      "A": 3,
+      "I": 4,
+      "Ld": 10,
+      "Sv": "3+"
+     },
+     "wargear": [
+      {
+       "kind": "wargear",
+       "id": "daemon_engine_armour"
+      },
+      {
+       "kind": "weapon",
+       "id": "decimator_siege_claw",
+       "count": 2
+      },
+      {
+       "kind": "weapon",
+       "id": "heavy_flamer",
+       "count": 2
+      }
+     ]
+    }
+   ],
+   "composition": [
+    {
+     "profile": "decimator",
+     "count": 1
+    }
+   ],
+   "rules": [
+    {
+     "rule": "universal_special_rules/hammer_of_wrath",
+     "name": "Hammer of Wrath",
+     "param": "1",
+     "url": "https://longwarindex.app/universal_special_rules/hammer_of_wrath/"
+    },
+    {
+     "rule": "universal_special_rules/relentless",
+     "name": "Relentless",
+     "url": "https://longwarindex.app/universal_special_rules/relentless/"
+    },
+    {
+     "rule": "universal_special_rules/firing_protocols",
+     "name": "Firing Protocols",
+     "param": "All",
+     "url": "https://longwarindex.app/universal_special_rules/firing_protocols/"
+    },
+    {
+     "rule": "codex/renegades_and_heretics/special_rules/daemon",
+     "name": "Daemon",
+     "url": "https://longwarindex.app/special_rules/daemon_renegades_and_heretics/"
+    },
+    {
+     "rule": "universal_special_rules/siege_attackers",
+     "name": "Siege Attackers",
+     "printed": "Siege Attacker",
+     "url": "https://longwarindex.app/universal_special_rules/siege_attackers/"
+    }
+   ],
+   "optional_rules": [],
+   "keywords": [
+    "Chaos",
+    "Renegades & Heretics",
+    "Decimator",
+    "Daemon"
+   ],
+   "stocks": [],
+   "options": [
+    {
+     "id": "decimator_siege_claw_first",
+     "label": "This model may exchange 1 Decimator Siege Claw and 1 Heavy Flamer for the following:",
+     "printed": "This model may exchange 1 Decimator Siege Claw and 1 Heavy Flamer for the following:",
+     "takers": {
+      "scope": "model"
+     },
+     "pick": {
+      "max": 1
+     },
+     "choices": [
+      {
+       "id": "storm_laser",
+       "name": "Storm Laser",
+       "points": 0,
+       "pricing": "flat",
+       "exchanges": [
+        {
+         "remove": [
+          {
+           "kind": "weapon",
+           "id": "decimator_siege_claw"
+          },
+          {
+           "kind": "weapon",
+           "id": "heavy_flamer"
+          }
+         ],
+         "add": [
+          {
+           "kind": "weapon",
+           "id": "storm_laser"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "butcher_cannon",
+       "name": "Butcher Cannon",
+       "points": 5,
+       "pricing": "flat",
+       "exchanges": [
+        {
+         "remove": [
+          {
+           "kind": "weapon",
+           "id": "decimator_siege_claw"
+          },
+          {
+           "kind": "weapon",
+           "id": "heavy_flamer"
+          }
+         ],
+         "add": [
+          {
+           "kind": "weapon",
+           "id": "butcher_cannon"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "soul_burner_petard",
+       "name": "Soul Burner Petard",
+       "points": 10,
+       "pricing": "flat",
+       "exchanges": [
+        {
+         "remove": [
+          {
+           "kind": "weapon",
+           "id": "decimator_siege_claw"
+          },
+          {
+           "kind": "weapon",
+           "id": "heavy_flamer"
+          }
+         ],
+         "add": [
+          {
+           "kind": "weapon",
+           "id": "soul_burner_petard"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "decimator_siege_claw_second",
+     "label": "This model may exchange 1 Decimator Siege Claw and 1 Heavy Flamer for the following:",
+     "printed": "This model may exchange 1 Decimator Siege Claw and 1 Heavy Flamer for the following:",
+     "takers": {
+      "scope": "model"
+     },
+     "pick": {
+      "max": 1
+     },
+     "choices": [
+      {
+       "id": "storm_laser",
+       "name": "Storm Laser",
+       "points": 0,
+       "pricing": "flat",
+       "exchanges": [
+        {
+         "remove": [
+          {
+           "kind": "weapon",
+           "id": "decimator_siege_claw"
+          },
+          {
+           "kind": "weapon",
+           "id": "heavy_flamer"
+          }
+         ],
+         "add": [
+          {
+           "kind": "weapon",
+           "id": "storm_laser"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "butcher_cannon",
+       "name": "Butcher Cannon",
+       "points": 5,
+       "pricing": "flat",
+       "exchanges": [
+        {
+         "remove": [
+          {
+           "kind": "weapon",
+           "id": "decimator_siege_claw"
+          },
+          {
+           "kind": "weapon",
+           "id": "heavy_flamer"
+          }
+         ],
+         "add": [
+          {
+           "kind": "weapon",
+           "id": "butcher_cannon"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "soul_burner_petard",
+       "name": "Soul Burner Petard",
+       "points": 10,
+       "pricing": "flat",
+       "exchanges": [
+        {
+         "remove": [
+          {
+           "kind": "weapon",
+           "id": "decimator_siege_claw"
+          },
+          {
+           "kind": "weapon",
+           "id": "heavy_flamer"
+          }
+         ],
+         "add": [
+          {
+           "kind": "weapon",
+           "id": "soul_burner_petard"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "codex/renegades_and_heretics/roster/demagogue",
    "name": "Demagogue",
    "page": 50,
@@ -7535,7 +7808,7 @@
   {
    "id": "codex/renegades_and_heretics/roster/greater_brass_scorpion",
    "name": "Greater Brass Scorpion",
-   "page": 102,
+   "page": 103,
    "url": "https://longwarindex.app/roster/greater_brass_scorpion_renegades_and_heretics/",
    "source": "Codex: Renegades & Heretics",
    "role": "Lords of War",
@@ -10328,7 +10601,7 @@
   {
    "id": "codex/renegades_and_heretics/roster/knight_despoiler",
    "name": "Knight Despoiler",
-   "page": 99,
+   "page": 100,
    "url": "https://longwarindex.app/roster/knight_despoiler/",
    "source": "Codex: Renegades & Heretics",
    "role": "Lords of War",
@@ -12357,7 +12630,7 @@
   {
    "id": "codex/renegades_and_heretics/roster/lord_of_skulls",
    "name": "Lord of Skulls",
-   "page": 101,
+   "page": 102,
    "url": "https://longwarindex.app/roster/lord_of_skulls_renegades_and_heretics/",
    "source": "Codex: Renegades & Heretics",
    "role": "Lords of War",
@@ -14480,7 +14753,7 @@
   {
    "id": "codex/renegades_and_heretics/roster/noctolith_crown",
    "name": "Noctolith Crown",
-   "page": 103,
+   "page": 104,
    "url": "https://longwarindex.app/roster/noctolith_crown_renegades_and_heretics/",
    "source": "Codex: Renegades & Heretics",
    "role": "Fortification",
