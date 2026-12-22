@@ -1,5 +1,5 @@
 {
- "data_version": "bc1ed81a11ef2890",
+ "data_version": "296bf9bc3fe32425",
  "format": 1,
  "faction": "alpha_legion",
  "codex": {
@@ -863,6 +863,7 @@
     {
      "id": "no_marks_of_chaos",
      "printed": "Alpha Legion units in your army may not take Marks of Chaos.",
+     "printed_markup": "<rb>Alpha Legion</rb> units in your army may not take Marks of Chaos.",
      "scope": "detachment",
      "forbidden_options": {
       "items": [
@@ -897,6 +898,7 @@
     {
      "id": "more_infantry_than_vehicles",
      "printed": "An Alpha Legion army must include more Infantry type units than Vehicle type units.",
+     "printed_markup": "An <rb>Alpha Legion</rb> army must include more <bb>Infantry</bb> type units than <bb>Vehicle</bb> type units.",
      "scope": "detachment",
      "compare": {
       "more": [
@@ -918,6 +920,7 @@
     {
      "id": "we_are_legion_infiltrate",
      "printed": "Legionnaire Squads, Chosen Squads, Chaos Champions and Chaos Lords that do not have the Bulky (x) special rule, Bike type, Cavalry type or Terminator keyword gain the Infiltrate special rule.",
+     "printed_markup": "<bb>Legionnaire Squads</bb>, <bb>Chosen Squads</bb>, <bb>Chaos Champions</bb> and <bb>Chaos Lords</bb> that do not have the Bulky (x) special rule, <bb>Bike</bb> type, <bb>Cavalry</bb> type or <rb>Terminator</rb> keyword gain the Infiltrate special rule.",
      "rules": {
       "conditions": [
        {
@@ -974,6 +977,9 @@
    ],
    "game_time": [
     "When an Alpha Legion Warlord would be slain, immediately select another unit in your army with the Character special rule to become your Warlord. The new Warlord immediately generates a new Warlord Trait. You do not count as having your Warlord slain unless all eligible Alpha Legion units in your army have been slain."
+   ],
+   "game_time_markup": [
+    "When an <rb>Alpha Legion</rb> Warlord would be slain, immediately select another unit in your army with the Character special rule to become your Warlord. The new Warlord immediately generates a new Warlord Trait. You do not count as having your Warlord slain unless all eligible <rb>Alpha Legion</rb> units in your army have been slain."
    ],
    "unencoded": []
   }
