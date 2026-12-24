@@ -1,5 +1,5 @@
 {
- "data_version": "51aa26fe17ddef07",
+ "data_version": "0a72a3c627e52f9b",
  "format": 1,
  "faction": "chaos_space_marines",
  "units": [
@@ -21110,8 +21110,8 @@
     },
     {
      "id": "flamer_or_plasma_pistols",
-     "label": "2 in every 5 models in the unit may exchange their Chainsword and Bolt Pistol for a Flamer or exchange their Bolt Pistols for Plasma Pistols",
-     "printed": "2 in every 5 models in the unit may exchange their Chainsword and Bolt Pistol for a Flamer or exchange their Bolt Pistols for Plasma Pistols.",
+     "label": "2 in every 5 models in the unit may exchange their Chainsword and Bolt Pistol:",
+     "printed": "2 in every 5 models in the unit may exchange their Chainsword and Bolt Pistol:",
      "takers": {
       "scope": "models",
       "ratio": {
@@ -21126,8 +21126,8 @@
      "choices": [
       {
        "id": "flamer",
-       "name": "a Flamer",
-       "points": 0,
+       "name": "Flamer",
+       "points": 5,
        "pricing": "flat",
        "exchanges": [
         {
@@ -21152,7 +21152,7 @@
       },
       {
        "id": "plasma_pistol",
-       "name": "Plasma Pistols",
+       "name": "Plasma Pistols and Chainsword",
        "points": 5,
        "pricing": "flat",
        "exchanges": [
@@ -21167,6 +21167,32 @@
           {
            "kind": "weapon",
            "id": "plasma_pistol"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "meltagun",
+       "name": "Meltagun",
+       "points": 15,
+       "pricing": "flat",
+       "exchanges": [
+        {
+         "remove": [
+          {
+           "kind": "weapon",
+           "id": "chainsword"
+          },
+          {
+           "kind": "weapon",
+           "id": "bolt_pistol"
+          }
+         ],
+         "add": [
+          {
+           "kind": "weapon",
+           "id": "meltagun"
           }
          ]
         }
