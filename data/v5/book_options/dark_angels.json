@@ -1,5 +1,5 @@
 {
- "data_version": "0a00aff54f1dc8e5",
+ "data_version": "adbd739475830e1c",
  "format": 1,
  "faction": "dark_angels",
  "groups": [
@@ -405,6 +405,32 @@
        "rule": "codex/dark_angels/special_rules/ravenwing_talon_master",
        "name": "Ravenwing Talon Master",
        "url": "https://longwarindex.app/special_rules/ravenwing_talon_master/"
+      }
+     ],
+     "requires": [
+      {
+       "not_choice": [
+        {
+         "page": "codex/space_marines/roster/space_marine_captain",
+         "path": "mount/jump_pack"
+        },
+        {
+         "page": "codex/space_marines/roster/space_marine_captain",
+         "path": "mount/bike"
+        },
+        {
+         "page": "codex/space_marines/roster/space_marine_captain",
+         "path": "heavy_armour/indomitus_terminator_armour"
+        },
+        {
+         "page": "codex/space_marines/roster/space_marine_captain",
+         "path": "heavy_armour/cataphractii_terminator_armour"
+        },
+        {
+         "page": "codex/space_marines/roster/space_marine_captain",
+         "path": "heavy_armour/tartaros_terminator_armour"
+        }
+       ]
       }
      ],
      "instead_of": [

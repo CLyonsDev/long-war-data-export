@@ -1,5 +1,5 @@
 {
- "data_version": "fe1b2a51c02cceeb",
+ "data_version": "ec270a82563c46d2",
  "format": 1,
  "faction": "space_wolves",
  "units": [
@@ -6182,6 +6182,21 @@
        "theiygn_battle_leader"
       ]
      },
+     "requires": [
+      {
+       "holds": [
+        {
+         "kind": "wargear",
+         "id": "power_armour",
+         "faction": "space_marines"
+        },
+        {
+         "kind": "wargear",
+         "id": "runic_armour"
+        }
+       ]
+      }
+     ],
      "pick": {
       "max": 1
      },
@@ -7078,6 +7093,40 @@
        "theiygn_battle_leader"
       ]
      },
+     "requires": [
+      {
+       "holds": [
+        {
+         "kind": "wargear",
+         "id": "power_armour",
+         "faction": "space_marines"
+        },
+        {
+         "kind": "wargear",
+         "id": "runic_armour"
+        }
+       ]
+      },
+      {
+       "lacks": [
+        {
+         "kind": "wargear",
+         "id": "jump_pack",
+         "faction": "space_marines"
+        },
+        {
+         "kind": "wargear",
+         "id": "thunderwolf_cavalry",
+         "printed": "Thunderwolf"
+        },
+        {
+         "kind": "wargear",
+         "id": "bike",
+         "faction": "space_marines"
+        }
+       ]
+      }
+     ],
      "pick": {
       "max": 1
      },
@@ -7299,6 +7348,22 @@
        "theiygn_battle_leader"
       ]
      },
+     "requires": [
+      {
+       "lacks": [
+        {
+         "kind": "wargear",
+         "id": "bike",
+         "faction": "space_marines"
+        },
+        {
+         "kind": "wargear",
+         "id": "gravis_armour",
+         "faction": "space_marines"
+        }
+       ]
+      }
+     ],
      "pick": {
       "max": 1
      },
@@ -7310,7 +7375,7 @@
        "pricing": "flat",
        "exchanges": [
         {
-         "remove": [
+         "remove_one_of": [
           {
            "kind": "weapon",
            "id": "boltgun",
@@ -7318,7 +7383,7 @@
           },
           {
            "kind": "weapon",
-           "id": "chainsword",
+           "id": "storm_bolter",
            "faction": "space_marines"
           }
          ],
@@ -7329,6 +7394,21 @@
            "count": 2
           }
          ]
+        },
+        {
+         "remove_one_of": [
+          {
+           "kind": "weapon",
+           "id": "chainsword",
+           "faction": "space_marines"
+          },
+          {
+           "kind": "weapon",
+           "id": "power_sword",
+           "faction": "space_marines"
+          }
+         ],
+         "add": []
         }
        ]
       }
@@ -7367,10 +7447,15 @@
        "pricing": "flat",
        "exchanges": [
         {
-         "remove": [
+         "remove_one_of": [
           {
            "kind": "weapon",
            "id": "chainsword",
+           "faction": "space_marines"
+          },
+          {
+           "kind": "weapon",
+           "id": "heavy_boltgun",
            "faction": "space_marines"
           }
          ],
@@ -7391,10 +7476,15 @@
        "pricing": "flat",
        "exchanges": [
         {
-         "remove": [
+         "remove_one_of": [
           {
            "kind": "weapon",
            "id": "chainsword",
+           "faction": "space_marines"
+          },
+          {
+           "kind": "weapon",
+           "id": "heavy_boltgun",
            "faction": "space_marines"
           }
          ],
@@ -7715,6 +7805,27 @@
        "theiygn_battle_leader"
       ]
      },
+     "requires": [
+      {
+       "holds": [
+        {
+         "kind": "wargear",
+         "id": "indomitus_terminator_armour",
+         "faction": "space_marines"
+        },
+        {
+         "kind": "wargear",
+         "id": "cataphractii_terminator_armour",
+         "faction": "space_marines"
+        },
+        {
+         "kind": "wargear",
+         "id": "tartaros_terminator_armour",
+         "faction": "space_marines"
+        }
+       ]
+      }
+     ],
      "pick": {
       "max": 1
      },
@@ -8169,6 +8280,21 @@
        "theiygn_guard"
       ]
      },
+     "requires": [
+      {
+       "holds": [
+        {
+         "kind": "wargear",
+         "id": "power_armour",
+         "faction": "space_marines"
+        },
+        {
+         "kind": "wargear",
+         "id": "runic_armour"
+        }
+       ]
+      }
+     ],
      "pick": {
       "max": 1
      },
@@ -9309,7 +9435,7 @@
        "pricing": "flat",
        "exchanges": [
         {
-         "remove": [
+         "remove_one_of": [
           {
            "kind": "weapon",
            "id": "boltgun",
@@ -9317,7 +9443,7 @@
           },
           {
            "kind": "weapon",
-           "id": "chainsword",
+           "id": "storm_bolter",
            "faction": "space_marines"
           }
          ],
@@ -9328,6 +9454,21 @@
            "count": 2
           }
          ]
+        },
+        {
+         "remove_one_of": [
+          {
+           "kind": "weapon",
+           "id": "chainsword",
+           "faction": "space_marines"
+          },
+          {
+           "kind": "weapon",
+           "id": "power_sword",
+           "faction": "space_marines"
+          }
+         ],
+         "add": []
         }
        ]
       }
@@ -9366,10 +9507,15 @@
        "pricing": "flat",
        "exchanges": [
         {
-         "remove": [
+         "remove_one_of": [
           {
            "kind": "weapon",
            "id": "chainsword",
+           "faction": "space_marines"
+          },
+          {
+           "kind": "weapon",
+           "id": "heavy_boltgun",
            "faction": "space_marines"
           }
          ],
@@ -9390,10 +9536,15 @@
        "pricing": "flat",
        "exchanges": [
         {
-         "remove": [
+         "remove_one_of": [
           {
            "kind": "weapon",
            "id": "chainsword",
+           "faction": "space_marines"
+          },
+          {
+           "kind": "weapon",
+           "id": "heavy_boltgun",
            "faction": "space_marines"
           }
          ],
@@ -10377,6 +10528,11 @@
          "id": "scout_armour",
          "faction": "space_marines"
         }
+       ]
+      },
+      {
+       "not_choice": [
+        "bolt_pistol_exchange/boltgun"
        ]
       }
      ],

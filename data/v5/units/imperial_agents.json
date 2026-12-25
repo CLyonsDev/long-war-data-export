@@ -1,5 +1,5 @@
 {
- "data_version": "bd50433403df61d0",
+ "data_version": "059ca96cf1a1734c",
  "format": 1,
  "faction": "imperial_agents",
  "units": [
@@ -20581,10 +20581,14 @@
        "pricing": "flat",
        "exchanges": [
         {
-         "remove": [
+         "remove_one_of": [
           {
            "kind": "weapon",
            "id": "chainsword"
+          },
+          {
+           "kind": "weapon",
+           "id": "heavy_boltgun"
           }
          ],
          "add": [
@@ -20603,10 +20607,14 @@
        "pricing": "flat",
        "exchanges": [
         {
-         "remove": [
+         "remove_one_of": [
           {
            "kind": "weapon",
            "id": "chainsword"
+          },
+          {
+           "kind": "weapon",
+           "id": "heavy_boltgun"
           }
          ],
          "add": [
