@@ -1,5 +1,5 @@
 {
- "data_version": "344424e428069c43",
+ "data_version": "a5077a10171cb595",
  "format": 1,
  "faction": "space_marines",
  "units": [
@@ -216,8 +216,8 @@
     },
     {
      "id": "flamer_or_plasma_pistols",
-     "label": "2 in every 5 models in the unit may exchange their Chainsword and Bolt Pistol for a Flamer or exchange their Bolt Pistols for Plasma Pistols",
-     "printed": "2 in every 5 models in the unit may exchange their Chainsword and Bolt Pistol for a Flamer or exchange their Bolt Pistols for Plasma Pistols.",
+     "label": "2 in every 5 models in the unit may exchange their Chainsword and Bolt Pistol for a:",
+     "printed": "2 in every 5 models in the unit may exchange their Chainsword and Bolt Pistol for a:",
      "takers": {
       "scope": "models",
       "ratio": {
@@ -232,8 +232,8 @@
      "choices": [
       {
        "id": "flamer",
-       "name": "a Flamer",
-       "points": 0,
+       "name": "Flamer and Close Combat Weapon",
+       "points": 5,
        "pricing": "flat",
        "exchanges": [
         {
@@ -251,6 +251,10 @@
           {
            "kind": "weapon",
            "id": "flamer"
+          },
+          {
+           "kind": "weapon",
+           "id": "close_combat_weapon"
           }
          ]
         }
@@ -258,7 +262,7 @@
       },
       {
        "id": "plasma_pistol",
-       "name": "Plasma Pistols",
+       "name": "Plasma Pistol and Chainsword",
        "points": 5,
        "pricing": "flat",
        "exchanges": [
@@ -273,6 +277,36 @@
           {
            "kind": "weapon",
            "id": "plasma_pistol"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "meltagun",
+       "name": "Meltagun and Close Combat Weapon",
+       "points": 15,
+       "pricing": "flat",
+       "exchanges": [
+        {
+         "remove": [
+          {
+           "kind": "weapon",
+           "id": "chainsword"
+          },
+          {
+           "kind": "weapon",
+           "id": "bolt_pistol"
+          }
+         ],
+         "add": [
+          {
+           "kind": "weapon",
+           "id": "meltagun"
+          },
+          {
+           "kind": "weapon",
+           "id": "close_combat_weapon"
           }
          ]
         }
@@ -3737,8 +3771,8 @@
     },
     {
      "id": "grav_cannon",
-     "label": "All the Centurions in the unit can exchange their 2 Flamers, 2 Assault Drills and Assault Launchers for a Grav Cannon and a Hurricane Bolter",
-     "printed": "All the Centurions in the unit can exchange their 2 Flamers, 2 Assault Drills and Assault Launchers for a Grav Cannon and a Hurricane Bolter.",
+     "label": "All the Centurions in the unit can exchange their 2 Flamers, 2 Assault Drills and Assault Launchers for a Grav Cannon, Close Combat Weapon and a Hurricane Bolter",
+     "printed": "All the Centurions in the unit can exchange their 2 Flamers, 2 Assault Drills and Assault Launchers for a Grav Cannon, Close Combat Weapon and a Hurricane Bolter.",
      "takers": {
       "scope": "unit"
      },
@@ -3748,7 +3782,7 @@
      "choices": [
       {
        "id": "grav_cannon_hurricane_bolter",
-       "name": "a Grav Cannon and a Hurricane Bolter",
+       "name": "a Grav Cannon, Close Combat Weapon and a Hurricane Bolter",
        "points": 5,
        "pricing": "flat",
        "exchanges": [
@@ -3773,6 +3807,10 @@
           {
            "kind": "weapon",
            "id": "grav_cannon"
+          },
+          {
+           "kind": "weapon",
+           "id": "close_combat_weapon"
           },
           {
            "kind": "weapon",

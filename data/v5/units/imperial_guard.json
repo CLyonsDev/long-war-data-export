@@ -1,5 +1,5 @@
 {
- "data_version": "afc3c1baee77b287",
+ "data_version": "a0f7234b6e9f2e49",
  "format": 1,
  "faction": "imperial_guard",
  "units": [
@@ -979,7 +979,7 @@
       "A": 2,
       "I": 3,
       "Ld": 7,
-      "Sv": "5+"
+      "Sv": "4+"
      },
      "wargear": [
       {
@@ -1018,7 +1018,7 @@
       "A": 3,
       "I": 3,
       "Ld": 7,
-      "Sv": "5+"
+      "Sv": "4+"
      },
      "leader": true,
      "wargear": [
@@ -15329,6 +15329,11 @@
       {
        "kind": "wargear",
        "id": "re_breather_mask"
+      },
+      {
+       "kind": "weapon",
+       "id": "close_combat_weapons",
+       "printed": null
       }
      ]
     }
@@ -15481,6 +15486,11 @@
       {
        "kind": "wargear",
        "id": "artificer_refractor_helm"
+      },
+      {
+       "kind": "weapon",
+       "id": "close_combat_weapons",
+       "printed": null
       }
      ]
     }
@@ -20402,6 +20412,22 @@
         {
          "kind": "wargear",
          "id": "bionics"
+        }
+       ]
+      },
+      {
+       "id": "mount",
+       "name": "Mount",
+       "points": 15,
+       "pricing": "flat",
+       "items": [
+        {
+         "kind": "wargear",
+         "id": "mount"
+        },
+        {
+         "kind": "weapon",
+         "id": "close_combat_weapons"
         }
        ]
       }
