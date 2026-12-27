@@ -1,5 +1,5 @@
 {
- "data_version": "c3f0a4f4b8ebebdc",
+ "data_version": "963d234278e7c4f3",
  "format": 1,
  "faction": "death_guard",
  "groups": [
@@ -596,6 +596,24 @@
        "rule": "codex/death_guard/special_rules/biologus_putrifier",
        "name": "Biologus Putrifier",
        "url": "https://longwarindex.app/special_rules/biologus_putrifier/"
+      }
+     ],
+     "weapon_rules": [
+      {
+       "rule": {
+        "rule": "special_rules/poison",
+        "name": "Poison",
+        "param": "4+",
+        "url": "https://longwarindex.app/special_rules/poison/",
+        "raise_by": 1,
+        "max": "2+"
+       },
+       "weapons": [
+        {
+         "kind": "weapon",
+         "id": "blight_grenades"
+        }
+       ]
       }
      ],
      "printed_hypertext": "<lk ref=\"codex/death_guard/special_rules/biologus_putrifier\" url=\"https://longwarindex.app/special_rules/biologus_putrifier/\">Biologus Putrifier</lk> for 15pts."

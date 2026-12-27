@@ -1,5 +1,5 @@
 {
- "data_version": "aad58e0a8d2a31f8",
+ "data_version": "fcab4429e4db1656",
  "format": 1,
  "faction": "imperial_guard",
  "special_rules": [
@@ -1299,7 +1299,22 @@
    "kind": "datasheet",
    "page": 52,
    "url": "https://longwarindex.app/special_rules/unluckiest_man_in_the_imperium/",
-   "text": "Commissar Ciaphas Cain has a 2+ Invulnerable save in the Charge & Combat Phase. Sadly, Jurgen doesn't."
+   "text": "Commissar Ciaphas Cain has a 2+ Invulnerable save in the Charge & Combat Phase. Sadly, Jurgen doesn't.",
+   "effects": {
+    "conditional_invulnerable_saves": [
+     {
+      "save": "2+",
+      "phase": "Charge"
+     },
+     {
+      "save": "2+",
+      "phase": "Combat"
+     }
+    ],
+    "profiles": [
+     "Commissar Ciaphas Cain"
+    ]
+   }
   },
   {
    "id": "codex/imperial_guard/special_rules/veteran_training",

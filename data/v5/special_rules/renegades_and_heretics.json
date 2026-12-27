@@ -1,5 +1,5 @@
 {
- "data_version": "74678517c62720b0",
+ "data_version": "739a8181bc4b5df4",
  "format": 1,
  "faction": "renegades_and_heretics",
  "special_rules": [
@@ -621,11 +621,19 @@
    ],
    "text": "A Dark Master with this upgrade gains the Master-Crafted special rule on all weapons they are equipped with.\n\n- A Dark Master with this upgrade may exchange their Autopistol for one of the following:\n    - Fusion Pistol (+15pts)\n    - Shuriken Catapult (+2pts)\n    - Splinter Rifle (+2pts)\n    - Pulse Rifle (+3pts)\n    - Pulse Pistol (+1pts)\n- A Dark Master with this upgrade may take one of the following:\n    - Agonizer (+10pts)\n    - Dire Sword (+10pts)\n    - Plasma Sword (+5pts)",
    "effects": {
-    "rules": [
+    "weapon_rules": [
      {
       "rule": "special_rules/master_crafted",
       "name": "Master-Crafted",
-      "url": "https://longwarindex.app/special_rules/master_crafted/"
+      "url": "https://longwarindex.app/special_rules/master_crafted/",
+      "weapon_types": [
+       "Pistol",
+       "Rapid Fire",
+       "Assault",
+       "Heavy",
+       "Grenade",
+       "Melee"
+      ]
      }
     ]
    },

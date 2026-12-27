@@ -1,5 +1,5 @@
 {
- "data_version": "7844cf13934ca873",
+ "data_version": "9bfccacf4b8b0ba7",
  "format": 1,
  "faction": "space_marines",
  "special_rules": [
@@ -1085,7 +1085,10 @@
    "references": [
     "universal_special_rules/character"
    ],
-   "text": "During deployment, instead of deploying this unit as 1 unit, each model in the unit may be deployed separately. Each model then counts as its own unit with the Character special rule."
+   "text": "During deployment, instead of deploying this unit as 1 unit, each model in the unit may be deployed separately. Each model then counts as its own unit with the Character special rule.",
+   "effects": {
+    "models_deploy_apart": true
+   }
   },
   {
    "id": "codex/space_marines/special_rules/honour_duel",
@@ -1714,6 +1717,56 @@
          "kind": "wargear",
          "id": "gorgon_terminator_armour",
          "faction": "iron_hands"
+        }
+       ]
+      },
+      {
+       "not": true,
+       "wargear": [
+        {
+         "kind": "wargear",
+         "id": "armour_of_antilochus",
+         "faction": "ultramarines"
+        }
+       ]
+      },
+      {
+       "not": true,
+       "wargear": [
+        {
+         "kind": "wargear",
+         "id": "indomitus_terminator_armour",
+         "faction": "imperial_agents"
+        }
+       ]
+      },
+      {
+       "not": true,
+       "wargear": [
+        {
+         "kind": "wargear",
+         "id": "gravis_armour",
+         "faction": "imperial_agents"
+        }
+       ]
+      },
+      {
+       "not": true,
+       "wargear": [
+        {
+         "kind": "wargear",
+         "id": "aquilon_terminator_armour",
+         "faction": "talons_of_the_emperor"
+        }
+       ]
+      },
+      {
+       "not": true,
+       "wargear": [
+        {
+         "kind": "wargear",
+         "id": "allarus_terminator_armour",
+         "faction": "talons_of_the_emperor"
         }
        ]
       }

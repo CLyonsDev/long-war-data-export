@@ -1,5 +1,5 @@
 {
- "data_version": "ed792e95051808c5",
+ "data_version": "66561838f7f49795",
  "format": 1,
  "faction": "leagues_of_votann",
  "groups": [
@@ -218,11 +218,13 @@
      "text": "A model with this Warlord Trait gains the Master-Crafted special rule on all Weapons they are equipped with.",
      "points": 0,
      "pricing": "flat",
-     "rules": [
+     "weapon_rules": [
       {
-       "rule": "special_rules/master_crafted",
-       "name": "Master-Crafted",
-       "url": "https://longwarindex.app/special_rules/master_crafted/"
+       "rule": {
+        "rule": "special_rules/master_crafted",
+        "name": "Master-Crafted",
+        "url": "https://longwarindex.app/special_rules/master_crafted/"
+       }
       }
      ]
     },

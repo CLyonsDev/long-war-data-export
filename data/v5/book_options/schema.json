@@ -442,6 +442,49 @@
       }
      }
     },
+    "unit_rules": {
+     "type": "array",
+     "minItems": 1,
+     "description": "Rules that each model of the unit gains that includes the model with the choice. An attached unit does not have them. Only in a group that one model takes.",
+     "items": {
+      "$ref": "#/$defs/rule_entry"
+     }
+    },
+    "unit_stat_mods": {
+     "type": "array",
+     "minItems": 1,
+     "description": "Characteristic changes of each model of the unit that includes the model with the choice, also of that model. An attached unit does not have them. Only in a group that one model takes.",
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "characteristic",
+       "delta"
+      ],
+      "properties": {
+       "characteristic": {
+        "enum": [
+         "M",
+         "WS",
+         "BS",
+         "S",
+         "T",
+         "W",
+         "A",
+         "I",
+         "Ld",
+         "Sv",
+         "Front",
+         "Side",
+         "Rear"
+        ]
+       },
+       "delta": {
+        "type": "integer"
+       }
+      }
+     }
+    },
     "weapons": {
      "type": "array",
      "items": {
@@ -486,7 +529,17 @@
     },
     "selects": {
      "type": "object",
-     "description": "A pick that the player makes when the army is mustered: {what, count, grants | grants_one_of, weapons_with_rules (with what: own_weapon)}."
+     "properties": {
+      "conditions": {
+       "type": "array",
+       "minItems": 1,
+       "items": {
+        "$ref": "#/$defs/condition"
+       },
+       "description": "The units that may be picked: unit conditions with page ids. unit_type is the type that the models have now, also from an item. If the models have different unit types, each model must have a type that is permitted. any_of: one of the conditions is sufficient."
+      }
+     },
+     "description": "A pick that the player makes when the army is mustered: {what, count, grants | grants_one_of, conditions, stat_mods, unslotted, weapons_with_rules (with what: own_weapon), weapon_rules (with what: units)}."
     },
     "unencoded": {
      "type": "array",

@@ -1,5 +1,5 @@
 {
- "data_version": "8c51a1c1e775da03",
+ "data_version": "a1daaa85d6ec33cc",
  "format": 1,
  "faction": "necron_dynasties",
  "special_rules": [
@@ -634,12 +634,20 @@
    ],
    "text": "This unit and all models in the attached unit gain the Precision Hits special rule.",
    "effects": {
-    "rules": [
+    "weapon_rules": [
      {
       "rule": "special_rules/precision_hits",
       "name": "Precision Hits",
       "printed": "[[Precision Hits]]",
-      "url": "https://longwarindex.app/special_rules/precision_hits/"
+      "url": "https://longwarindex.app/special_rules/precision_hits/",
+      "weapon_types": [
+       "Pistol",
+       "Rapid Fire",
+       "Assault",
+       "Heavy",
+       "Grenade",
+       "Melee"
+      ]
      }
     ]
    }

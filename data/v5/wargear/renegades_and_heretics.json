@@ -1,5 +1,5 @@
 {
- "data_version": "3f7170eac375b21c",
+ "data_version": "22d936b3b6a550fa",
  "format": 1,
  "faction": "renegades_and_heretics",
  "wargear": [
@@ -108,7 +108,7 @@
    "url": "https://longwarindex.app/wargear/med_kit_renegades_and_heretics/",
    "text": "A model with this Wargear and their attached unit gain Feel No Pain (5+) Special rule.",
    "effects": {
-    "rules": [
+    "unit_rules": [
      {
       "rule": "universal_special_rules/feel_no_pain",
       "name": "Feel No Pain",
@@ -126,7 +126,7 @@
    "url": "https://longwarindex.app/wargear/banner_of_the_apostate/",
    "text": "A unit that includes a model with this wargear gains +1 to their Leadership (LD) characteristic.",
    "effects": {
-    "stat_mods": [
+    "unit_stat_mods": [
      {
       "characteristic": "Ld",
       "delta": 1
@@ -669,7 +669,19 @@
    "url": "https://longwarindex.app/wargear/ion_shield_gauntlet/",
    "text": "A model with this wargear has a 5+ Invulnerable save. If the model has the Daemon special rule, increase it to a 4+ Invulnerable save.",
    "effects": {
-    "invulnerable_save": "5+"
+    "invulnerable_save": "5+",
+    "invulnerable_save_by_rule": [
+     {
+      "save": "4+",
+      "rules": [
+       {
+        "rule": "codex/renegades_and_heretics/special_rules/daemon",
+        "name": "Daemon",
+        "url": "https://longwarindex.app/special_rules/daemon_renegades_and_heretics/"
+       }
+      ]
+     }
+    ]
    }
   },
   {

@@ -600,10 +600,11 @@
         },
         "conditions": {
          "type": "array",
+         "minItems": 1,
          "items": {
-          "type": "object"
+          "$ref": "#/$defs/ac_condition"
          },
-         "description": "The units that may be picked: unit conditions with page ids."
+         "description": "The units that may be picked: unit conditions with page ids. unit_type is the type that the models have now, also from an item. If the models have different unit types, each model must have a type that is permitted. any_of: one of the conditions is sufficient."
         },
         "stat_mods": {
          "type": "array",
@@ -615,6 +616,14 @@
         "unslotted": {
          "const": true,
          "description": "The picked units fill no Force Organization slot."
+        },
+        "weapon_rules": {
+         "type": "array",
+         "minItems": 1,
+         "items": {
+          "$ref": "#/$defs/effect_rule"
+         },
+         "description": "With what: units, weapon rules of the picked units. The rule goes to the weapons of these types (Master-Crafted for one Walker or Titan of the army)."
         },
         "weapons_with_rules": {
          "type": "array",
@@ -852,10 +861,11 @@
       },
       "conditions": {
        "type": "array",
+       "minItems": 1,
        "items": {
-        "type": "object"
+        "$ref": "#/$defs/ac_condition"
        },
-       "description": "The units that may be picked: unit conditions with page ids."
+       "description": "The units that may be picked: unit conditions with page ids. unit_type is the type that the models have now, also from an item. If the models have different unit types, each model must have a type that is permitted. any_of: one of the conditions is sufficient."
       },
       "stat_mods": {
        "type": "array",
@@ -867,6 +877,14 @@
       "unslotted": {
        "const": true,
        "description": "The picked units fill no Force Organization slot."
+      },
+      "weapon_rules": {
+       "type": "array",
+       "minItems": 1,
+       "items": {
+        "$ref": "#/$defs/effect_rule"
+       },
+       "description": "With what: units, weapon rules of the picked units. The rule goes to the weapons of these types (Master-Crafted for one Walker or Titan of the army)."
       },
       "weapons_with_rules": {
        "type": "array",
@@ -1150,6 +1168,18 @@
        }
       }
      }
+    },
+    "unit_rules": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "$ref": "#/$defs/effect_rule"
+     },
+     "description": "Rules that each model of the unit gains that includes a model with this rule. The unit has them one time. An attached unit does not have them. Medkit: \"A unit that includes a model with this special rule gains the Feel No Pain (5+) special rule.\""
+    },
+    "models_deploy_apart": {
+     "const": true,
+     "description": "Each model of the unit can deploy as its own unit. A unit effect of an item or a rule (unit_rules, unit_invulnerable_save, unit_stat_mods, unit_weapon_rules, unit_weapon_stat_mods) goes only to the model that has the item or the rule (Company Specialists)."
     },
     "bearer_rules": {
      "type": "array",

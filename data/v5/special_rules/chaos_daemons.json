@@ -1,5 +1,5 @@
 {
- "data_version": "f1c641910d015529",
+ "data_version": "1f52a36077358601",
  "format": 1,
  "faction": "chaos_daemons",
  "special_rules": [
@@ -430,23 +430,27 @@
    "text": "If this unit is your Warlord, Epidemius and any attached unit gain the Arcing (6+) special rule. In addition, they gain the Shred special rule on all weapons they are equipped with that have the Poison (x) special rule.",
    "effects": {
     "while_warlord": {
-     "rule_grants": [
-      {
-       "filters": [
-        {
-         "is_warlord": true
-        }
-       ],
-       "rule": {
-        "rule": "special_rules/arcing",
-        "name": "Arcing",
-        "param": "6+",
-        "url": "https://longwarindex.app/special_rules/arcing/"
-       },
-       "quote": "If this unit is your Warlord, Epidemius and any attached unit gain the Arcing (6+) special rule."
-      }
-     ],
      "weapon_rules": [
+      {
+       "rule": "special_rules/arcing",
+       "name": "Arcing",
+       "param": "6+",
+       "url": "https://longwarindex.app/special_rules/arcing/",
+       "weapons": [
+        {
+         "kind": "weapon",
+         "id": "bale_sword"
+        },
+        {
+         "kind": "weapon",
+         "id": "close_combat_weapon"
+        },
+        {
+         "kind": "weapon",
+         "id": "plague_wind"
+        }
+       ]
+      },
       {
        "rule": "special_rules/shred",
        "name": "Shred",

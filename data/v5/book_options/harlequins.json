@@ -1,5 +1,5 @@
 {
- "data_version": "f79a073028179e75",
+ "data_version": "8acf2def9da21ae2",
  "format": 1,
  "faction": "harlequins",
  "groups": [
@@ -382,12 +382,14 @@
      "text": "All Attacks by a model with this Warlord Trait are treated as having the Murderous Strike (6+) special rule.",
      "points": 0,
      "pricing": "flat",
-     "rules": [
+     "weapon_rules": [
       {
-       "rule": "special_rules/murderous_strike",
-       "name": "Murderous Strike",
-       "param": "6+",
-       "url": "https://longwarindex.app/special_rules/murderous_strike/"
+       "rule": {
+        "rule": "special_rules/murderous_strike",
+        "name": "Murderous Strike",
+        "param": "6+",
+        "url": "https://longwarindex.app/special_rules/murderous_strike/"
+       }
       }
      ]
     }

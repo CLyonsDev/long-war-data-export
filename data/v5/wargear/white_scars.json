@@ -1,5 +1,5 @@
 {
- "data_version": "ca7aa39ba85c250d",
+ "data_version": "1fd4b1dd3458d206",
  "format": 1,
  "faction": "white_scars",
  "wargear": [
@@ -87,11 +87,18 @@
    "text": "One unit in your army with the Character special rule that does not have the Unique keyword and no other Relic Wargear may purchase this wargear. A model with this Relic and any attached unit gains the Ignores Cover special rule on all shooting weapons they are equipped with.",
    "text_markup": "One unit in your army with the Character special rule that does not have the <rb>Unique</rb> keyword and no other Relic Wargear may purchase this wargear. A model with this Relic and any attached unit gains the Ignores Cover special rule on all shooting weapons they are equipped with.",
    "effects": {
-    "rules": [
+    "weapon_rules": [
      {
       "rule": "special_rules/ignores_cover",
       "name": "Ignores Cover",
-      "url": "https://longwarindex.app/special_rules/ignores_cover/"
+      "url": "https://longwarindex.app/special_rules/ignores_cover/",
+      "weapon_types": [
+       "Pistol",
+       "Rapid Fire",
+       "Assault",
+       "Heavy",
+       "Grenade"
+      ]
      }
     ]
    }

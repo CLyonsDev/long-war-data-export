@@ -1,5 +1,5 @@
 {
- "data_version": "814ed06d4750ced0",
+ "data_version": "8d32a762822aa35e",
  "format": 1,
  "faction": "orks",
  "special_rules": [
@@ -320,7 +320,42 @@
     "special_rules/master_crafted"
    ],
    "text": "If this unit is Warlord, select a single Walker or Titan type unit in your army to be his latest custom job. The selected unit gains the Master-Crafted special rule on all weapons it is equipped with.",
-   "text_markup": "If this unit is Warlord, select a single <bb>Walker</bb> or <bb>Titan</bb> type unit in your army to be his latest custom job. The selected unit gains the Master-Crafted special rule on all weapons it is equipped with."
+   "text_markup": "If this unit is Warlord, select a single <bb>Walker</bb> or <bb>Titan</bb> type unit in your army to be his latest custom job. The selected unit gains the Master-Crafted special rule on all weapons it is equipped with.",
+   "effects": {
+    "while_warlord": {
+     "selects": {
+      "what": "units",
+      "count": 1,
+      "conditions": [
+       {
+        "any_of": [
+         {
+          "unit_type": "Walker"
+         },
+         {
+          "unit_type": "Titan"
+         }
+        ]
+       }
+      ],
+      "weapon_rules": [
+       {
+        "rule": "special_rules/master_crafted",
+        "name": "Master-Crafted",
+        "url": "https://longwarindex.app/special_rules/master_crafted/",
+        "weapon_types": [
+         "Pistol",
+         "Rapid Fire",
+         "Assault",
+         "Heavy",
+         "Grenade",
+         "Melee"
+        ]
+       }
+      ]
+     }
+    }
+   }
   },
   {
    "id": "codex/orks/special_rules/drill_boss",
