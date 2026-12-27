@@ -1,5 +1,5 @@
 {
- "data_version": "06aacaaa125551d9",
+ "data_version": "aad58e0a8d2a31f8",
  "format": 1,
  "faction": "imperial_guard",
  "special_rules": [
@@ -540,7 +540,23 @@
    "references": [
     "special_rules/rending"
    ],
-   "text": "Commissar Ciaphas Cain gains the Rending (5+) special rule on his Chainsword."
+   "text": "Commissar Ciaphas Cain gains the Rending (5+) special rule on his Chainsword.",
+   "effects": {
+    "weapon_rules": [
+     {
+      "rule": "special_rules/rending",
+      "name": "Rending",
+      "param": "5+",
+      "url": "https://longwarindex.app/special_rules/rending/",
+      "weapons": [
+       {
+        "kind": "weapon",
+        "id": "chainsword"
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "codex/imperial_guard/special_rules/lord_commander_solar",

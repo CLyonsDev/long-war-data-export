@@ -1,5 +1,5 @@
 {
- "data_version": "5a9fce7e018152cc",
+ "data_version": "8e2da466537cde39",
  "format": 1,
  "faction": "imperial_agents",
  "wargear": [
@@ -17,6 +17,12 @@
   {
    "id": "melta_bomb",
    "name": "Melta Bomb",
+   "weapons": [
+    {
+     "kind": "weapon",
+     "id": "melta_bomb"
+    }
+   ],
    "section": "Wargear",
    "page": 7,
    "url": "https://longwarindex.app/wargear/melta_bomb_imperial_agents/",
@@ -640,7 +646,19 @@
    "section": "Vehicle",
    "page": 9,
    "url": "https://longwarindex.app/wargear/assault_launchers_imperial_agents/",
-   "text": "A model equipped with this Wargear can make 1 additional Hammer of Wrath Attack."
+   "text": "A model equipped with this Wargear can make 1 additional Hammer of Wrath Attack.",
+   "effects": {
+    "rules": [
+     {
+      "rule": "universal_special_rules/hammer_of_wrath",
+      "name": "Hammer of Wrath",
+      "param": "1",
+      "url": "https://longwarindex.app/universal_special_rules/hammer_of_wrath/",
+      "mode": "raise_or_grant",
+      "by": 1
+     }
+    ]
+   }
   },
   {
    "id": "the_book_of_emperor_ascendant",

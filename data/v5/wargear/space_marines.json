@@ -1,5 +1,5 @@
 {
- "data_version": "b526d819c33b2caf",
+ "data_version": "f2b965cf0d0a984f",
  "format": 1,
  "faction": "space_marines",
  "wargear": [
@@ -733,7 +733,23 @@
    "datasheet": "Centurions",
    "page": 61,
    "url": "https://longwarindex.app/wargear/omni_scope/",
-   "text": "A model equipped with this wargear ignores covers."
+   "text": "A model equipped with this wargear ignores covers.",
+   "effects": {
+    "weapon_rules": [
+     {
+      "rule": "special_rules/ignores_cover",
+      "name": "Ignores Cover",
+      "url": "https://longwarindex.app/special_rules/ignores_cover/",
+      "weapon_types": [
+       "Pistol",
+       "Rapid Fire",
+       "Assault",
+       "Heavy",
+       "Grenade"
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "infernum_halo_launcher",

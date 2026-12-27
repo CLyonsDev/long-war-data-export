@@ -1,5 +1,5 @@
 {
- "data_version": "3ee3bb2d268c1cef",
+ "data_version": "f45e1bc7411613ce",
  "format": 1,
  "faction": "tyranids",
  "groups": [
@@ -253,7 +253,23 @@
      "text": "If your army includes a model with this warlord trait, you can select up to 2 friendly Tyranid units in your army before deployment. They gain the Scout Special rule.",
      "text_markup": "If your army includes a model with this warlord trait, you can select up to 2 friendly <rb>Tyranid</rb> units in your army before deployment. They gain the Scout Special rule.",
      "points": 0,
-     "pricing": "flat"
+     "pricing": "flat",
+     "selects": {
+      "what": "units",
+      "count": 2,
+      "conditions": [
+       {
+        "keyword": "Tyranids"
+       }
+      ],
+      "grants": [
+       {
+        "rule": "universal_special_rules/scout",
+        "name": "Scout",
+        "url": "https://longwarindex.app/universal_special_rules/scout/"
+       }
+      ]
+     }
     },
     {
      "id": "heightened_senses",

@@ -1,5 +1,5 @@
 {
- "data_version": "f20a18fb90d46b2d",
+ "data_version": "3051a17cfdcd26d2",
  "format": 1,
  "faction": "imperial_agents",
  "weapons": [
@@ -3617,6 +3617,30 @@
        "name": "Crushing",
        "param": "6+",
        "url": "https://longwarindex.app/special_rules/crushing/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "melta_bomb",
+   "name": "Melta Bomb",
+   "section": "other",
+   "subtype": null,
+   "page": 7,
+   "url": "https://longwarindex.app/wargear/melta_bomb_imperial_agents/",
+   "print_defect": "The book gives this attack in the text of the wargear Melta Bomb. It prints no weapon profile.",
+   "profiles": [
+    {
+     "type": "Melee",
+     "range": "Melee",
+     "strength": "8",
+     "ap": "1",
+     "rules": [
+      {
+       "rule": "special_rules/melta",
+       "name": "Melta",
+       "url": "https://longwarindex.app/special_rules/melta/"
       }
      ]
     }

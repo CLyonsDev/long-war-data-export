@@ -1,5 +1,5 @@
 {
- "data_version": "920c38c7ff4e95a3",
+ "data_version": "27a0fa3e47f1e5e0",
  "format": 1,
  "faction": "ultramarines",
  "special_rules": [
@@ -40,7 +40,22 @@
     "universal_special_rules/outflank",
     "universal_special_rules/deep_strike"
    ],
-   "text": "If this unit is your Warlord, you may select 2 friendly units to gain the Outflank special rule. In addition, this unit and any attached unit may re-roll Deep Strike results."
+   "text": "If this unit is your Warlord, you may select 2 friendly units to gain the Outflank special rule. In addition, this unit and any attached unit may re-roll Deep Strike results.",
+   "effects": {
+    "while_warlord": {
+     "selects": {
+      "what": "units",
+      "count": 2,
+      "grants": [
+       {
+        "rule": "universal_special_rules/outflank",
+        "name": "Outflank",
+        "url": "https://longwarindex.app/universal_special_rules/outflank/"
+       }
+      ]
+     }
+    }
+   }
   },
   {
    "id": "codex/ultramarines/special_rules/waking_premonition",

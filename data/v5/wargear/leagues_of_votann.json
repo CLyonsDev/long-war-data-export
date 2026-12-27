@@ -1,5 +1,5 @@
 {
- "data_version": "71d4277078913650",
+ "data_version": "def81db03877d2c5",
  "format": 1,
  "faction": "leagues_of_votann",
  "wargear": [
@@ -522,7 +522,16 @@
    "url": "https://longwarindex.app/wargear/exo_driller_suit/",
    "text": "A model equipped with this wargear has a 2+ Armour Save. In addition, the unit makes D3 Hammer of Wrath Attacks instead of 1.",
    "effects": {
-    "armour_save": "2+"
+    "armour_save": "2+",
+    "rules": [
+     {
+      "rule": "universal_special_rules/hammer_of_wrath",
+      "name": "Hammer of Wrath",
+      "param": "D3",
+      "url": "https://longwarindex.app/universal_special_rules/hammer_of_wrath/",
+      "mode": "set"
+     }
+    ]
    }
   }
  ]

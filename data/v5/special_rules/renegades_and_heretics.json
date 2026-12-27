@@ -1,5 +1,5 @@
 {
- "data_version": "2ac9e505afc6be47",
+ "data_version": "74678517c62720b0",
  "format": 1,
  "faction": "renegades_and_heretics",
  "special_rules": [
@@ -407,7 +407,26 @@
    "references": [
     "special_rules/skyfire"
    ],
-   "text": "Any Linked Autocannon or Linked Lascannon that the Bastion is equipped with gains the Skyfire special rule."
+   "text": "Any Linked Autocannon or Linked Lascannon that the Bastion is equipped with gains the Skyfire special rule.",
+   "effects": {
+    "weapon_rules": [
+     {
+      "rule": "special_rules/skyfire",
+      "name": "Skyfire",
+      "url": "https://longwarindex.app/special_rules/skyfire/",
+      "weapons": [
+       {
+        "kind": "weapon",
+        "id": "linked_autocannon"
+       },
+       {
+        "kind": "weapon",
+        "id": "linked_lascannon"
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "codex/renegades_and_heretics/special_rules/infectious",
@@ -515,7 +534,10 @@
    "references": [
     "universal_special_rules/deep_strike"
    ],
-   "text": "This unit and any attached unit gain a 5+ Invulnerable save. In addition, enemy units that arrive via Deep Strike within 12\" of this model suffer -1 to their roll when determining if they will arrive."
+   "text": "This unit and any attached unit gain a 5+ Invulnerable save. In addition, enemy units that arrive via Deep Strike within 12\" of this model suffer -1 to their roll when determining if they will arrive.",
+   "effects": {
+    "invulnerable_save": "5+"
+   }
   },
   {
    "id": "codex/renegades_and_heretics/special_rules/master_of_the_blood_pact",
@@ -524,7 +546,61 @@
    "page": 56,
    "url": "https://longwarindex.app/special_rules/master_of_the_blood_pact/",
    "text": "If this unit is your Warlord, all Cultist Mob units in your army gain +1 to their Ballistic Skill (BS), Weapon Skill (WS), Attacks (A) and Leadership (LD) characteristics.",
-   "text_markup": "If this unit is your Warlord, all <bb>Cultist Mob</bb> units in your army gain +1 to their Ballistic Skill (BS), Weapon Skill (WS), Attacks (A) and Leadership (LD) characteristics."
+   "text_markup": "If this unit is your Warlord, all <bb>Cultist Mob</bb> units in your army gain +1 to their Ballistic Skill (BS), Weapon Skill (WS), Attacks (A) and Leadership (LD) characteristics.",
+   "effects": {
+    "while_warlord": {
+     "stat_grants": [
+      {
+       "filters": [
+        {
+         "datasheet_names": [
+          "Cultist Mob"
+         ]
+        }
+       ],
+       "characteristic": "BS",
+       "delta": 1,
+       "quote": "If this unit is your Warlord, all Cultist Mob units in your army gain +1 to their Ballistic Skill (BS), Weapon Skill (WS), Attacks (A) and Leadership (LD) characteristics."
+      },
+      {
+       "filters": [
+        {
+         "datasheet_names": [
+          "Cultist Mob"
+         ]
+        }
+       ],
+       "characteristic": "WS",
+       "delta": 1,
+       "quote": "If this unit is your Warlord, all Cultist Mob units in your army gain +1 to their Ballistic Skill (BS), Weapon Skill (WS), Attacks (A) and Leadership (LD) characteristics."
+      },
+      {
+       "filters": [
+        {
+         "datasheet_names": [
+          "Cultist Mob"
+         ]
+        }
+       ],
+       "characteristic": "A",
+       "delta": 1,
+       "quote": "If this unit is your Warlord, all Cultist Mob units in your army gain +1 to their Ballistic Skill (BS), Weapon Skill (WS), Attacks (A) and Leadership (LD) characteristics."
+      },
+      {
+       "filters": [
+        {
+         "datasheet_names": [
+          "Cultist Mob"
+         ]
+        }
+       ],
+       "characteristic": "Ld",
+       "delta": 1,
+       "quote": "If this unit is your Warlord, all Cultist Mob units in your army gain +1 to their Ballistic Skill (BS), Weapon Skill (WS), Attacks (A) and Leadership (LD) characteristics."
+      }
+     ]
+    }
+   }
   },
   {
    "id": "codex/renegades_and_heretics/special_rules/mechadentrite_nest",

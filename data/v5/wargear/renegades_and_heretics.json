@@ -1,5 +1,5 @@
 {
- "data_version": "0dcda32dca29d109",
+ "data_version": "3f7170eac375b21c",
  "format": 1,
  "faction": "renegades_and_heretics",
  "wargear": [
@@ -609,7 +609,19 @@
    "page": 10,
    "url": "https://longwarindex.app/wargear/icon_of_sin/",
    "text": "One unit in your army with the Character special rule that does not have the Unique keyword and no other Relic Wargear may purchase this wargear. A model with this Relic gains the Fear (2) special rules. If they already have the Fear (x) special rules, improve the value of (x) by 1. Imperium units gain the Hatred special rule when attacking the bearer of this Relic and their attached unit. The bearer and their attached unit can re-roll Invulnerable save rolls of 1.",
-   "text_markup": "One unit in your army with the Character special rule that does not have the <rb>Unique</rb> keyword and no other Relic Wargear may purchase this wargear. A model with this Relic gains the Fear (2) special rules. If they already have the Fear (x) special rules, improve the value of (x) by 1. Imperium units gain the Hatred special rule when attacking the bearer of this Relic and their attached unit. The bearer and their attached unit can re-roll Invulnerable save rolls of 1."
+   "text_markup": "One unit in your army with the Character special rule that does not have the <rb>Unique</rb> keyword and no other Relic Wargear may purchase this wargear. A model with this Relic gains the Fear (2) special rules. If they already have the Fear (x) special rules, improve the value of (x) by 1. Imperium units gain the Hatred special rule when attacking the bearer of this Relic and their attached unit. The bearer and their attached unit can re-roll Invulnerable save rolls of 1.",
+   "effects": {
+    "rules": [
+     {
+      "rule": "universal_special_rules/fear",
+      "name": "Fear",
+      "param": "2",
+      "url": "https://longwarindex.app/universal_special_rules/fear/",
+      "mode": "raise_or_grant",
+      "by": 1
+     }
+    ]
+   }
   },
   {
    "id": "artifact_of_lost_xeno_heresy",
@@ -756,7 +768,15 @@
    "url": "https://longwarindex.app/wargear/voltaghiest_field_renegades_and_heretics/",
    "text": "A model with this wargear has a 5+ Invulnerable save. A model with this special rule gains the Hammer of Wrath (1) special rule. The first time this unit would win Combat in the Combat Phase when calculating Combat Resolution, this unit's Invulnerable save increases to 4+ for the rest of the battle.",
    "effects": {
-    "invulnerable_save": "5+"
+    "invulnerable_save": "5+",
+    "rules": [
+     {
+      "rule": "universal_special_rules/hammer_of_wrath",
+      "name": "Hammer of Wrath",
+      "param": "1",
+      "url": "https://longwarindex.app/universal_special_rules/hammer_of_wrath/"
+     }
+    ]
    }
   },
   {

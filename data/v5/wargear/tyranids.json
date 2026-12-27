@@ -1,5 +1,5 @@
 {
- "data_version": "df9ab1efe19d758c",
+ "data_version": "5be72bdddf7780c1",
  "format": 1,
  "faction": "tyranids",
  "wargear": [
@@ -126,7 +126,18 @@
    "section": "Wargear",
    "page": 10,
    "url": "https://longwarindex.app/wargear/bio_plasma/",
-   "text": "A model with this wargear makes D3 Hammer of Wrath (x) attacks instead of (x). If the value of (x) is greater than 1 it makes D3+1."
+   "text": "A model with this wargear makes D3 Hammer of Wrath (x) attacks instead of (x). If the value of (x) is greater than 1 it makes D3+1.",
+   "effects": {
+    "rules": [
+     {
+      "rule": "universal_special_rules/hammer_of_wrath",
+      "name": "Hammer of Wrath",
+      "param": "D3",
+      "url": "https://longwarindex.app/universal_special_rules/hammer_of_wrath/",
+      "mode": "set"
+     }
+    ]
+   }
   },
   {
    "id": "spine_banks",

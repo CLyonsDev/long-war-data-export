@@ -1,5 +1,5 @@
 {
- "data_version": "6bed9df54cb19342",
+ "data_version": "3b7f415f2d0acdc3",
  "format": 1,
  "faction": "imperial_guard",
  "wargear": [
@@ -61,7 +61,17 @@
    "section": "Wargear",
    "page": 8,
    "url": "https://longwarindex.app/wargear/med_kit_imperial_guard/",
-   "text": "A model with this Wargear and their attached unit gain Feel No Pain (5+) Special rule."
+   "text": "A model with this Wargear and their attached unit gain Feel No Pain (5+) Special rule.",
+   "effects": {
+    "rules": [
+     {
+      "rule": "universal_special_rules/feel_no_pain",
+      "name": "Feel No Pain",
+      "param": "5+",
+      "url": "https://longwarindex.app/universal_special_rules/feel_no_pain/"
+     }
+    ]
+   }
   },
   {
    "id": "command_rod",
@@ -511,7 +521,23 @@
    "datasheet": "Tarantula Battery",
    "page": 124,
    "url": "https://longwarindex.app/wargear/air_defence_relay_imperial_guard/",
-   "text": "If a unit has a model equipped with this wargear, the entire unit gains the Skyfire special rule on all shooting weapons they are equipped with. In addition, this unit may always target enemy units with the Fly special rule even if it is not the closest visible unit in range."
+   "text": "If a unit has a model equipped with this wargear, the entire unit gains the Skyfire special rule on all shooting weapons they are equipped with. In addition, this unit may always target enemy units with the Fly special rule even if it is not the closest visible unit in range.",
+   "effects": {
+    "unit_weapon_rules": [
+     {
+      "rule": "special_rules/skyfire",
+      "name": "Skyfire",
+      "url": "https://longwarindex.app/special_rules/skyfire/",
+      "weapon_types": [
+       "Pistol",
+       "Rapid Fire",
+       "Assault",
+       "Heavy",
+       "Grenade"
+      ]
+     }
+    ]
+   }
   }
  ]
 }

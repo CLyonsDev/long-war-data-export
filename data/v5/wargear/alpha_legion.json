@@ -1,5 +1,5 @@
 {
- "data_version": "7d74f8165b7c49b8",
+ "data_version": "fed45d11fb273f84",
  "format": 1,
  "faction": "alpha_legion",
  "wargear": [
@@ -134,7 +134,20 @@
    "text_markup": "One unit in your army with the Character special rule that does not have the <rb>Unique</rb> keyword and no other Relic Wargear may purchase this relic. A model with this Relic Wargear gains a 2+ Armour Save and gains a 3+ Invulnerable save against \"Flame\", \"Plasma\", \"Melta\", \"Fusion\", \"Acid\" and \"Bio-Plasma\" weapons.",
    "effects": {
     "armour_save": "2+",
-    "invulnerable_save": "3+"
+    "conditional_invulnerable_saves": [
+     {
+      "save": "3+",
+      "against_weapon_subtypes": [
+       "Flame Weapons",
+       "Flamer Weapons",
+       "Plasma Weapons",
+       "Melta Weapons",
+       "Fusion Weapons",
+       "Acid Bio Weapons",
+       "Bio-Plasma Weapons"
+      ]
+     }
+    ]
    }
   }
  ]

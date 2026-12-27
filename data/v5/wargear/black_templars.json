@@ -1,5 +1,5 @@
 {
- "data_version": "344cba921702c15c",
+ "data_version": "e8335827bf5a8978",
  "format": 1,
  "faction": "black_templars",
  "wargear": [
@@ -60,7 +60,19 @@
    "page": 6,
    "url": "https://longwarindex.app/wargear/ancient_breviary/",
    "text": "One unit in your army with the Character special rule that does not have the Unique keyword and no other Relic Wargear may purchase this wargear. A model equipped with this Relic gains the Priest (1) special rule. If the unit already has the Priest (x) special rule, they increase the value of X by 1.",
-   "text_markup": "One unit in your army with the Character special rule that does not have the <rb>Unique</rb> keyword and no other Relic Wargear may purchase this wargear. A model equipped with this Relic gains the Priest (1) special rule. If the unit already has the Priest (x) special rule, they increase the value of X by 1."
+   "text_markup": "One unit in your army with the Character special rule that does not have the <rb>Unique</rb> keyword and no other Relic Wargear may purchase this wargear. A model equipped with this Relic gains the Priest (1) special rule. If the unit already has the Priest (x) special rule, they increase the value of X by 1.",
+   "effects": {
+    "rules": [
+     {
+      "rule": "universal_special_rules/priest",
+      "name": "Priest",
+      "param": "1",
+      "url": "https://longwarindex.app/universal_special_rules/priest/",
+      "mode": "raise_or_grant",
+      "by": 1
+     }
+    ]
+   }
   },
   {
    "id": "the_crusader_helm",

@@ -285,7 +285,7 @@
       "raise_or_grant",
       "at_least"
      ],
-     "description": "raise_or_grant: a model that has the rule raises its value by `by` (to `max`). A model without the rule gains it with `param`."
+     "description": "set: the value of `param` replaces the value that the model has, before each raise. raise_or_grant: a model that has the rule raises its value by `by` (to `max`). A model without the rule gains it with `param`. With no mode, the model gains the rule with `param`."
     },
     "by": {
      "type": [

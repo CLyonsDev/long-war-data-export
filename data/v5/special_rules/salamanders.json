@@ -1,5 +1,5 @@
 {
- "data_version": "14a59d61f7db6dbd",
+ "data_version": "26d0ffcfcc3fff13",
  "format": 1,
  "faction": "salamanders",
  "special_rules": [
@@ -172,7 +172,17 @@
    "references": [
     "universal_special_rules/feel_no_pain"
    ],
-   "text": "This model's equipped Narthecium provides the Feel no Pain (4+) special rule instead of the Feel no Pain (5+)."
+   "text": "This model's equipped Narthecium provides the Feel no Pain (4+) special rule instead of the Feel no Pain (5+).",
+   "effects": {
+    "rules": [
+     {
+      "rule": "universal_special_rules/feel_no_pain",
+      "name": "Feel No Pain",
+      "param": "4+",
+      "url": "https://longwarindex.app/universal_special_rules/feel_no_pain/"
+     }
+    ]
+   }
   },
   {
    "id": "codex/salamanders/special_rules/nocturnes_hammer",
