@@ -32,6 +32,38 @@
   }
  },
  "$defs": {
+  "lost_rule_of_a_pick": {
+   "type": "object",
+   "required": [
+    "rule",
+    "name",
+    "url",
+    "applies"
+   ],
+   "additionalProperties": false,
+   "description": "A rule that a unit loses because of a pick. applies: in_game: the unit loses the rule only during the game. The army list still reads the rule: the Warlord, the purchases, the limits and all conditions.",
+   "properties": {
+    "rule": {
+     "type": "string"
+    },
+    "name": {
+     "type": "string"
+    },
+    "param": {
+     "type": "string"
+    },
+    "printed": {
+     "type": "string"
+    },
+    "url": {
+     "type": "string",
+     "format": "uri"
+    },
+    "applies": {
+     "const": "in_game"
+    }
+   }
+  },
   "item": {
    "type": "object",
    "required": [
@@ -607,6 +639,44 @@
      ],
      "description": "A pick that the player makes when the army is mustered. own_weapon: weapons of the model (Armoury Relic). units: units of the army (Puretide Engram Neurochip).",
      "properties": {
+      "optional": {
+       "const": true,
+       "description": "With what: units, the player does not have to pick (\"you may select\"). An open pick needs no warning."
+      },
+      "same_detachment": {
+       "const": true,
+       "description": "With what: units, only a unit of the detachment of the unit that has the rule can be picked."
+      },
+      "loses_rules": {
+       "type": "array",
+       "minItems": 1,
+       "items": {
+        "$ref": "#/$defs/lost_rule_of_a_pick"
+       },
+       "description": "Rules that the picked units lose."
+      },
+      "holder": {
+       "type": "object",
+       "additionalProperties": false,
+       "minProperties": 1,
+       "description": "The effects on the unit that has the rule. They act only while a unit is picked.",
+       "properties": {
+        "grants": {
+         "type": "array",
+         "minItems": 1,
+         "items": {
+          "$ref": "#/$defs/effect_rule"
+         }
+        },
+        "loses_rules": {
+         "type": "array",
+         "minItems": 1,
+         "items": {
+          "$ref": "#/$defs/lost_rule_of_a_pick"
+         }
+        }
+       }
+      },
       "what": {
        "enum": [
         "own_weapon",

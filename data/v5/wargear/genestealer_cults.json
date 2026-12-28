@@ -1,5 +1,5 @@
 {
- "data_version": "292967ba1b7d72f1",
+ "data_version": "0a92e981d2755fe3",
  "format": 1,
  "faction": "genestealer_cults",
  "wargear": [
@@ -309,7 +309,14 @@
    "url": "https://longwarindex.app/wargear/flare_launcher/",
    "text": "A model with this wargear gains a 4+ Cover save. In addition, all friendly units within 6\" of a model equipped with this wargear, including the equipped unit gain the Night Vision special rule.",
    "effects": {
-    "cover_save": "4+"
+    "cover_save": "4+",
+    "unit_rules": [
+     {
+      "rule": "universal_special_rules/night_vision",
+      "name": "Night Vision",
+      "url": "https://longwarindex.app/universal_special_rules/night_vision/"
+     }
+    ]
    }
   },
   {

@@ -1,5 +1,5 @@
 {
- "data_version": "fcab4429e4db1656",
+ "data_version": "4b5bce0535a6c8bc",
  "format": 1,
  "faction": "imperial_guard",
  "special_rules": [
@@ -1097,7 +1097,69 @@
     "universal_special_rules/character"
    ],
    "text": "Any Company Command Squad or Platoon Command Squad can be declared as the Right Hand. Thenia Graves is attached to that unit during deployment. This unit and its attached unit gain the Furious Charge and Hatred special rules. However, both Thenia and the command squad lose the Character special rule.",
-   "text_markup": "Any <bb>Company Command Squad</bb> or <bb>Platoon Command Squad</bb> can be declared as the Right Hand. Thenia Graves is attached to that unit during deployment. This unit and its attached unit gain the Furious Charge and Hatred special rules. However, both Thenia and the command squad lose the Character special rule."
+   "text_markup": "Any <bb>Company Command Squad</bb> or <bb>Platoon Command Squad</bb> can be declared as the Right Hand. Thenia Graves is attached to that unit during deployment. This unit and its attached unit gain the Furious Charge and Hatred special rules. However, both Thenia and the command squad lose the Character special rule.",
+   "effects": {
+    "selects": {
+     "what": "units",
+     "count": 1,
+     "conditions": [
+      {
+       "any_of": [
+        {
+         "datasheet": "codex/imperial_guard/roster/company_command_squad"
+        },
+        {
+         "datasheet": "codex/imperial_guard/roster/platoon_command_squad"
+        }
+       ]
+      }
+     ],
+     "optional": true,
+     "same_detachment": true,
+     "grants": [
+      {
+       "rule": "universal_special_rules/furious_charge",
+       "name": "Furious Charge",
+       "url": "https://longwarindex.app/universal_special_rules/furious_charge/"
+      },
+      {
+       "rule": "universal_special_rules/hatred",
+       "name": "Hatred",
+       "url": "https://longwarindex.app/universal_special_rules/hatred/"
+      }
+     ],
+     "loses_rules": [
+      {
+       "rule": "universal_special_rules/character",
+       "name": "Character",
+       "url": "https://longwarindex.app/universal_special_rules/character/",
+       "applies": "in_game"
+      }
+     ],
+     "holder": {
+      "grants": [
+       {
+        "rule": "universal_special_rules/furious_charge",
+        "name": "Furious Charge",
+        "url": "https://longwarindex.app/universal_special_rules/furious_charge/"
+       },
+       {
+        "rule": "universal_special_rules/hatred",
+        "name": "Hatred",
+        "url": "https://longwarindex.app/universal_special_rules/hatred/"
+       }
+      ],
+      "loses_rules": [
+       {
+        "rule": "universal_special_rules/character",
+        "name": "Character",
+        "url": "https://longwarindex.app/universal_special_rules/character/",
+        "applies": "in_game"
+       }
+      ]
+     }
+    }
+   }
   },
   {
    "id": "codex/imperial_guard/special_rules/the_tigers_feint",
