@@ -1,5 +1,5 @@
 {
- "data_version": "90fb8001fc7e1ed7",
+ "data_version": "507c7cd6d56335fe",
  "format": 1,
  "faction": "craftworld_eldar",
  "special_rules": [
@@ -106,7 +106,23 @@
    "references": [
     "codex/craftworld_eldar/special_rules/strength_from_death"
    ],
-   "text": "When this unit benefits from the Strength from Death special rule, it gains +1 to its Weapon Skill (WS) characteristic in addition to other bonuses."
+   "text": "When this unit benefits from the Strength from Death special rule, it gains +1 to its Weapon Skill (WS) characteristic in addition to other bonuses.",
+   "effects": {
+    "while_warlord": {
+     "stat_grants": [
+      {
+       "filters": [
+        {
+         "is_warlord": true
+        }
+       ],
+       "characteristic": "WS",
+       "delta": 1,
+       "quote": "When this unit benefits from the Strength from Death special rule, it gains +1 to its Weapon Skill (WS) characteristic in addition to other bonuses."
+      }
+     ]
+    }
+   }
   },
   {
    "id": "codex/craftworld_eldar/special_rules/sorrow",

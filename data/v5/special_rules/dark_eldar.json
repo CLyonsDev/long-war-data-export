@@ -1,5 +1,5 @@
 {
- "data_version": "0252dac8797b9602",
+ "data_version": "8f1e369a25f50c42",
  "format": 1,
  "faction": "dark_eldar",
  "special_rules": [
@@ -213,7 +213,23 @@
    "references": [
     "codex/dark_eldar/special_rules/strength_from_death"
    ],
-   "text": "When this unit benefits from the Strength from Death special rule, it gains +1 to its Weapon Skill (WS) characteristic in addition to other bonuses."
+   "text": "When this unit benefits from the Strength from Death special rule, it gains +1 to its Weapon Skill (WS) characteristic in addition to other bonuses.",
+   "effects": {
+    "while_warlord": {
+     "stat_grants": [
+      {
+       "filters": [
+        {
+         "is_warlord": true
+        }
+       ],
+       "characteristic": "WS",
+       "delta": 1,
+       "quote": "When this unit benefits from the Strength from Death special rule, it gains +1 to its Weapon Skill (WS) characteristic in addition to other bonuses."
+      }
+     ]
+    }
+   }
   },
   {
    "id": "codex/dark_eldar/special_rules/hidden_webways",

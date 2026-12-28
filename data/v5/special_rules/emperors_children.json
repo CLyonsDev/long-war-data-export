@@ -1,5 +1,5 @@
 {
- "data_version": "978ae9ddb30af9ed",
+ "data_version": "614b0e15001b44ae",
  "format": 1,
  "faction": "emperors_children",
  "special_rules": [
@@ -263,6 +263,29 @@
    "effects": {
     "list_building": {
      "mandates_warlord": true
+    },
+    "while_fielded": {
+     "rule_grants": [
+      {
+       "filters": [
+        {
+         "keywords": [
+          "Emperor's Children"
+         ],
+         "any_rules": [
+          "universal_special_rules/sprint"
+         ]
+        }
+       ],
+       "rule": {
+        "rule": "universal_special_rules/sprint",
+        "name": "Sprint",
+        "param": "2",
+        "url": "https://longwarindex.app/universal_special_rules/sprint/"
+       },
+       "quote": "While this unit is alive and, on the Battlefield, Emperor's Children units in your army increase their Sprint (1) to Sprint (2)."
+      }
+     ]
     }
    }
   },

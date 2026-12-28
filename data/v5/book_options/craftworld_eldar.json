@@ -1,5 +1,5 @@
 {
- "data_version": "f73abf3dc0d592ff",
+ "data_version": "fcde9039313e368b",
  "format": 1,
  "faction": "craftworld_eldar",
  "groups": [
@@ -301,8 +301,15 @@
      "text": "A unit with this Warlord Trait and any attached unit always count as gaining the benefit of the Strength from Death special rule.",
      "points": 0,
      "pricing": "flat",
-     "game_time": [
-      "A unit with this Warlord Trait and any attached unit always count as gaining the benefit of the Strength from Death special rule."
+     "unit_stat_mods": [
+      {
+       "characteristic": "S",
+       "delta": 1
+      },
+      {
+       "characteristic": "T",
+       "delta": 1
+      }
      ]
     },
     {
