@@ -731,6 +731,20 @@
         "$ref": "#/$defs/effect_rule"
        },
        "description": "With what: own_weapon, only a weapon that has one of these rules can be picked (Forge Master)."
+      },
+      "unit_models": {
+       "type": "object",
+       "additionalProperties": false,
+       "required": [
+        "max"
+       ],
+       "properties": {
+        "max": {
+         "type": "integer",
+         "minimum": 1
+        }
+       },
+       "description": "The number of models of the unit in the army list, with the leader and without attached units. With what: own_weapon, only a unit with at most this number of models selects a weapon. Master-Crafted Weapon: \"A model equipped with this wargear selects 1 weapon they are equipped with. It gains the Master-Crafted special rule. If a unit with this special rule has 2 more models and every unit has purchased this wargear, they can re-roll hit rolls of 1 instead with all Weapons they are equipped with.\" This data reads \"2 more models\" as \"2 or more models\". A larger unit selects no weapon and has the re-roll of rerolls."
       }
      }
     },
@@ -1281,6 +1295,96 @@
         }
        }
       }
+     }
+    },
+    "rerolls": {
+     "type": "array",
+     "minItems": 1,
+     "description": "The rolls that a unit with the item can re-roll. results: each roll with one of these results. count and per: this number of rolls in each phase. An entry with unit_models.min acts only if each model of the unit has the item, printed or purchased.",
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "roll"
+      ],
+      "properties": {
+       "roll": {
+        "enum": [
+         "hit",
+         "armour_save"
+        ]
+       },
+       "results": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+         "type": "integer",
+         "minimum": 1,
+         "maximum": 6
+        }
+       },
+       "count": {
+        "type": "integer",
+        "minimum": 1
+       },
+       "per": {
+        "enum": [
+         "phase"
+        ]
+       },
+       "weapons": {
+        "const": "all",
+        "description": "Only with roll: hit. The re-roll is for all weapons of the unit."
+       },
+       "unit_models": {
+        "type": "object",
+        "additionalProperties": false,
+        "minProperties": 1,
+        "properties": {
+         "min": {
+          "type": "integer",
+          "minimum": 1
+         },
+         "max": {
+          "type": "integer",
+          "minimum": 1
+         }
+        },
+        "description": "The number of models of the unit in the army list, with the leader and without attached units. The entry acts only in this range."
+       }
+      },
+      "oneOf": [
+       {
+        "required": [
+         "results"
+        ],
+        "not": {
+         "anyOf": [
+          {
+           "required": [
+            "count"
+           ]
+          },
+          {
+           "required": [
+            "per"
+           ]
+          }
+         ]
+        }
+       },
+       {
+        "required": [
+         "count",
+         "per"
+        ],
+        "not": {
+         "required": [
+          "results"
+         ]
+        }
+       }
+      ]
      }
     }
    }

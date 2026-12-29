@@ -1,5 +1,5 @@
 {
- "data_version": "341b73f0dacf355f",
+ "data_version": "9dd88177898f68b7",
  "format": 1,
  "faction": "salamanders",
  "wargear": [
@@ -9,7 +9,35 @@
    "section": "Wargear",
    "page": 4,
    "url": "https://longwarindex.app/wargear/master_crafted_weapon/",
-   "text": "A model equipped with this wargear selects 1 weapon they are equipped with. It gains the Master-Crafted special rule. If a unit with this special rule has 2 more models and every unit has purchased this wargear, they can re-roll hit rolls of 1 instead with all Weapons they are equipped with."
+   "text": "A model equipped with this wargear selects 1 weapon they are equipped with. It gains the Master-Crafted special rule. If a unit with this special rule has 2 more models and every unit has purchased this wargear, they can re-roll hit rolls of 1 instead with all Weapons they are equipped with.",
+   "effects": {
+    "selects": {
+     "what": "own_weapon",
+     "count": 1,
+     "unit_models": {
+      "max": 1
+     },
+     "grants": [
+      {
+       "rule": "special_rules/master_crafted",
+       "name": "Master-Crafted",
+       "url": "https://longwarindex.app/special_rules/master_crafted/"
+      }
+     ]
+    },
+    "rerolls": [
+     {
+      "roll": "hit",
+      "results": [
+       1
+      ],
+      "weapons": "all",
+      "unit_models": {
+       "min": 2
+      }
+     }
+    ]
+   }
   },
   {
    "id": "drake_scale_shield",
@@ -51,7 +79,28 @@
    "section": "Wargear",
    "page": 4,
    "url": "https://longwarindex.app/wargear/master_crafted_promethean_armour/",
-   "text": "A model equipped with this wargear may re-roll 1 Armour Save roll per Phase. If a unit with this special rule has 2 more models and every unit has purchased this wargear, they can re-roll Armour Save rolls of 1 instead."
+   "text": "A model equipped with this wargear may re-roll 1 Armour Save roll per Phase. If a unit with this special rule has 2 more models and every unit has purchased this wargear, they can re-roll Armour Save rolls of 1 instead.",
+   "effects": {
+    "rerolls": [
+     {
+      "roll": "armour_save",
+      "count": 1,
+      "per": "phase",
+      "unit_models": {
+       "max": 1
+      }
+     },
+     {
+      "roll": "armour_save",
+      "results": [
+       1
+      ],
+      "unit_models": {
+       "min": 2
+      }
+     }
+    ]
+   }
   },
   {
    "id": "obsidian_aquila",
