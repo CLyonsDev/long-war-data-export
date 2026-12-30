@@ -1,5 +1,5 @@
 {
- "data_version": "15770312ef580480",
+ "data_version": "bd2d1ccb144a60df",
  "format": 1,
  "faction": "dark_angels",
  "special_rules": [
@@ -493,10 +493,11 @@
    "url": "https://longwarindex.app/special_rules/ravenwing_talon_master/",
    "references": [
     "codex/dark_angels/special_rules/inner_circle",
-    "codex/dark_angels/special_rules/ravenwing"
+    "codex/dark_angels/special_rules/ravenwing",
+    "universal_special_rules/firing_protocols"
    ],
-   "text": "The Captain becomes the Jetbike type (gaining all relevant benefits) and may not purchase Jump Packs, Terminator Armor or a Bike. The Captain gains the Inner Circle and Ravenwing special rule. The Captain gains +1 to their Toughness (T) and Wounds (W) characteristic. The Captain also gains 1 Linked Heavy Bolter and 1 Linked Assault Cannon.\n\n- The Talon Masters may exchange their Linked Heavy Bolter and Linked Assault Cannon for a Raven Knight Bike. However, the unit does not gain the Toughness (T) and Wound (W) characteristic bonuses above and instead gains those listed under the Raven Knight Bike.",
-   "text_markup": "The Captain becomes the <bb>Jetbike</bb> type (gaining all relevant benefits) and may not purchase Jump Packs, Terminator Armor or a Bike. The Captain gains the Inner Circle and Ravenwing special rule. The Captain gains +1 to their Toughness (T) and Wounds (W) characteristic. The Captain also gains 1 Linked Heavy Bolter and 1 Linked Assault Cannon.\n\n- The Talon Masters may exchange their Linked Heavy Bolter and Linked Assault Cannon for a Raven Knight Bike. However, the unit does not gain the Toughness (T) and Wound (W) characteristic bonuses above and instead gains those listed under the Raven Knight Bike.",
+   "text": "The Captain becomes the Jetbike type (gaining all relevant benefits) and may not purchase Jump Packs, Terminator Armor or a Bike. The Captain gains the Inner Circle, Ravenwing, Firing Protocols (2) special rule. The Captain gains +1 to their Toughness (T) and Wounds (W) characteristic. The Captain also gains 1 Linked Heavy Bolter and 1 Linked Assault Cannon.\n\n- The Talon Masters may exchange their Linked Heavy Bolter and Linked Assault Cannon for a Raven Knight Bike. However, the unit does not gain the Toughness (T) and Wound (W) characteristic bonuses above and instead gains those listed under the Raven Knight Bike.",
+   "text_markup": "The Captain becomes the <bb>Jetbike</bb> type (gaining all relevant benefits) and may not purchase Jump Packs, Terminator Armor or a Bike. The Captain gains the Inner Circle, Ravenwing, Firing Protocols (2) special rule. The Captain gains +1 to their Toughness (T) and Wounds (W) characteristic. The Captain also gains 1 Linked Heavy Bolter and 1 Linked Assault Cannon.\n\n- The Talon Masters may exchange their Linked Heavy Bolter and Linked Assault Cannon for a Raven Knight Bike. However, the unit does not gain the Toughness (T) and Wound (W) characteristic bonuses above and instead gains those listed under the Raven Knight Bike.",
    "effects": {
     "unit_type": "Jetbike",
     "rules": [
@@ -509,6 +510,12 @@
       "rule": "codex/dark_angels/special_rules/ravenwing",
       "name": "Ravenwing",
       "url": "https://longwarindex.app/special_rules/ravenwing/"
+     },
+     {
+      "rule": "universal_special_rules/firing_protocols",
+      "name": "Firing Protocols",
+      "param": "2",
+      "url": "https://longwarindex.app/universal_special_rules/firing_protocols/"
      }
     ],
     "stat_mods": [
