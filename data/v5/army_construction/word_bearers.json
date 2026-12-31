@@ -1,5 +1,5 @@
 {
- "data_version": "097b85bf2956b9e9",
+ "data_version": "3b9d36cea04034c9",
  "format": 1,
  "faction": "word_bearers",
  "codex": {
@@ -393,6 +393,11 @@
      "printed_markup": "<rb>Word Bearers</rb> units in your army must have a Mark of Chaos.",
      "scope": "detachment",
      "every_unit": {
+      "of": [
+       {
+        "keyword": "Word Bearers"
+       }
+      ],
       "must": [
        {
         "any_of": [
@@ -555,6 +560,9 @@
      "printed_markup": "<rb>Word Bearers</rb> <bb>Vehicle</bb> units in your army gain the Siege Attacker special rule.",
      "rules": {
       "conditions": [
+       {
+        "keyword": "Word Bearers"
+       },
        {
         "unit_type": "Vehicle"
        }
