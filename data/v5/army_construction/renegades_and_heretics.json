@@ -1,5 +1,5 @@
 {
- "data_version": "1223bb41cd061771",
+ "data_version": "52e206956ae6efb7",
  "format": 1,
  "faction": "renegades_and_heretics",
  "codex": {
@@ -551,6 +551,11 @@
            {
             "kind": "wargear",
             "id": "the_mark_of_khorne"
+           },
+           {
+            "kind": "wargear",
+            "id": "the_mark_of_khorne",
+            "faction": "chaos_space_marines"
            }
           ]
          },
@@ -559,6 +564,11 @@
            {
             "kind": "wargear",
             "id": "the_mark_of_nurgle"
+           },
+           {
+            "kind": "wargear",
+            "id": "the_mark_of_nurgle",
+            "faction": "chaos_space_marines"
            }
           ]
          },
@@ -567,6 +577,11 @@
            {
             "kind": "wargear",
             "id": "the_mark_of_slaanesh"
+           },
+           {
+            "kind": "wargear",
+            "id": "the_mark_of_slaanesh",
+            "faction": "chaos_space_marines"
            }
           ]
          },
@@ -575,6 +590,11 @@
            {
             "kind": "wargear",
             "id": "the_mark_of_tzeentch"
+           },
+           {
+            "kind": "wargear",
+            "id": "the_mark_of_tzeentch",
+            "faction": "chaos_space_marines"
            }
           ]
          }
@@ -803,29 +823,104 @@
      "id": "no_marks_of_chaos",
      "printed": "You may not take any Marks of Chaos.",
      "scope": "detachment",
-     "forbidden_options": {
-      "items": [
+     "units": {
+      "conditions": [
        {
-        "kind": "wargear",
-        "id": "the_mark_of_chaos_undivided"
-       },
-       {
-        "kind": "wargear",
-        "id": "the_mark_of_khorne"
-       },
-       {
-        "kind": "wargear",
-        "id": "the_mark_of_nurgle"
-       },
-       {
-        "kind": "wargear",
-        "id": "the_mark_of_slaanesh"
-       },
-       {
-        "kind": "wargear",
-        "id": "the_mark_of_tzeentch"
+        "any_of": [
+         {
+          "holds": [
+           {
+            "kind": "wargear",
+            "id": "the_mark_of_khorne",
+            "faction": "chaos_space_marines"
+           },
+           {
+            "kind": "wargear",
+            "id": "the_mark_of_khorne",
+            "faction": "chaos_daemons"
+           },
+           {
+            "kind": "wargear",
+            "id": "the_mark_of_khorne"
+           }
+          ]
+         },
+         {
+          "holds": [
+           {
+            "kind": "wargear",
+            "id": "the_mark_of_nurgle",
+            "faction": "chaos_space_marines"
+           },
+           {
+            "kind": "wargear",
+            "id": "the_mark_of_nurgle",
+            "faction": "chaos_daemons"
+           },
+           {
+            "kind": "wargear",
+            "id": "the_mark_of_nurgle"
+           }
+          ]
+         },
+         {
+          "holds": [
+           {
+            "kind": "wargear",
+            "id": "the_mark_of_slaanesh",
+            "faction": "chaos_space_marines"
+           },
+           {
+            "kind": "wargear",
+            "id": "the_mark_of_slaanesh",
+            "faction": "chaos_daemons"
+           },
+           {
+            "kind": "wargear",
+            "id": "the_mark_of_slaanesh"
+           }
+          ]
+         },
+         {
+          "holds": [
+           {
+            "kind": "wargear",
+            "id": "the_mark_of_tzeentch",
+            "faction": "chaos_space_marines"
+           },
+           {
+            "kind": "wargear",
+            "id": "the_mark_of_tzeentch",
+            "faction": "chaos_daemons"
+           },
+           {
+            "kind": "wargear",
+            "id": "the_mark_of_tzeentch"
+           }
+          ]
+         },
+         {
+          "holds": [
+           {
+            "kind": "wargear",
+            "id": "the_mark_of_chaos_undivided",
+            "faction": "chaos_space_marines"
+           },
+           {
+            "kind": "wargear",
+            "id": "the_mark_of_chaos_undivided",
+            "faction": "chaos_daemons"
+           },
+           {
+            "kind": "wargear",
+            "id": "the_mark_of_chaos_undivided"
+           }
+          ]
+         }
+        ]
        }
-      ]
+      ],
+      "max": 0
      }
     },
     {
