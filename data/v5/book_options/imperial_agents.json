@@ -1,5 +1,5 @@
 {
- "data_version": "5c2a98f1772c5c1f",
+ "data_version": "8a8c577e342db03e",
  "format": 1,
  "faction": "imperial_agents",
  "groups": [
@@ -886,6 +886,9 @@
     "scope": "model",
     "conditions": [
      {
+      "keyword": "Imperial Agent"
+     },
+     {
       "rule": {
        "rule": "universal_special_rules/priest",
        "name": "Priest",
@@ -963,6 +966,9 @@
    "takers": {
     "scope": "model",
     "conditions": [
+     {
+      "keyword": "Imperial Agent"
+     },
      {
       "rule": {
        "rule": "universal_special_rules/battle_smith",
