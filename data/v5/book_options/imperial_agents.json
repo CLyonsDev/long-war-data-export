@@ -1,5 +1,5 @@
 {
- "data_version": "ec88a44c071385a5",
+ "data_version": "5c2a98f1772c5c1f",
  "format": 1,
  "faction": "imperial_agents",
  "groups": [
@@ -979,6 +979,23 @@
      "name": "Battle Smith",
      "param": "x",
      "url": "https://longwarindex.app/universal_special_rules/battle_smith/"
+    }
+   ],
+   "restricted": [
+    {
+     "offered_by": {
+      "rite": "codex/chaos_space_marines/rites_of_war/heavy_mechanized_assault"
+     },
+     "takers": {
+      "conditions": [
+       {
+        "datasheet": "codex/imperial_agents/roster/rhino_apc"
+       }
+      ]
+     },
+     "choices": [
+      "rite_of_repair"
+     ]
     }
    ],
    "pick": {},

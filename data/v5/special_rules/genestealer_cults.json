@@ -1,5 +1,5 @@
 {
- "data_version": "11d3bd88f3fe30b6",
+ "data_version": "463a4dc36d4b41f8",
  "format": 1,
  "faction": "genestealer_cults",
  "special_rules": [
@@ -48,16 +48,19 @@
    "text": "This unit does not take up a Force organization slot if your army includes a Magus. At the start of the game, select a single unit in your army with the Character special rule to be this unit's chosen ward. This unit and the chosen unit become 1 unit for the rest of the game and cannot be separated. Their combined unit may still join friendly units of the same type per the Character special rule.",
    "effects": {
     "list_building": {
+     "while": [
+      {
+       "army_includes": [
+        {
+         "datasheet": "codex/genestealer_cults/roster/magus"
+        }
+       ]
+      }
+     ],
      "unslotted": {
       "conditions": [
        {
         "datasheet": "codex/genestealer_cults/roster/locus"
-       }
-      ],
-      "count": 1,
-      "per_unit": [
-       {
-        "datasheet": "codex/genestealer_cults/roster/magus"
        }
       ]
      }
