@@ -1,5 +1,5 @@
 {
- "data_version": "a5077a10171cb595",
+ "data_version": "671a4cd15544f860",
  "format": 1,
  "faction": "space_marines",
  "units": [
@@ -13561,9 +13561,9 @@
      ]
     },
     {
-     "id": "macro_plasma_incinerator",
-     "label": "A Redemptor Dreadnought may exchange its Assault Cannon for a Macro Plasma Incinerator",
-     "printed": "A Redemptor Dreadnought may exchange its Assault Cannon for a Macro Plasma Incinerator.",
+     "id": "plasma_cannon",
+     "label": "A Redemptor Dreadnought may exchange its Assault Cannon for a Plasma Cannon",
+     "printed": "A Redemptor Dreadnought may exchange its Assault Cannon for a Plasma Cannon.",
      "takers": {
       "scope": "model"
      },
@@ -13572,8 +13572,8 @@
      },
      "choices": [
       {
-       "id": "macro_plasma_incinerator",
-       "name": "Macro Plasma Incinerator",
+       "id": "plasma_cannon",
+       "name": "Plasma Cannon",
        "points": 10,
        "pricing": "flat",
        "exchanges": [
@@ -13587,7 +13587,7 @@
          "add": [
           {
            "kind": "weapon",
-           "id": "macro_plasma_incinerator"
+           "id": "plasma_cannon"
           }
          ]
         }
@@ -13645,7 +13645,7 @@
       {
        "id": "icarus_rocket_pod",
        "name": "Icarus Rocket Pod",
-       "points": 15,
+       "points": 10,
        "pricing": "flat",
        "items": [
         {
@@ -13818,8 +13818,8 @@
         },
         {
          "id": "linked_multi_melta",
-         "label": "May exchange its 2 Heavy Bolters for 1 Linked Multi-Melta",
-         "printed": "A Redemptor may exchange its 2 Heavy Bolters for 1 Linked Multi-Melta.",
+         "label": "May exchange its 2 Heavy Bolters for:",
+         "printed": "A Redemptor may exchange its 2 Heavy Bolters for:",
          "takers": {
           "scope": "model"
          },
@@ -13827,6 +13827,30 @@
           "max": 1
          },
          "choices": [
+          {
+           "id": "heavy_flamers",
+           "name": "2 Heavy Flamers",
+           "points": 0,
+           "pricing": "flat",
+           "exchanges": [
+            {
+             "remove": [
+              {
+               "kind": "weapon",
+               "id": "heavy_bolter",
+               "count": 2
+              }
+             ],
+             "add": [
+              {
+               "kind": "weapon",
+               "id": "heavy_flamer",
+               "count": 2
+              }
+             ]
+            }
+           ]
+          },
           {
            "id": "linked_multi_melta",
            "name": "1 Linked Multi-Melta",

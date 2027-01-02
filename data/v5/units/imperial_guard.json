@@ -1,5 +1,5 @@
 {
- "data_version": "4e89cd17d54a7458",
+ "data_version": "4d5571cabbd3867b",
  "format": 1,
  "faction": "imperial_guard",
  "units": [
@@ -13439,6 +13439,53 @@
      ]
     },
     {
+     "id": "grenadier_heavy_weapons_team",
+     "name": "Grenadier Heavy Weapons Team",
+     "template": "unit",
+     "characteristics": {
+      "M": "6\"",
+      "WS": 3,
+      "BS": 4,
+      "S": 3,
+      "T": 3,
+      "W": 2,
+      "A": 4,
+      "I": 3,
+      "Ld": 7,
+      "Sv": "4+"
+     },
+     "wargear": [
+      {
+       "kind": "wargear",
+       "id": "carapace_armour"
+      },
+      {
+       "kind": "weapon",
+       "id": "close_combat_weapons"
+      },
+      {
+       "kind": "weapon",
+       "id": "hot_shot_las_gun"
+      },
+      {
+       "kind": "weapon",
+       "id": "frag_grenades"
+      },
+      {
+       "kind": "weapon",
+       "id": "krak_grenade"
+      },
+      {
+       "kind": "wargear",
+       "id": "re_breather_mask"
+      },
+      {
+       "kind": "weapon",
+       "id": "heavy_stubber"
+      }
+     ]
+    },
+    {
      "id": "watchmaster_sergeant",
      "name": "Watchmaster Sergeant",
      "template": "unit",
@@ -13519,6 +13566,10 @@
     "Krieg Grenadier squad"
    ],
    "preset_allegiance": "codex/imperial_guard/allegiances/death_korp_of_krieg",
+   "size": {
+    "min": 9,
+    "max": 10
+   },
    "stocks": [],
    "options": [
     {
@@ -13667,6 +13718,73 @@
           {
            "kind": "weapon",
            "id": "sniper_rifle"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "heavy_weapons_team",
+     "label": "2 models in the unit may be made a heavy weapons team",
+     "printed": "2 models in the unit may be made a heavy weapons team",
+     "takers": {
+      "scope": "unit"
+     },
+     "pick": {
+      "max": 1
+     },
+     "choices": [
+      {
+       "id": "heavy_weapons_team",
+       "name": "Grenadier Heavy Weapons Team",
+       "points": 5,
+       "pricing": "flat",
+       "add_model": {
+        "profile": "grenadier_heavy_weapons_team",
+        "count": 1
+       },
+       "remove_models": {
+        "profile": "grenadier",
+        "count": 2
+       },
+       "options": [
+        {
+         "id": "heavy_weapon",
+         "label": "The Heavy Weapons Team can exchange its Heavy Stubber for a heavy Flamer",
+         "printed": "The Heavy Weapons Team can exchange its Heavy Stubber for a heavy Flamer",
+         "takers": {
+          "scope": "each_model",
+          "profiles": [
+           "grenadier_heavy_weapons_team"
+          ]
+         },
+         "pick": {
+          "max": 1
+         },
+         "choices": [
+          {
+           "id": "heavy_flamer",
+           "name": "Heavy Flamer",
+           "points": 0,
+           "pricing": "flat",
+           "exchanges": [
+            {
+             "remove": [
+              {
+               "kind": "weapon",
+               "id": "heavy_stubber"
+              }
+             ],
+             "add": [
+              {
+               "kind": "weapon",
+               "id": "heavy_flamer"
+              }
+             ]
+            }
+           ]
           }
          ]
         }

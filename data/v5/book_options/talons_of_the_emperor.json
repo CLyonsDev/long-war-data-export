@@ -1,5 +1,5 @@
 {
- "data_version": "9ae9bc4d4a4bdd69",
+ "data_version": "7e4b9f4fb721fca7",
  "format": 1,
  "faction": "talons_of_the_emperor",
  "groups": [
@@ -140,6 +140,33 @@
      "pricing": "flat",
      "printed_markup": "One unit in your army with the Character special rule that does not have the <rb>Unique</rb> keyword and no other Relic Wargear may purchase this wargear.",
      "printed_hypertext": "One unit in your army with the <lk ref=\"universal_special_rules/character\" url=\"https://longwarindex.app/universal_special_rules/character/\">Character</lk> special rule that does not have the <rb>Unique</rb> keyword and no other Relic Wargear may purchase this wargear."
+    },
+    {
+     "id": "eternity_blade",
+     "name": "Eternity Blade",
+     "points": 40,
+     "printed": "One unit in your army with the Character special rule that does not have the Unique keyword and no other Relic Wargear may purchase this wargear. A model may exchange their Sentinel Blade for this Relic for 5pts.",
+     "exchanges": [
+      {
+       "remove": [
+        {
+         "kind": "weapon",
+         "id": "sentinel_blade"
+        }
+       ],
+       "add": [
+        {
+         "kind": "weapon",
+         "id": "eternity_blade"
+        }
+       ]
+      }
+     ],
+     "page": 9,
+     "url": "https://longwarindex.app/wargear/eternity_blade/",
+     "pricing": "flat",
+     "printed_markup": "One unit in your army with the Character special rule that does not have the <rb>Unique</rb> keyword and no other Relic Wargear may purchase this wargear. A model may exchange their Sentinel Blade for this Relic for 5pts.",
+     "printed_hypertext": "One unit in your army with the <lk ref=\"universal_special_rules/character\" url=\"https://longwarindex.app/universal_special_rules/character/\">Character</lk> special rule that does not have the <rb>Unique</rb> keyword and no other Relic Wargear may purchase this wargear. A model may exchange their <lk ref=\"weapons/talons_of_the_emperor/sentinel_blade\" url=\"https://longwarindex.app/weapons/sentinel_blade/\">Sentinel Blade</lk> for this Relic for 5pts."
     }
    ],
    "printed_markup": "One unit in your army with the Character special rule that does not have the <rb>Unique</rb> keyword and no other Relic Wargear may purchase this wargear.",
@@ -150,7 +177,7 @@
    "kind": "warlord_traits",
    "label": "One unit in your army with the Character special rule may be selected as a warlord. A warlord may purchase a single Warlord Trait for free.",
    "printed": "One unit in your army with the Character special rule may be selected as a warlord. A warlord may purchase a single Warlord Trait for free.",
-   "page": 16,
+   "page": 17,
    "url": "https://longwarindex.app/codex/talons_of_the_emperor/warlord_traits/",
    "offered_by": {
     "codex": "talons_of_the_emperor"
@@ -177,7 +204,7 @@
     {
      "id": "master_of_martial_strategy",
      "name": "Master of Martial Strategy",
-     "page": 16,
+     "page": 17,
      "url": "https://longwarindex.app/warlord_traits/master_of_martial_strategy/",
      "text": "A model with this Warlord Trait and their Attached unit gains the Counter Attack and Hit & Run special rules.",
      "points": 0,
@@ -201,7 +228,7 @@
     {
      "id": "superior_creation",
      "name": "Superior Creation",
-     "page": 16,
+     "page": 17,
      "url": "https://longwarindex.app/warlord_traits/superior_creation/",
      "text": "A model with this Warlord trait gains the Regeneration special rule. A model with this trait is immune to Instant Death.",
      "points": 0,
@@ -220,7 +247,7 @@
     {
      "id": "peerless_warrior",
      "name": "Peerless Warrior",
-     "page": 16,
+     "page": 17,
      "url": "https://longwarindex.app/warlord_traits/peerless_warrior/",
      "text": "A model with this Warlord trait treats all Melee type weapons they are equipped with as having the Precision Hits special rule. In addition, increase their Weapon Skill (WS) characteristic by 1.",
      "points": 0,
@@ -252,7 +279,7 @@
    "kind": "warlord_traits",
    "label": "One unit in your army with the Character special rule may be selected as a warlord. A warlord may purchase a single Warlord Trait for free.",
    "printed": "One unit in your army with the Character special rule may be selected as a warlord. A warlord may purchase a single Warlord Trait for free.",
-   "page": 16,
+   "page": 17,
    "url": "https://longwarindex.app/codex/talons_of_the_emperor/warlord_traits/",
    "offered_by": {
     "codex": "talons_of_the_emperor"
@@ -279,7 +306,7 @@
     {
      "id": "maiden_of_blood",
      "name": "Maiden of Blood",
-     "page": 16,
+     "page": 17,
      "url": "https://longwarindex.app/warlord_traits/maiden_of_blood/",
      "text": "A Warlord with this trait gains the Furious Charge and Sudden Strike special rules.",
      "points": 0,
@@ -300,7 +327,7 @@
     {
      "id": "maiden_of_resolve",
      "name": "Maiden of Resolve",
-     "page": 16,
+     "page": 17,
      "url": "https://longwarindex.app/warlord_traits/maiden_of_resolve/",
      "text": "A model with this Warlord trait gains the Feel No Pain (5+) special rule and increases their Leadership (LD) characteristic by 1.",
      "points": 0,
@@ -323,7 +350,7 @@
     {
      "id": "maiden_of_sorrow",
      "name": "Maiden of Sorrow",
-     "page": 16,
+     "page": 17,
      "url": "https://longwarindex.app/warlord_traits/maiden_of_sorrow/",
      "text": "Enemy units within 3\" of a Warlord with this trait halve their Leadership (LD) characteristic.",
      "points": 0,
@@ -337,7 +364,7 @@
    "kind": "upgrade",
    "label": "One unit of Custodian Guard in your army may be upgraded to be Heteron Guard. A unit of Heteron Guard increases their Weapon Skill (WS), Ballistic Skill (BS) and Initiative (I) characteristics by 1.",
    "printed": "One unit of Custodian Guard in your army may be upgraded to be Heteron Guard. A unit of Heteron Guard increases their Weapon Skill (WS), Ballistic Skill (BS) and Initiative (I) characteristics by 1.",
-   "page": 17,
+   "page": 18,
    "url": "https://longwarindex.app/rites_of_war/the_hykanatoi/",
    "offered_by": {
     "rite": "codex/talons_of_the_emperor/rites_of_war/the_hykanatoi"
@@ -385,7 +412,7 @@
    "kind": "upgrade",
    "label": "Custodian Guard & Shield Captain units in your army may exchange their Guardian Spears for:",
    "printed": "Custodian Guard & Shield Captain units in your army may exchange their Guardian Spears for:",
-   "page": 17,
+   "page": 18,
    "url": "https://longwarindex.app/rites_of_war/the_hykanatoi/",
    "offered_by": {
     "rite": "codex/talons_of_the_emperor/rites_of_war/the_hykanatoi"
@@ -478,7 +505,7 @@
    "kind": "warlord_traits",
    "label": "Both units may generate a Free Warlord trait and purchase a Second Warlord trait.",
    "printed": "Both units may generate a Free Warlord trait and purchase a Second Warlord trait.",
-   "page": 23,
+   "page": 24,
    "url": "https://longwarindex.app/rites_of_war/chamber_of_judgement/",
    "offered_by": {
     "rite": "codex/talons_of_the_emperor/rites_of_war/chamber_of_judgement"
@@ -511,7 +538,7 @@
     {
      "id": "maiden_of_blood",
      "name": "Maiden of Blood",
-     "page": 16,
+     "page": 17,
      "url": "https://longwarindex.app/warlord_traits/maiden_of_blood/",
      "text": "A Warlord with this trait gains the Furious Charge and Sudden Strike special rules.",
      "points": 15,
@@ -539,7 +566,7 @@
     {
      "id": "maiden_of_resolve",
      "name": "Maiden of Resolve",
-     "page": 16,
+     "page": 17,
      "url": "https://longwarindex.app/warlord_traits/maiden_of_resolve/",
      "text": "A model with this Warlord trait gains the Feel No Pain (5+) special rule and increases their Leadership (LD) characteristic by 1.",
      "points": 15,
@@ -569,7 +596,7 @@
     {
      "id": "maiden_of_sorrow",
      "name": "Maiden of Sorrow",
-     "page": 16,
+     "page": 17,
      "url": "https://longwarindex.app/warlord_traits/maiden_of_sorrow/",
      "text": "Enemy units within 3\" of a Warlord with this trait halve their Leadership (LD) characteristic.",
      "points": 15,

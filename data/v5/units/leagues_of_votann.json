@@ -1,5 +1,5 @@
 {
- "data_version": "80f76f3bdf072e88",
+ "data_version": "762b53541ecc9a00",
  "format": 1,
  "faction": "leagues_of_votann",
  "units": [
@@ -1603,7 +1603,7 @@
    "url": "https://longwarindex.app/roster/hearthkyn_warriors/",
    "source": "Codex: Leagues of Votann",
    "role": "Troops",
-   "points": 80,
+   "points": 40,
    "unit_type": "Infantry",
    "profiles": [
     {
@@ -1693,7 +1693,7 @@
    "composition": [
     {
      "profile": "hearthkyn",
-     "count": 9
+     "count": 4
     },
     {
      "profile": "theyn",
@@ -1716,15 +1716,15 @@
     "Hearthkyn Warriors"
    ],
    "size": {
-    "min": 10,
+    "min": 5,
     "max": 20
    },
    "stocks": [],
    "options": [
     {
      "id": "additional_models",
-     "label": "You may include an additional 10 Hearthkyn models in this unit",
-     "printed": "May include an additional 10 Hearthkyn models in this unit",
+     "label": "You may include an additional 15 Hearthkyn models in this unit",
+     "printed": "May include an additional 15 Hearthkyn models in this unit",
      "takers": {
       "scope": "unit"
      },
@@ -1735,9 +1735,9 @@
       {
        "id": "hearthkyn",
        "name": "Hearthkyn",
-       "points": 5,
+       "points": 8,
        "pricing": "each",
-       "max": 10,
+       "max": 15,
        "add_model": {
         "profile": "hearthkyn",
         "count": 1
@@ -1782,16 +1782,16 @@
     },
     {
      "id": "heavy_weapon",
-     "label": "2 in every 9 Hearthkyn models in the unit may exchange its Boltgun for one of the following:",
-     "printed": "2 in every 9 Hearthkyn models in the unit may exchange its Boltgun for one of the following:",
+     "label": "1 in every 4 Hearthkyn models in the unit may exchange its Boltgun for one of the following:",
+     "printed": "1 in every 4 Hearthkyn models in the unit may exchange its Boltgun for one of the following:",
      "takers": {
       "scope": "models",
       "profiles": [
        "hearthkyn"
       ],
       "ratio": {
-       "take": 2,
-       "per": 9,
+       "take": 1,
+       "per": 4,
        "rounding": "down"
       }
      },
